@@ -1,4 +1,4 @@
-# Galaxy A36 5G (SM-A366E) firmware
+# Galaxy A36 5G (SM-A366E) firmware: A366EXXSCCZI1, Android 16
 
 Latest stock firmware for the Samsung Galaxy A36 5G (SM-A366E) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

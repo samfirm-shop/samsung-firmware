@@ -1,4 +1,4 @@
-# Galaxy A56 5G (SM-A566B) firmware
+# Galaxy A56 5G (SM-A566B) firmware: A566BXXSFDZK1, Android 17
 
 Latest stock firmware for the Samsung Galaxy A56 5G (SM-A566B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

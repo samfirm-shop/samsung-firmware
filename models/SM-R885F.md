@@ -1,4 +1,4 @@
-# Galaxy Watch4 Classic (SM-R885F) firmware
+# Galaxy Watch4 Classic (SM-R885F) firmware: R885FXXS2JZG3, Android 16
 
 Latest stock firmware for the Samsung Galaxy Watch4 Classic (SM-R885F) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

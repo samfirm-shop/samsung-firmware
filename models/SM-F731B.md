@@ -1,4 +1,4 @@
-# Galaxy Z Flip5 (SM-F731B) firmware
+# Galaxy Z Flip5 (SM-F731B) firmware: F731BXXU7HZIJ, Android 17
 
 Latest stock firmware for the Samsung Galaxy Z Flip5 (SM-F731B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

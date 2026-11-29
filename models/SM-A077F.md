@@ -1,4 +1,4 @@
-# Galaxy A07s (SM-A077F) firmware
+# Galaxy A07s (SM-A077F) firmware: A077FXXS2BZK1, Android 17
 
 Latest stock firmware for the Samsung Galaxy A07s (SM-A077F) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

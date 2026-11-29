@@ -1,4 +1,4 @@
-# Galaxy S23 FE (SM-S711B) firmware
+# Galaxy S23 FE (SM-S711B) firmware: S711BXXSJGZI6, Android 16
 
 Latest stock firmware for the Samsung Galaxy S23 FE (SM-S711B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

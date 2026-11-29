@@ -1,4 +1,4 @@
-# Galaxy A57 5G (SM-A576B) firmware
+# Galaxy A57 5G (SM-A576B) firmware: A576BXXS7BZK1, Android 17
 
 Latest stock firmware for the Samsung Galaxy A57 5G (SM-A576B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

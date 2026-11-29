@@ -1,4 +1,4 @@
-# Galaxy A37 5G (SM-A376B) firmware
+# Galaxy A37 5G (SM-A376B) firmware: A376BXXS7BZK1, Android 17
 
 Latest stock firmware for the Samsung Galaxy A37 5G (SM-A376B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

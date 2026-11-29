@@ -1,4 +1,4 @@
-# Galaxy Tab S10 Lite (SM-X406B) firmware
+# Galaxy Tab S10 Lite (SM-X406B) firmware: X406BXXS8CZI2, Android 16
 
 Latest stock firmware for the Samsung Galaxy Tab S10 Lite (SM-X406B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

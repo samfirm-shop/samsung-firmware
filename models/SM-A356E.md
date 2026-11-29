@@ -1,4 +1,4 @@
-# Galaxy A35 5G (SM-A356E) firmware
+# Galaxy A35 5G (SM-A356E) firmware: A356EXXSCEZK3, Android 17
 
 Latest stock firmware for the Samsung Galaxy A35 5G (SM-A356E) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

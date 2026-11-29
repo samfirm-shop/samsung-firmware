@@ -1,4 +1,4 @@
-# Galaxy Z Flip8 (SM-F776B) firmware
+# Galaxy Z Flip8 (SM-F776B) firmware: F776BXXS3AZK5, Android 17
 
 Latest stock firmware for the Samsung Galaxy Z Flip8 (SM-F776B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

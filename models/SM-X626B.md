@@ -1,4 +1,4 @@
-# Galaxy Tab S10 FE+ 5G (SM-X626B) firmware
+# Galaxy Tab S10 FE+ 5G (SM-X626B) firmware: X626BXXSBCZK1, Android 16
 
 Latest stock firmware for the Samsung Galaxy Tab S10 FE+ 5G (SM-X626B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

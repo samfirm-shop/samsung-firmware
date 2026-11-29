@@ -1,4 +1,4 @@
-# Galaxy S23 Ultra (SM-S918B) firmware
+# Galaxy S23 Ultra (SM-S918B) firmware: S918BXXUAGZIF, Android 17
 
 Latest stock firmware for the Samsung Galaxy S23 Ultra (SM-S918B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

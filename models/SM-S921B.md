@@ -1,4 +1,4 @@
-# Galaxy S24 (SM-S921B) firmware
+# Galaxy S24 (SM-S921B) firmware: S921BXXSJEZK1, Android 17
 
 Latest stock firmware for the Samsung Galaxy S24 (SM-S921B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

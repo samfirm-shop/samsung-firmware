@@ -1,4 +1,4 @@
-# Galaxy S24 Ultra (SM-S928B) firmware
+# Galaxy S24 Ultra (SM-S928B) firmware: S928BXXS6EZK1, Android 17
 
 Latest stock firmware for the Samsung Galaxy S24 Ultra (SM-S928B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

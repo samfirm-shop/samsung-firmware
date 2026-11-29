@@ -1,4 +1,4 @@
-# Galaxy Tab S12+ 5G (SM-X846B) firmware
+# Galaxy Tab S12+ 5G (SM-X846B) firmware: X846BXXU2AZJA, Android 17
 
 Latest stock firmware for the Samsung Galaxy Tab S12+ 5G (SM-X846B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

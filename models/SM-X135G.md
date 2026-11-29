@@ -1,4 +1,4 @@
-# Galaxy Tab A11 LTE (SM-X135G) firmware
+# Galaxy Tab A11 LTE (SM-X135G) firmware: X135GDXS5BZJ1, Android 16
 
 Latest stock firmware for the Samsung Galaxy Tab A11 LTE (SM-X135G) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

@@ -1,4 +1,4 @@
-# Galaxy A18 (SM-A185G) firmware
+# Galaxy A18 (SM-A185G) firmware: A185GXXU1AZJ7, Android 17
 
 Latest stock firmware for the Samsung Galaxy A18 (SM-A185G) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

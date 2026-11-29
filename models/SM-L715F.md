@@ -1,4 +1,4 @@
-# Galaxy Watch Ultra2 (SM-L715F) firmware
+# Galaxy Watch Ultra2 (SM-L715F) firmware: L715FXXS1AZH4, Android 17
 
 Latest stock firmware for the Samsung Galaxy Watch Ultra2 (SM-L715F) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

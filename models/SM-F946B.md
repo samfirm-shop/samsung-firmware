@@ -1,4 +1,4 @@
-# Galaxy Z Fold5 (SM-F946B) firmware
+# Galaxy Z Fold5 (SM-F946B) firmware: F946BTBU7HZIK, Android 17
 
 Latest stock firmware for the Samsung Galaxy Z Fold5 (SM-F946B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

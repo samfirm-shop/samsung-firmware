@@ -1,4 +1,4 @@
-# Galaxy A25 5G (SM-A256E) firmware
+# Galaxy A25 5G (SM-A256E) firmware: A256EXXSEEZH9, Android 16
 
 Latest stock firmware for the Samsung Galaxy A25 5G (SM-A256E) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

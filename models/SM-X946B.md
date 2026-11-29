@@ -1,4 +1,4 @@
-# Galaxy Tab S12 Ultra 5G (SM-X946B) firmware
+# Galaxy Tab S12 Ultra 5G (SM-X946B) firmware: X946BXXU2AZJA, Android 17
 
 Latest stock firmware for the Samsung Galaxy Tab S12 Ultra 5G (SM-X946B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

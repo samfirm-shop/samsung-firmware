@@ -1,4 +1,4 @@
-# Galaxy S26 (SM-S942B) firmware
+# Galaxy S26 (SM-S942B) firmware: S942BXXS6BZK1, Android 17
 
 Latest stock firmware for the Samsung Galaxy S26 (SM-S942B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

@@ -1,4 +1,4 @@
-# Galaxy A55 5G (SM-A556E) firmware
+# Galaxy A55 5G (SM-A556E) firmware: A556EXXSJEZK2, Android 17
 
 Latest stock firmware for the Samsung Galaxy A55 5G (SM-A556E) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

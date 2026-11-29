@@ -1,4 +1,4 @@
-# Galaxy A07 (SM-A075F) firmware
+# Galaxy A07 (SM-A075F) firmware: A075FXXU7DZJ5, Android 17
 
 Latest stock firmware for the Samsung Galaxy A07 (SM-A075F) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

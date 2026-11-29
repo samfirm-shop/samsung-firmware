@@ -1,4 +1,4 @@
-# Galaxy Tab A11+ 5G (SM-X236B) firmware
+# Galaxy Tab A11+ 5G (SM-X236B) firmware: X236BXXS7BZK2, Android 16
 
 Latest stock firmware for the Samsung Galaxy Tab A11+ 5G (SM-X236B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).

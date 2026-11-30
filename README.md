@@ -7,7 +7,7 @@ update servers (FUS) for every model and CSC region.
 Each device links to its firmware page with all regions (CSC), older builds, changelog and the full
 AP/BL/CP/CSC package for Odin. Not affiliated with Samsung.
 
-Last update: 2026-11-29 15:26 UTC. Firmware for every other Galaxy model: [https://samfirm.shop](https://samfirm.shop?utm_source=github&utm_medium=referral&utm_campaign=readme).
+Last update: 2026-11-30 02:30 UTC. Firmware for every other Galaxy model: [https://samfirm.shop](https://samfirm.shop?utm_source=github&utm_medium=referral&utm_campaign=readme).
 
 ## Latest notable builds
 
@@ -43,7 +43,7 @@ Last update: 2026-11-29 15:26 UTC. Firmware for every other Galaxy model: [https
 | [Galaxy S24+](models/SM-S926B.md) | [SM-S926B firmware](https://samfirm.shop/model/SM-S926B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S926BXXSJEZK1 stock ROM download](https://samfirm.shop/build/S926BXXSJEZK1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-13 |
 | [Galaxy S24](models/SM-S921B.md) | [SM-S921B firmware](https://samfirm.shop/model/SM-S921B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S921BXXSJEZK1 stock ROM download](https://samfirm.shop/build/S921BXXSJEZK1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-13 |
 | [Galaxy S23 FE](models/SM-S711B.md) | [SM-S711B firmware](https://samfirm.shop/model/SM-S711B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S711BXXSJGZI6 stock ROM download](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=readme) | 16 | 2026-10 | 2026-10-12 |
-| [Galaxy S23 Ultra](models/SM-S918B.md) | [SM-S918B firmware](https://samfirm.shop/model/SM-S918B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S918BXXUAGZIF stock ROM download](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-10 | 2026-10-01 |
+| [Galaxy S23 Ultra](models/SM-S918B.md) | [SM-S918B firmware](https://samfirm.shop/model/SM-S918B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S918BXXSAGZK4 stock ROM download](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | - | 2026-11-16 |
 | [Galaxy S23](models/SM-S911B.md) | [SM-S911B firmware](https://samfirm.shop/model/SM-S911B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S911BXXUAGZIF stock ROM download](https://samfirm.shop/build/S911BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-10 | 2026-09-29 |
 | [Galaxy S23+](models/SM-S916B.md) | [SM-S916B firmware](https://samfirm.shop/model/SM-S916B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S916BXXUAGZIF stock ROM download](https://samfirm.shop/build/S916BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-10 | 2026-09-29 |
 

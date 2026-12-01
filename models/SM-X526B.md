@@ -11,6 +11,16 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
 | TCE | Mexico | [X526BXXSBCZK1](https://samfirm.shop/build/X526BXXSBCZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-11-17 |
+| ILO | Israel | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| ECT | Nigeria | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| XFV | South Africa | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| AFR | Kenya | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| DKR | Kenya | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| XNZ | New Zealand | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| XFA | South Africa | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| ILP | - | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| XID | Indonesia | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| ACR | Saudi Arabia | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | UYO | Uruguay | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | TPA | Panama | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | ZTO | Brazil | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
@@ -47,16 +57,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XTC | Philippines | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | THL | Thailand | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | EUX | Europe | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| ACR | Saudi Arabia | [X526BXXSBCZI2](https://samfirm.shop/build/X526BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| XFV | South Africa | [X526BXXSBCZI2](https://samfirm.shop/build/X526BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| AFR | Kenya | [X526BXXSBCZI2](https://samfirm.shop/build/X526BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| DKR | Kenya | [X526BXXSBCZI2](https://samfirm.shop/build/X526BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| ECT | Nigeria | [X526BXXSBCZI2](https://samfirm.shop/build/X526BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| ILO | Israel | [X526BXXSBCZI2](https://samfirm.shop/build/X526BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| ILP | - | [X526BXXSBCZI2](https://samfirm.shop/build/X526BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| XFA | South Africa | [X526BXXSBCZI2](https://samfirm.shop/build/X526BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| XNZ | New Zealand | [X526BXXSBCZI2](https://samfirm.shop/build/X526BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| XID | Indonesia | [X526BXXSBCZI2](https://samfirm.shop/build/X526BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
 
 ## How to flash SM-X526B firmware
 

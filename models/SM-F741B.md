@@ -26,6 +26,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XID | Indonesia | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |
 | XEF | France | [F741BOPS4EZK4](https://samfirm.shop/build/F741BOPS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |
 | SKZ | Kazakhstan | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |
+| SIN | Singapore | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
+| STH | Singapore | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
+| XSP | Singapore | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
+| MM1 | Singapore | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | TPA | Panama | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | BNG | Bangladesh | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | SLK | Sri Lanka | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
@@ -80,19 +84,15 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | TOP | Montenegro | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | GTO | Guatemala | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | EUY | Europe | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
+| EBE | Ecuador | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-28 |
 | CTI | Argentina | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-28 |
 | EON | Trinidad & Tobago | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-28 |
 | ECO | Ecuador | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-28 |
 | CHO | Chile | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-28 |
-| MM1 | Singapore | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-27 |
-| SIN | Singapore | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-27 |
-| XSP | Singapore | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-27 |
-| STH | Singapore | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-27 |
 | CDR | Dominican Republic | [F741BXXS4EZJ1](https://samfirm.shop/build/F741BXXS4EZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | CGU | Guatemala | [F741BXXS4EZJ1](https://samfirm.shop/build/F741BXXS4EZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | PGU | Guatemala | [F741BXXS4EZJ1](https://samfirm.shop/build/F741BXXS4EZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | GLO | - | [F741BXXS4EZJ1](https://samfirm.shop/build/F741BXXS4EZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
-| EBE | Ecuador | [F741BXXS4EZJ1](https://samfirm.shop/build/F741BXXS4EZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 
 ## How to flash SM-F741B firmware
 

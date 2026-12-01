@@ -14,6 +14,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | NPB | Nepal | [A266BXXSDDZK4](https://samfirm.shop/build/A266BXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-18 |
 | SLK | Sri Lanka | [A266BXXSDDZK4](https://samfirm.shop/build/A266BXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-18 |
 | INS | India | [A266BXXSDDZK4](https://samfirm.shop/build/A266BXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-18 |
+| ILP | - | [A266BXXSDDZK3](https://samfirm.shop/build/A266BXXSDDZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
+| ILO | Israel | [A266BXXSDDZK3](https://samfirm.shop/build/A266BXXSDDZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
 | FWD | Morocco | [A266BXXSDDZK3](https://samfirm.shop/build/A266BXXSDDZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
 | EGY | Egypt | [A266BXXSDDZK3](https://samfirm.shop/build/A266BXXSDDZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
 | KSA | Saudi Arabia | [A266BXXSDDZK3](https://samfirm.shop/build/A266BXXSDDZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
@@ -65,8 +67,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | EUX | Europe | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
 | TOP | Montenegro | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
 | EUY | Europe | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
-| ILP | - | [A266BXXUCDZJ6](https://samfirm.shop/build/A266BXXUCDZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-18 |
-| ILO | Israel | [A266BXXUCDZJ6](https://samfirm.shop/build/A266BXXUCDZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-18 |
 
 ## How to flash SM-A266B firmware
 

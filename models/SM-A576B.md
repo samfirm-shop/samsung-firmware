@@ -1,15 +1,19 @@
-# Galaxy A57 5G (SM-A576B) firmware: A576BXXS7BZK1, Android 17
+# Galaxy A57 5G (SM-A576B) firmware: A576BXXS7BZK2, Android 17
 
 Latest stock firmware for the Samsung Galaxy A57 5G (SM-A576B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [A576BXXS7BZK1 stock ROM download](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-10
+- **Latest build:** [A576BXXS7BZK2 stock ROM download](https://samfirm.shop/build/A576BXXS7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-19
 - **All SM-A576B firmware** (older builds, changelog, every region): [Galaxy A57 5G firmware download](https://samfirm.shop/model/SM-A576B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-A576B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| INS | India | [A576BXXS7BZK2](https://samfirm.shop/build/A576BXXS7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-19 |
+| SLK | Sri Lanka | [A576BXXS7BZK2](https://samfirm.shop/build/A576BXXS7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-19 |
+| NPB | Nepal | [A576BXXS7BZK2](https://samfirm.shop/build/A576BXXS7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-19 |
+| BKD | Bangladesh | [A576BXXS7BZK2](https://samfirm.shop/build/A576BXXS7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-19 |
 | COM | Colombia | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | CGU | Guatemala | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | PGU | Guatemala | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
@@ -62,10 +66,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | MOB | Austria | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | PLS | Poland | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | EUY | Europe | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| INS | India | [A576BXXS6BZJ3](https://samfirm.shop/build/A576BXXS6BZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-21 |
-| NPB | Nepal | [A576BXXS6BZJ3](https://samfirm.shop/build/A576BXXS6BZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-21 |
-| SLK | Sri Lanka | [A576BXXS6BZJ3](https://samfirm.shop/build/A576BXXS6BZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-21 |
-| BKD | Bangladesh | [A576BXXS6BZJ3](https://samfirm.shop/build/A576BXXS6BZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-21 |
 | PNT | Peru | [A576BXXS6BZJ2](https://samfirm.shop/build/A576BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | PET | Peru | [A576BXXS6BZJ2](https://samfirm.shop/build/A576BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | CHL | Chile | [A576BXXS6BZJ2](https://samfirm.shop/build/A576BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |

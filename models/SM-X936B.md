@@ -10,6 +10,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| ILP | - | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
+| ILO | Israel | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
+| XFV | South Africa | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
+| XFA | South Africa | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | XSP | Singapore | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | XID | Indonesia | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | XSA | Australia | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
@@ -46,10 +50,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | TUR | Turkey | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | EUX | Europe | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | EUY | Europe | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| XFV | South Africa | [X936BXXU9CZJ7](https://samfirm.shop/build/X936BXXU9CZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-10-30 |
-| XFA | South Africa | [X936BXXU9CZJ7](https://samfirm.shop/build/X936BXXU9CZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-10-30 |
-| ILO | Israel | [X936BXXU9CZJ7](https://samfirm.shop/build/X936BXXU9CZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-10-30 |
-| ILP | - | [X936BXXU9CZJ7](https://samfirm.shop/build/X936BXXU9CZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-10-30 |
 
 ## How to flash SM-X936B firmware
 

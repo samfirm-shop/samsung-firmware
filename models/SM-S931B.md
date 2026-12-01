@@ -10,6 +10,9 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| COM | Colombia | [S931BXXSEDZK5](https://samfirm.shop/build/S931BXXSEDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| GTO | Guatemala | [S931BXXSEDZK5](https://samfirm.shop/build/S931BXXSEDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| TPA | Panama | [S931BXXSEDZK5](https://samfirm.shop/build/S931BXXSEDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | GLO | - | [S931BXXSEDZK5](https://samfirm.shop/build/S931BXXSEDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | PGU | Guatemala | [S931BXXSEDZK5](https://samfirm.shop/build/S931BXXSEDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | CRC | Chile | [S931BXXSEDZK5](https://samfirm.shop/build/S931BXXSEDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
@@ -100,9 +103,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CTP | Paraguay | [S931BXXUDDZJB](https://samfirm.shop/build/S931BXXUDDZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
 | PSP | Argentina | [S931BXXUDDZJB](https://samfirm.shop/build/S931BXXUDDZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
 | TGP | Paraguay | [S931BXXUDDZJB](https://samfirm.shop/build/S931BXXUDDZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
-| COM | Colombia | [S931BXXUDDZJB](https://samfirm.shop/build/S931BXXUDDZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
-| TPA | Panama | [S931BXXUDDZJB](https://samfirm.shop/build/S931BXXUDDZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
-| GTO | Guatemala | [S931BXXUDDZJB](https://samfirm.shop/build/S931BXXUDDZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
 | CHT | Chile | [S931BXXSDDZJ1](https://samfirm.shop/build/S931BXXSDDZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
 | CHE | Chile | [S931BXXSDDZJ1](https://samfirm.shop/build/S931BXXSDDZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
 | CHO | Chile | [S931BXXSDDZJ1](https://samfirm.shop/build/S931BXXSDDZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |

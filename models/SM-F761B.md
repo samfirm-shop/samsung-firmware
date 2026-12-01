@@ -10,6 +10,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| TGP | Paraguay | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
+| PSP | Argentina | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
+| CTP | Paraguay | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
+| UPO | Uruguay | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | COM | Colombia | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | ZTO | Brazil | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | COO | Colombia | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
@@ -34,10 +38,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ZTM | Brazil | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | MXO | Mexico | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | ZVV | Brazil | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
-| PSP | Argentina | [F761BXXUDCZJB](https://samfirm.shop/build/F761BXXUDCZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-03 |
-| TGP | Paraguay | [F761BXXUDCZJB](https://samfirm.shop/build/F761BXXUDCZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-03 |
-| CTP | Paraguay | [F761BXXUDCZJB](https://samfirm.shop/build/F761BXXUDCZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-03 |
-| UPO | Uruguay | [F761BXXUDCZJB](https://samfirm.shop/build/F761BXXUDCZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-03 |
 | CHO | Chile | [F761BXXUDCZJB](https://samfirm.shop/build/F761BXXUDCZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-03 |
 | GTO | Guatemala | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | MID | Iraq | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |

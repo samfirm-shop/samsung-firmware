@@ -79,6 +79,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | SFR | France | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
 | EUX | Europe | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
 | EUY | Europe | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
+| COM | Colombia | [S721BXXUFEZJ6](https://samfirm.shop/build/S721BXXUFEZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-26 |
 | CHT | Chile | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | CHE | Chile | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | CHX | Chile | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
@@ -104,7 +105,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | SAM | Peru | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | PSP | Argentina | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | UPO | Uruguay | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
-| COM | Colombia | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | CDR | Dominican Republic | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | COL | Colombia | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | COO | Colombia | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |

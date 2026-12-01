@@ -23,6 +23,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ZTA | Brazil | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | XID | Indonesia | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |
 | SKZ | Kazakhstan | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |
+| XSP | Singapore | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
+| STH | Singapore | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
+| MM1 | Singapore | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
+| SIN | Singapore | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | GTO | Guatemala | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | TPA | Panama | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | INS | India | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
@@ -87,10 +91,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | EON | Trinidad & Tobago | [F956BXXU4EZJC](https://samfirm.shop/build/F956BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-03 |
 | CRC | Chile | [F956BXXU4EZJC](https://samfirm.shop/build/F956BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-03 |
 | CHO | Chile | [F956BXXU4EZJC](https://samfirm.shop/build/F956BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-03 |
-| MM1 | Singapore | [F956BXXU4EZJC](https://samfirm.shop/build/F956BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-27 |
-| SIN | Singapore | [F956BXXU4EZJC](https://samfirm.shop/build/F956BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-27 |
-| STH | Singapore | [F956BXXU4EZJC](https://samfirm.shop/build/F956BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-27 |
-| XSP | Singapore | [F956BXXU4EZJC](https://samfirm.shop/build/F956BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-27 |
 
 ## How to flash SM-F956B firmware
 

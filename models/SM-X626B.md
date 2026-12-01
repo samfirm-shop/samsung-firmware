@@ -11,6 +11,14 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
 | TCE | Mexico | [X626BXXSBCZK1](https://samfirm.shop/build/X626BXXSBCZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-11-17 |
+| XNZ | New Zealand | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| XID | Indonesia | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| ECT | Nigeria | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| AFR | Kenya | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| ACR | Saudi Arabia | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| DKR | Kenya | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| XFV | South Africa | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| XFA | South Africa | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | ZTO | Brazil | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | UYO | Uruguay | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | UPO | Uruguay | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
@@ -50,14 +58,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | EUX | Europe | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | SKZ | Kazakhstan | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | EUY | Europe | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| ECT | Nigeria | [X626BXXSBCZI2](https://samfirm.shop/build/X626BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| AFR | Kenya | [X626BXXSBCZI2](https://samfirm.shop/build/X626BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| ACR | Saudi Arabia | [X626BXXSBCZI2](https://samfirm.shop/build/X626BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| XFA | South Africa | [X626BXXSBCZI2](https://samfirm.shop/build/X626BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| XFV | South Africa | [X626BXXSBCZI2](https://samfirm.shop/build/X626BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| DKR | Kenya | [X626BXXSBCZI2](https://samfirm.shop/build/X626BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| XNZ | New Zealand | [X626BXXSBCZI2](https://samfirm.shop/build/X626BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| XID | Indonesia | [X626BXXSBCZI2](https://samfirm.shop/build/X626BXXSBCZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
 
 ## How to flash SM-X626B firmware
 

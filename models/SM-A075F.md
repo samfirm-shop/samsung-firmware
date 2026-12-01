@@ -1,15 +1,20 @@
-# Galaxy A07 (SM-A075F) firmware: A075FXXU7DZJ5, Android 17
+# Galaxy A07 (SM-A075F) firmware: A075FXXS7DZK3, Android 17
 
 Latest stock firmware for the Samsung Galaxy A07 (SM-A075F) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [A075FXXU7DZJ5 stock ROM download](https://samfirm.shop/build/A075FXXU7DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-10-08
+- **Latest build:** [A075FXXS7DZK3 stock ROM download](https://samfirm.shop/build/A075FXXS7DZK3?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-19
 - **All SM-A075F firmware** (older builds, changelog, every region): [Galaxy A07 firmware download](https://samfirm.shop/model/SM-A075F?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-A075F firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| THL | Thailand | [A075FXXS7DZK3](https://samfirm.shop/build/A075FXXS7DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-19 |
+| XXV | Vietnam | [A075FXXS7DZK3](https://samfirm.shop/build/A075FXXS7DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-19 |
+| XME | Malaysia | [A075FXXS7DZK3](https://samfirm.shop/build/A075FXXS7DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-19 |
+| XTC | Philippines | [A075FXXS7DZK3](https://samfirm.shop/build/A075FXXS7DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-19 |
+| GLB | Philippines | [A075FXXS7DZK3](https://samfirm.shop/build/A075FXXS7DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-19 |
 | SLK | Sri Lanka | [A075FXXU7DZJ5](https://samfirm.shop/build/A075FXXU7DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
 | NPB | Nepal | [A075FXXU7DZJ5](https://samfirm.shop/build/A075FXXU7DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
 | BKD | Bangladesh | [A075FXXU7DZJ5](https://samfirm.shop/build/A075FXXU7DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
@@ -45,13 +50,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | MWD | Morocco | [A075FXXU7DZJ5](https://samfirm.shop/build/A075FXXU7DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | SEK | Ukraine | [A075FXXU7DZJ5](https://samfirm.shop/build/A075FXXU7DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | SEE | Serbia | [A075FXXU7DZJ5](https://samfirm.shop/build/A075FXXU7DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
-| XTC | Philippines | [A075FXXU7DZJ5](https://samfirm.shop/build/A075FXXU7DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
-| GLB | Philippines | [A075FXXU7DZJ5](https://samfirm.shop/build/A075FXXU7DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | XID | Indonesia | [A075FXXU7DZJ5](https://samfirm.shop/build/A075FXXU7DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
-| XXV | Vietnam | [A075FXXU7DZJ5](https://samfirm.shop/build/A075FXXU7DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | XSP | Singapore | [A075FXXU7DZJ5](https://samfirm.shop/build/A075FXXU7DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
-| THL | Thailand | [A075FXXU7DZJ5](https://samfirm.shop/build/A075FXXU7DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
-| XME | Malaysia | [A075FXXU7DZJ5](https://samfirm.shop/build/A075FXXU7DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 
 ## How to flash SM-A075F firmware
 

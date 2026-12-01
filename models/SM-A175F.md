@@ -10,6 +10,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| PGU | Guatemala | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
 | COM | Colombia | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
 | CGU | Guatemala | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
 | BVO | Bolivia | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
@@ -79,7 +80,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | MET | Ireland | [A175FXXU7DZJ3](https://samfirm.shop/build/A175FXXU7DZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
 | EUX | Europe | [A175FXXU7DZJ3](https://samfirm.shop/build/A175FXXU7DZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
 | EUY | Europe | [A175FXXU7DZJ3](https://samfirm.shop/build/A175FXXU7DZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
-| PGU | Guatemala | [A175FXXS7CZI4](https://samfirm.shop/build/A175FXXS7CZI4?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-13 |
 | PEO | Peru | [A175FXXS7CZI4](https://samfirm.shop/build/A175FXXS7CZI4?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-13 |
 | PNT | Peru | [A175FXXS7CZI4](https://samfirm.shop/build/A175FXXS7CZI4?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-13 |
 | SAM | Peru | [A175FXXS7CZI4](https://samfirm.shop/build/A175FXXS7CZI4?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-13 |

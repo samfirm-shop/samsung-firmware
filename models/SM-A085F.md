@@ -1,15 +1,16 @@
-# Galaxy A08 (SM-A085F) firmware: A085FXXS2AZI4, Android 17
+# Galaxy A08 (SM-A085F) firmware: A085FXXS3AZK5, Android 17
 
 Latest stock firmware for the Samsung Galaxy A08 (SM-A085F) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [A085FXXS2AZI4 stock ROM download](https://samfirm.shop/build/A085FXXS2AZI4?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-09-28
+- **Latest build:** [A085FXXS3AZK5 stock ROM download](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-17
 - **All SM-A085F firmware** (older builds, changelog, every region): [Galaxy A08 firmware download](https://samfirm.shop/model/SM-A085F?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-A085F firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| XME | Malaysia | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | SKZ | Kazakhstan | [A085FXXS2AZI4](https://samfirm.shop/build/A085FXXS2AZI4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | SER | Russia | [A085FXXS2AZI4](https://samfirm.shop/build/A085FXXS2AZI4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | TUR | Turkey | [A085FXXS2AZI4](https://samfirm.shop/build/A085FXXS2AZI4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
@@ -38,7 +39,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ILO | Israel | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | ILP | - | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | EGY | Egypt | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
-| XME | Malaysia | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | DKR | Kenya | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | AFR | Kenya | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | AFG | Afghanistan | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |

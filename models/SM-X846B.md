@@ -10,6 +10,12 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| ECT | Nigeria | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
+| AFR | Kenya | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
+| DKR | Kenya | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
+| ACR | Saudi Arabia | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
+| XFV | South Africa | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
+| XFA | South Africa | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
 | XSA | Australia | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
 | CAU | Kazakhstan | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
 | AFG | Afghanistan | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
@@ -40,12 +46,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | TUR | Turkey | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
 | EUX | Europe | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
 | EUY | Europe | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
-| XFA | South Africa | [X846BXXU1AZH3](https://samfirm.shop/build/X846BXXU1AZH3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-08-12 |
-| XFV | South Africa | [X846BXXU1AZH3](https://samfirm.shop/build/X846BXXU1AZH3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-08-12 |
-| ECT | Nigeria | [X846BXXU1AZH3](https://samfirm.shop/build/X846BXXU1AZH3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-08-12 |
-| ACR | Saudi Arabia | [X846BXXU1AZH3](https://samfirm.shop/build/X846BXXU1AZH3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-08-12 |
-| AFR | Kenya | [X846BXXU1AZH3](https://samfirm.shop/build/X846BXXU1AZH3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-08-12 |
-| DKR | Kenya | [X846BXXU1AZH3](https://samfirm.shop/build/X846BXXU1AZH3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-08-12 |
 
 ## How to flash SM-X846B firmware
 

@@ -11,6 +11,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
 | GTO | Guatemala | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-18 |
+| XSP | Singapore | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-16 |
 | SLK | Sri Lanka | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-16 |
 | NPL | Nepal | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-16 |
 | INS | India | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-16 |
@@ -46,7 +47,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | BKD | Bangladesh | [X135GDXS5BZI4](https://samfirm.shop/build/X135GDXS5BZI4?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-13 |
 | XFV | South Africa | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-08 |
 | XFA | South Africa | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-08 |
-| XSP | Singapore | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-08 |
 | XNZ | New Zealand | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-08 |
 | XID | Indonesia | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-08 |
 

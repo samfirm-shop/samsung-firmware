@@ -3,13 +3,14 @@
 Latest stock firmware for the Samsung Galaxy S24 Ultra (SM-S928B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [S928BXXS6EZK1 stock ROM download](https://samfirm.shop/build/S928BXXS6EZK1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-13
+- **Latest build:** [S928BXXS6EZK1 stock ROM download](https://samfirm.shop/build/S928BXXS6EZK1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-17
 - **All SM-S928B firmware** (older builds, changelog, every region): [Galaxy S24 Ultra firmware download](https://samfirm.shop/model/SM-S928B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-S928B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| XID | Indonesia | [S928BXXS6EZK1](https://samfirm.shop/build/S928BXXS6EZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | BVO | Bolivia | [S928BXXS6EZK1](https://samfirm.shop/build/S928BXXS6EZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
 | ZTO | Brazil | [S928BXXS6EZK1](https://samfirm.shop/build/S928BXXS6EZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
 | ZTM | Brazil | [S928BXXS6EZK1](https://samfirm.shop/build/S928BXXS6EZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
@@ -96,7 +97,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | BOG | France | [S928BXXS6EZK1](https://samfirm.shop/build/S928BXXS6EZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
 | CAU | Kazakhstan | [S928BXXS6EZK1](https://samfirm.shop/build/S928BXXS6EZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
 | EUY | Europe | [S928BXXS6EZK1](https://samfirm.shop/build/S928BXXS6EZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
-| XID | Indonesia | [S928BXXU6EZJB](https://samfirm.shop/build/S928BXXU6EZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-21 |
 | CHE | Chile | [S928BXXS6EZJ1](https://samfirm.shop/build/S928BXXS6EZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
 | CHX | Chile | [S928BXXS6EZJ1](https://samfirm.shop/build/S928BXXS6EZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
 | DOR | Dominican Republic | [S928BXXS6EZJ1](https://samfirm.shop/build/S928BXXS6EZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |

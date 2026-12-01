@@ -15,6 +15,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XTC | Philippines | [A185GXXS2AZK4](https://samfirm.shop/build/A185GXXS2AZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-17 |
 | VFJ | Fiji | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | PNG | Papua New Guinea | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| XSP | Singapore | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
+| STH | Singapore | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
+| SIN | Singapore | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
+| MM1 | Singapore | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | XXV | Vietnam | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | TLP | Australia | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | XSA | Australia | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
@@ -66,10 +70,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | AFR | Kenya | [A185GXXS1AZJ1](https://samfirm.shop/build/A185GXXS1AZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | ACR | Saudi Arabia | [A185GXXS1AZJ1](https://samfirm.shop/build/A185GXXS1AZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | XSG | United Arab Emirates | [A185GXXS1AZJ1](https://samfirm.shop/build/A185GXXS1AZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
-| XSP | Singapore | [A185GXXS1AZJ1](https://samfirm.shop/build/A185GXXS1AZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-30 |
-| SIN | Singapore | [A185GXXS1AZJ1](https://samfirm.shop/build/A185GXXS1AZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-30 |
-| STH | Singapore | [A185GXXS1AZJ1](https://samfirm.shop/build/A185GXXS1AZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-30 |
-| MM1 | Singapore | [A185GXXS1AZJ1](https://samfirm.shop/build/A185GXXS1AZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-30 |
 
 ## How to flash SM-A185G firmware
 

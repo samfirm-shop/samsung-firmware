@@ -7,7 +7,7 @@ update servers (FUS) for every model and CSC region.
 Each device links to its firmware page with all regions (CSC), older builds, changelog and the full
 AP/BL/CP/CSC package for Odin. Not affiliated with Samsung.
 
-Last update: 2026-12-01 02:30 UTC. Firmware for every other Galaxy model: [https://samfirm.shop](https://samfirm.shop?utm_source=github&utm_medium=referral&utm_campaign=readme).
+Last update: 2026-12-01 10:02 UTC. Firmware for every other Galaxy model: [https://samfirm.shop](https://samfirm.shop?utm_source=github&utm_medium=referral&utm_campaign=readme).
 
 ## Latest notable builds
 
@@ -39,11 +39,11 @@ Last update: 2026-12-01 02:30 UTC. Firmware for every other Galaxy model: [https
 | [Galaxy S25 Ultra](models/SM-S938B.md) | [SM-S938B firmware](https://samfirm.shop/model/SM-S938B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S938BXXSEDZK4 stock ROM download](https://samfirm.shop/build/S938BXXSEDZK4?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-12 |
 | [Galaxy S25](models/SM-S931B.md) | [SM-S931B firmware](https://samfirm.shop/model/SM-S931B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S931BXXSEDZK5 stock ROM download](https://samfirm.shop/build/S931BXXSEDZK5?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-12 |
 | [Galaxy S25+](models/SM-S936B.md) | [SM-S936B firmware](https://samfirm.shop/model/SM-S936B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S936BXXSEDZK4 stock ROM download](https://samfirm.shop/build/S936BXXSEDZK4?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-12 |
-| [Galaxy S24 Ultra](models/SM-S928B.md) | [SM-S928B firmware](https://samfirm.shop/model/SM-S928B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S928BXXS6EZK1 stock ROM download](https://samfirm.shop/build/S928BXXS6EZK1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-13 |
+| [Galaxy S24 Ultra](models/SM-S928B.md) | [SM-S928B firmware](https://samfirm.shop/model/SM-S928B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S928BXXS6EZK1 stock ROM download](https://samfirm.shop/build/S928BXXS6EZK1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-17 |
 | [Galaxy S24+](models/SM-S926B.md) | [SM-S926B firmware](https://samfirm.shop/model/SM-S926B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S926BXXSJEZK1 stock ROM download](https://samfirm.shop/build/S926BXXSJEZK1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-13 |
 | [Galaxy S24](models/SM-S921B.md) | [SM-S921B firmware](https://samfirm.shop/model/SM-S921B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S921BXXSJEZK1 stock ROM download](https://samfirm.shop/build/S921BXXSJEZK1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-13 |
 | [Galaxy S23 FE](models/SM-S711B.md) | [SM-S711B firmware](https://samfirm.shop/model/SM-S711B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S711BXXSKGZK1 stock ROM download](https://samfirm.shop/build/S711BXXSKGZK1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 16 | 2026-11 | 2026-11-22 |
-| [Galaxy S23 Ultra](models/SM-S918B.md) | [SM-S918B firmware](https://samfirm.shop/model/SM-S918B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S918BXXSAGZK4 stock ROM download](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-18 |
+| [Galaxy S23 Ultra](models/SM-S918B.md) | [SM-S918B firmware](https://samfirm.shop/model/SM-S918B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S918BXXSAGZK4 stock ROM download](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-19 |
 | [Galaxy S23](models/SM-S911B.md) | [SM-S911B firmware](https://samfirm.shop/model/SM-S911B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S911BXXSAGZK4 stock ROM download](https://samfirm.shop/build/S911BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-19 |
 | [Galaxy S23+](models/SM-S916B.md) | [SM-S916B firmware](https://samfirm.shop/model/SM-S916B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S916BXXSAGZK4 stock ROM download](https://samfirm.shop/build/S916BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-19 |
 
@@ -80,7 +80,7 @@ Last update: 2026-12-01 02:30 UTC. Firmware for every other Galaxy model: [https
 | [Galaxy Z Flip6](models/SM-F741B.md) | [SM-F741B firmware](https://samfirm.shop/model/SM-F741B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [F741BXXS4EZK4 stock ROM download](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-12 |
 | [Galaxy Z Flip5](models/SM-F731B.md) | [SM-F731B firmware](https://samfirm.shop/model/SM-F731B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [F731BXXS7HZK3 stock ROM download](https://samfirm.shop/build/F731BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-18 |
 | [Galaxy Z Fold6](models/SM-F956B.md) | [SM-F956B firmware](https://samfirm.shop/model/SM-F956B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [F956BXXS4EZK4 stock ROM download](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-18 |
-| [Galaxy Z Fold5](models/SM-F946B.md) | [SM-F946B firmware](https://samfirm.shop/model/SM-F946B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [F946BXXS7HZK3 stock ROM download](https://samfirm.shop/build/F946BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | - | 2026-11-17 |
+| [Galaxy Z Fold5](models/SM-F946B.md) | [SM-F946B firmware](https://samfirm.shop/model/SM-F946B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [F946BTBS7HZK3 stock ROM download](https://samfirm.shop/build/F946BTBS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | - | 2026-11-18 |
 
 ### Galaxy Tab firmware
 

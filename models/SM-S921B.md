@@ -37,6 +37,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | PNT | Peru | [S921BXXUIEZJD](https://samfirm.shop/build/S921BXXUIEZJD?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-12 |
 | PET | Peru | [S921BXXUIEZJD](https://samfirm.shop/build/S921BXXUIEZJD?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-12 |
 | PSN | Argentina | [S921BXXUIEZJD](https://samfirm.shop/build/S921BXXUIEZJD?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-12 |
+| XID | Indonesia | [S921BXXSJEZK1](https://samfirm.shop/build/S921BXXSJEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XME | Malaysia | [S921BXXSJEZK1](https://samfirm.shop/build/S921BXXSJEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | SKZ | Kazakhstan | [S921BXXSJEZK1](https://samfirm.shop/build/S921BXXSJEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | SLK | Sri Lanka | [S921BXXSJEZK1](https://samfirm.shop/build/S921BXXSJEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
@@ -95,7 +96,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | PLS | Poland | [S921BXXSJEZK1](https://samfirm.shop/build/S921BXXSJEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
 | SWC | Switzerland | [S921BXXSJEZK1](https://samfirm.shop/build/S921BXXSJEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
 | EUY | Europe | [S921BXXSJEZK1](https://samfirm.shop/build/S921BXXSJEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
-| XID | Indonesia | [S921BXXUIEZJD](https://samfirm.shop/build/S921BXXUIEZJD?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-27 |
 | CHT | Chile | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
 | DOR | Dominican Republic | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
 | CGU | Guatemala | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |

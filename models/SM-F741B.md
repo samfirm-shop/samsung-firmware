@@ -10,6 +10,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| ECO | Ecuador | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| EON | Trinidad & Tobago | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | COO | Colombia | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | CRC | Chile | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | ZTA | Brazil | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
@@ -84,15 +86,13 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | TOP | Montenegro | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | GTO | Guatemala | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | EUY | Europe | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
+| GLO | - | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-28 |
+| CGU | Guatemala | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-28 |
+| PGU | Guatemala | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-28 |
+| CDR | Dominican Republic | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-28 |
 | EBE | Ecuador | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-28 |
 | CTI | Argentina | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-28 |
-| EON | Trinidad & Tobago | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-28 |
-| ECO | Ecuador | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-28 |
 | CHO | Chile | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-28 |
-| CDR | Dominican Republic | [F741BXXS4EZJ1](https://samfirm.shop/build/F741BXXS4EZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
-| CGU | Guatemala | [F741BXXS4EZJ1](https://samfirm.shop/build/F741BXXS4EZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
-| PGU | Guatemala | [F741BXXS4EZJ1](https://samfirm.shop/build/F741BXXS4EZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
-| GLO | - | [F741BXXS4EZJ1](https://samfirm.shop/build/F741BXXS4EZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 
 ## How to flash SM-F741B firmware
 

@@ -79,6 +79,11 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | SFR | France | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
 | EUX | Europe | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
 | EUY | Europe | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
+| CDR | Dominican Republic | [S721BXXUFEZJ6](https://samfirm.shop/build/S721BXXUFEZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-26 |
+| IUS | Mexico | [S721BXXUFEZJ6](https://samfirm.shop/build/S721BXXUFEZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-26 |
+| TCE | Mexico | [S721BXXUFEZJ6](https://samfirm.shop/build/S721BXXUFEZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-26 |
+| MXO | Mexico | [S721BXXUFEZJ6](https://samfirm.shop/build/S721BXXUFEZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-26 |
+| TMM | Mexico | [S721BXXUFEZJ6](https://samfirm.shop/build/S721BXXUFEZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-26 |
 | COM | Colombia | [S721BXXUFEZJ6](https://samfirm.shop/build/S721BXXUFEZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-26 |
 | CHT | Chile | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | CHE | Chile | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
@@ -105,14 +110,9 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | SAM | Peru | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | PSP | Argentina | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | UPO | Uruguay | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
-| CDR | Dominican Republic | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | COL | Colombia | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | COO | Colombia | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | COB | Colombia | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
-| TMM | Mexico | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
-| TCE | Mexico | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
-| MXO | Mexico | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
-| IUS | Mexico | [S721BXXSFEZJ1](https://samfirm.shop/build/S721BXXSFEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | EVR | United Kingdom | [S721BXXU1AXI3](https://samfirm.shop/build/S721BXXU1AXI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 14 | - | 2024-09-12 |
 
 ## How to flash SM-S721B firmware

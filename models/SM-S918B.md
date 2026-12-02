@@ -14,6 +14,9 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | GTO | Guatemala | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | BVO | Bolivia | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | XID | Indonesia | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
+| XFA | South Africa | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
+| XFV | South Africa | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
+| XFE | South Africa | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | XME | Malaysia | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | XXV | Vietnam | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | NPL | Nepal | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
@@ -111,9 +114,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ZTA | Brazil | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | ZVV | Brazil | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | ZTM | Brazil | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
-| XFE | South Africa | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-27 |
-| XFV | South Africa | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-27 |
-| XFA | South Africa | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-27 |
 | CHL | Chile | [S918BXXSAFZI1](https://samfirm.shop/build/S918BXXSAFZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
 | CHE | Chile | [S918BXXSAFZI1](https://samfirm.shop/build/S918BXXSAFZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
 | CHO | Chile | [S918BXXSAFZI1](https://samfirm.shop/build/S918BXXSAFZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |

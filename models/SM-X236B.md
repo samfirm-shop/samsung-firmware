@@ -17,6 +17,9 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ARO | Argentina | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | COO | Colombia | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | GTO | Guatemala | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| XFA | South Africa | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
+| XNZ | New Zealand | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
+| XFV | South Africa | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | TGY | Hong Kong SAR China | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | BRI | Taiwan | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | XSA | Australia | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
@@ -58,9 +61,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | EUY | Europe | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | ECO | Ecuador | [X236BXXS7BZI3](https://samfirm.shop/build/X236BXXS7BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-10 |
 | MXO | Mexico | [X236BXXS7BZI3](https://samfirm.shop/build/X236BXXS7BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-10 |
-| XFV | South Africa | [X236BXXS7BZI3](https://samfirm.shop/build/X236BXXS7BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| XFA | South Africa | [X236BXXS7BZI3](https://samfirm.shop/build/X236BXXS7BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
-| XNZ | New Zealand | [X236BXXS7BZI3](https://samfirm.shop/build/X236BXXS7BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-09 |
 
 ## How to flash SM-X236B firmware
 

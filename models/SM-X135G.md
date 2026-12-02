@@ -11,6 +11,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
 | GTO | Guatemala | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-18 |
+| BRI | Taiwan | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-17 |
 | XSP | Singapore | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-16 |
 | SLK | Sri Lanka | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-16 |
 | NPL | Nepal | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-16 |
@@ -35,7 +36,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ACR | Saudi Arabia | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-16 |
 | ECO | Ecuador | [X135GDXS5BZJ1](https://samfirm.shop/build/X135GDXS5BZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-10-22 |
 | TGY | Hong Kong SAR China | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-17 |
-| BRI | Taiwan | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-17 |
 | UYO | Uruguay | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-16 |
 | CHO | Chile | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-16 |
 | ARO | Argentina | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-16 |

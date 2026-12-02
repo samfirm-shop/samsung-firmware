@@ -3,13 +3,15 @@
 Latest stock firmware for the Samsung Galaxy Z Flip5 (SM-F731B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [F731BXXS7HZK3 stock ROM download](https://samfirm.shop/build/F731BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-18
+- **Latest build:** [F731BXXS7HZK3 stock ROM download](https://samfirm.shop/build/F731BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-01
 - **All SM-F731B firmware** (older builds, changelog, every region): [Galaxy Z Flip5 firmware download](https://samfirm.shop/model/SM-F731B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-F731B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| MXO | Mexico | [F731BXXS7HZK3](https://samfirm.shop/build/F731BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
+| BVO | Bolivia | [F731BXXS7HZK3](https://samfirm.shop/build/F731BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
 | XID | Indonesia | [F731BXXS7HZK3](https://samfirm.shop/build/F731BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | GTO | Guatemala | [F731BXXS7HZK3](https://samfirm.shop/build/F731BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | TPA | Panama | [F731BXXS7HZK3](https://samfirm.shop/build/F731BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
@@ -106,12 +108,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | COL | Colombia | [F731BXXU7HZIJ](https://samfirm.shop/build/F731BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-28 |
 | COB | Colombia | [F731BXXU7HZIJ](https://samfirm.shop/build/F731BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-28 |
 | TCE | Mexico | [F731BXXU7HZIJ](https://samfirm.shop/build/F731BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-28 |
-| MXO | Mexico | [F731BXXU7HZIJ](https://samfirm.shop/build/F731BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-28 |
 | ZTM | Brazil | [F731BXXU7HZIJ](https://samfirm.shop/build/F731BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-28 |
 | ZTO | Brazil | [F731BXXU7HZIJ](https://samfirm.shop/build/F731BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-28 |
 | ZVV | Brazil | [F731BXXU7HZIJ](https://samfirm.shop/build/F731BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-28 |
 | ZTA | Brazil | [F731BXXU7HZIJ](https://samfirm.shop/build/F731BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-28 |
-| BVO | Bolivia | [F731BXXU7HZIJ](https://samfirm.shop/build/F731BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-28 |
 | WWA | - | [F731BXXU1AWG3](https://samfirm.shop/build/F731BXXU1AWG3?utm_source=github&utm_medium=referral&utm_campaign=model) | 13 | - | 2023-07-27 |
 | WWC | - | [F731BXXU1AWG3](https://samfirm.shop/build/F731BXXU1AWG3?utm_source=github&utm_medium=referral&utm_campaign=model) | 13 | - | 2023-07-27 |
 | WWD | - | [F731BXXU1AWG3](https://samfirm.shop/build/F731BXXU1AWG3?utm_source=github&utm_medium=referral&utm_campaign=model) | 13 | - | 2023-07-27 |

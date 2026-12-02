@@ -18,6 +18,13 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | GTO | Guatemala | [S921BXXSJEZK1](https://samfirm.shop/build/S921BXXSJEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
 | COM | Colombia | [S921BXXSJEZK1](https://samfirm.shop/build/S921BXXSJEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
 | ZTA | Brazil | [S921BXXSJEZK1](https://samfirm.shop/build/S921BXXSJEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
+| ECO | Ecuador | [S921BXXUIEZJD](https://samfirm.shop/build/S921BXXUIEZJD?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-12 |
+| EBE | Ecuador | [S921BXXUIEZJD](https://samfirm.shop/build/S921BXXUIEZJD?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-12 |
+| EON | Trinidad & Tobago | [S921BXXUIEZJD](https://samfirm.shop/build/S921BXXUIEZJD?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-12 |
+| MXO | Mexico | [S921BXXUIEZJD](https://samfirm.shop/build/S921BXXUIEZJD?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-12 |
+| TMM | Mexico | [S921BXXUIEZJD](https://samfirm.shop/build/S921BXXUIEZJD?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-12 |
+| TCE | Mexico | [S921BXXUIEZJD](https://samfirm.shop/build/S921BXXUIEZJD?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-12 |
+| IUS | Mexico | [S921BXXUIEZJD](https://samfirm.shop/build/S921BXXUIEZJD?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-12 |
 | COB | Colombia | [S921BXXUIEZJD](https://samfirm.shop/build/S921BXXUIEZJD?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-12 |
 | COL | Colombia | [S921BXXUIEZJD](https://samfirm.shop/build/S921BXXUIEZJD?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-12 |
 | UPO | Uruguay | [S921BXXUIEZJD](https://samfirm.shop/build/S921BXXUIEZJD?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-12 |
@@ -99,21 +106,14 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CHT | Chile | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
 | DOR | Dominican Republic | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
 | CGU | Guatemala | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
-| ECO | Ecuador | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
 | GLO | - | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
-| EBE | Ecuador | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
 | CRC | Chile | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
 | PGU | Guatemala | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
 | CHO | Chile | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
 | CHX | Chile | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
 | CHL | Chile | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
 | CHE | Chile | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
-| EON | Trinidad & Tobago | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
 | CDR | Dominican Republic | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
-| MXO | Mexico | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
-| TMM | Mexico | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
-| TCE | Mexico | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
-| IUS | Mexico | [S921BXXSIEZJ1](https://samfirm.shop/build/S921BXXSIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
 
 ## How to flash SM-S921B firmware
 

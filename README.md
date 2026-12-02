@@ -7,12 +7,15 @@ update servers (FUS) for every model and CSC region.
 Each device links to its firmware page with all regions (CSC), older builds, changelog and the full
 AP/BL/CP/CSC package for Odin. Not affiliated with Samsung.
 
-Last update: 2026-12-01 10:02 UTC. Firmware for every other Galaxy model: [https://samfirm.shop](https://samfirm.shop?utm_source=github&utm_medium=referral&utm_campaign=readme).
+Last update: 2026-12-02 02:30 UTC. Firmware for every other Galaxy model: [https://samfirm.shop](https://samfirm.shop?utm_source=github&utm_medium=referral&utm_campaign=readme).
 
 ## Latest notable builds
 
 | Date | Event | Device | Model firmware | Build | First region |
 |---|---|---|---|---|---|
+| 2026-12-01 | Android 17 | Galaxy M34 5G | [SM-M346B firmware](https://samfirm.shop/model/SM-M346B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [M346BXXUEGZK2 firmware download](https://samfirm.shop/build/M346BXXUEGZK2?utm_source=github&utm_medium=referral&utm_campaign=readme) | INS |
+| 2026-12-01 | Android 17 | Galaxy M34 5G | [SM-M346B1 firmware](https://samfirm.shop/model/SM-M346B1?utm_source=github&utm_medium=referral&utm_campaign=readme) | [M346B1DXUEGZK2 firmware download](https://samfirm.shop/build/M346B1DXUEGZK2?utm_source=github&utm_medium=referral&utm_campaign=readme) | XME |
+| 2026-12-01 | Android 17 | Galaxy M34 5G | [SM-M346B2 firmware](https://samfirm.shop/model/SM-M346B2?utm_source=github&utm_medium=referral&utm_campaign=readme) | [M346B2ZHUEGZK2 firmware download](https://samfirm.shop/build/M346B2ZHUEGZK2?utm_source=github&utm_medium=referral&utm_campaign=readme) | BRI |
 | 2026-11-30 | Android 17 | Galaxy Tab S10+ 5G | [SM-X828U firmware](https://samfirm.shop/model/SM-X828U?utm_source=github&utm_medium=referral&utm_campaign=readme) | [X828USQUBEZK4 firmware download](https://samfirm.shop/build/X828USQUBEZK4?utm_source=github&utm_medium=referral&utm_campaign=readme) | ASR |
 | 2026-11-30 | Android 17 | Galaxy Tab S6 Lite | [SM-P620 firmware](https://samfirm.shop/model/SM-P620?utm_source=github&utm_medium=referral&utm_campaign=readme) | [P620XXUEDZK6 firmware download](https://samfirm.shop/build/P620XXUEDZK6?utm_source=github&utm_medium=referral&utm_campaign=readme) | EUY |
 | 2026-11-30 | Android 17 | Galaxy Tab S9+ 5G | [SM-X818U firmware](https://samfirm.shop/model/SM-X818U?utm_source=github&utm_medium=referral&utm_campaign=readme) | [X818USQU7FZK5 firmware download](https://samfirm.shop/build/X818USQU7FZK5?utm_source=github&utm_medium=referral&utm_campaign=readme) | ATT |
@@ -20,9 +23,6 @@ Last update: 2026-12-01 10:02 UTC. Firmware for every other Galaxy model: [https
 | 2026-11-30 | Android 17 | Galaxy Tab A11 LTE | [SM-X135G firmware](https://samfirm.shop/model/SM-X135G?utm_source=github&utm_medium=referral&utm_campaign=readme) | [X135GDXU5CZK3 firmware download](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=readme) | ACR |
 | 2026-11-30 | Android 17 | Galaxy Tab A11 LTE | [SM-X135F firmware](https://samfirm.shop/model/SM-X135F?utm_source=github&utm_medium=referral&utm_campaign=readme) | [X135FXXU5CZK3 firmware download](https://samfirm.shop/build/X135FXXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=readme) | EUY |
 | 2026-11-30 | Android 17 | Galaxy Tab A11 | [SM-X130 firmware](https://samfirm.shop/model/SM-X130?utm_source=github&utm_medium=referral&utm_campaign=readme) | [X130XXU5CZK3 firmware download](https://samfirm.shop/build/X130XXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=readme) | EUY |
-| 2026-11-30 | Android 17 | Galaxy Tab Active5 5G | [SM-X308U firmware](https://samfirm.shop/model/SM-X308U?utm_source=github&utm_medium=referral&utm_campaign=readme) | [X308UUEUFEZK3 firmware download](https://samfirm.shop/build/X308UUEUFEZK3?utm_source=github&utm_medium=referral&utm_campaign=readme) | XAA |
-| 2026-11-30 | Android 17 | Galaxy A25 5G | [SM-A256U firmware](https://samfirm.shop/model/SM-A256U?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A256USQUEFZJ8 firmware download](https://samfirm.shop/build/A256USQUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=readme) | USC |
-| 2026-11-30 | Android 17 | Galaxy A25 5G | [SM-A256U1 firmware](https://samfirm.shop/model/SM-A256U1?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A256U1UEUEFZJ8 firmware download](https://samfirm.shop/build/A256U1UEUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=readme) | ATT |
 
 ## Popular Galaxy models
 
@@ -78,7 +78,7 @@ Last update: 2026-12-01 10:02 UTC. Firmware for every other Galaxy model: [https
 | [Galaxy Z Fold8 Ultra](models/SM-F976B.md) | [SM-F976B firmware](https://samfirm.shop/model/SM-F976B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [F976BXXS4AZK5 stock ROM download](https://samfirm.shop/build/F976BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-10 |
 | [Galaxy Z Flip8](models/SM-F776B.md) | [SM-F776B firmware](https://samfirm.shop/model/SM-F776B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [F776BXXS3AZK5 stock ROM download](https://samfirm.shop/build/F776BXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-10 |
 | [Galaxy Z Flip6](models/SM-F741B.md) | [SM-F741B firmware](https://samfirm.shop/model/SM-F741B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [F741BXXS4EZK4 stock ROM download](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-12 |
-| [Galaxy Z Flip5](models/SM-F731B.md) | [SM-F731B firmware](https://samfirm.shop/model/SM-F731B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [F731BXXS7HZK3 stock ROM download](https://samfirm.shop/build/F731BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-18 |
+| [Galaxy Z Flip5](models/SM-F731B.md) | [SM-F731B firmware](https://samfirm.shop/model/SM-F731B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [F731BXXS7HZK3 stock ROM download](https://samfirm.shop/build/F731BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-12-01 |
 | [Galaxy Z Fold6](models/SM-F956B.md) | [SM-F956B firmware](https://samfirm.shop/model/SM-F956B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [F956BXXS4EZK4 stock ROM download](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-18 |
 | [Galaxy Z Fold5](models/SM-F946B.md) | [SM-F946B firmware](https://samfirm.shop/model/SM-F946B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [F946BTBS7HZK3 stock ROM download](https://samfirm.shop/build/F946BTBS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | - | 2026-11-18 |
 
@@ -116,6 +116,11 @@ Last update: 2026-12-01 10:02 UTC. Firmware for every other Galaxy model: [https
 Download the full package for your model and region, unpack it and flash the AP, BL, CP and CSC files with
 Odin (Windows). Use HOME_CSC to keep your data, CSC for a clean install. The bootloader (binary) version of
 the new firmware must not be lower than the one on the device.
+
+## Samsung Firmware API
+
+Need every Galaxy model and CSC region, the full build history, new-build webhooks or file downloads in your
+website, app or GSM tool? See the [Samsung Firmware API](https://samfirm.shop/api-access?utm_source=github&utm_medium=referral&utm_campaign=api).
 
 ## License
 

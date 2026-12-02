@@ -73,6 +73,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | IUS | Mexico | [A376BXXS6BZJ2](https://samfirm.shop/build/A376BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-27 |
 | TCE | Mexico | [A376BXXS6BZJ2](https://samfirm.shop/build/A376BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-27 |
 | MXO | Mexico | [A376BXXS6BZJ2](https://samfirm.shop/build/A376BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-27 |
+| EON | Trinidad & Tobago | [A376BXXS6BZJ2](https://samfirm.shop/build/A376BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-21 |
+| ECO | Ecuador | [A376BXXS6BZJ2](https://samfirm.shop/build/A376BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-21 |
 | COO | Colombia | [A376BXXS6BZJ2](https://samfirm.shop/build/A376BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-21 |
 | GLO | - | [A376BXXS6BZJ2](https://samfirm.shop/build/A376BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-21 |
 | DOR | Dominican Republic | [A376BXXS6BZJ2](https://samfirm.shop/build/A376BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-21 |
@@ -82,8 +84,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | PEO | Peru | [A376BXXS6BZJ2](https://samfirm.shop/build/A376BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-21 |
 | SAM | Peru | [A376BXXS6BZJ2](https://samfirm.shop/build/A376BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-21 |
 | PET | Peru | [A376BXXS6BZJ2](https://samfirm.shop/build/A376BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-21 |
-| ECO | Ecuador | [A376BXXU5BZI6](https://samfirm.shop/build/A376BXXU5BZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
-| EON | Trinidad & Tobago | [A376BXXU5BZI6](https://samfirm.shop/build/A376BXXU5BZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | CRC | Chile | [A376BXXS5AZH5](https://samfirm.shop/build/A376BXXS5AZH5?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 | CHT | Chile | [A376BXXS5AZH5](https://samfirm.shop/build/A376BXXS5AZH5?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 | CHO | Chile | [A376BXXS5AZH5](https://samfirm.shop/build/A376BXXS5AZH5?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |

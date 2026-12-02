@@ -10,6 +10,15 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| XID | Indonesia | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| XSP | Singapore | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| XNZ | New Zealand | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| THL | Thailand | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| GLB | Philippines | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| XXV | Vietnam | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| PNG | Papua New Guinea | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| XTC | Philippines | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| VFJ | Fiji | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | XME | Malaysia | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | SKZ | Kazakhstan | [A085FXXS2AZI4](https://samfirm.shop/build/A085FXXS2AZI4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | SER | Russia | [A085FXXS2AZI4](https://samfirm.shop/build/A085FXXS2AZI4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
@@ -18,10 +27,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | BKD | Bangladesh | [A085FXXS2AZI2](https://samfirm.shop/build/A085FXXS2AZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-09-22 |
 | SLK | Sri Lanka | [A085FXXS2AZI3](https://samfirm.shop/build/A085FXXS2AZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-09-22 |
 | NPB | Nepal | [A085FXXS2AZI2](https://samfirm.shop/build/A085FXXS2AZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-09-22 |
-| XSP | Singapore | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | XSG | United Arab Emirates | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
-| XNZ | New Zealand | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
-| XID | Indonesia | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | XFA | South Africa | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | TUN | Tunisia | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | SOZ | - | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
@@ -44,12 +50,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | AFG | Afghanistan | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | ACR | Saudi Arabia | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | XFV | South Africa | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
-| XXV | Vietnam | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
-| XTC | Philippines | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
-| VFJ | Fiji | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
-| PNG | Papua New Guinea | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
-| GLB | Philippines | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
-| THL | Thailand | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 
 ## How to flash SM-A085F firmware
 

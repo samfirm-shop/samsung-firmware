@@ -10,10 +10,16 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| TCE | Mexico | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
+| PEO | Peru | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
+| ARO | Argentina | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
+| MXO | Mexico | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
+| BVO | Bolivia | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
+| ZTO | Brazil | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
 | GTO | Guatemala | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
 | INS | India | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | BRI | Taiwan | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| TGY | Hong Kong SAR China | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| TGY | Hong Kong | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | XXV | Vietnam | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | CAC | Uzbekistan | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | XTC | Philippines | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
@@ -27,15 +33,15 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | MWD | Morocco | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | XNZ | New Zealand | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | SOZ | - | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| CAU | Kazakhstan | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| CAU | Caucasus | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | THL | Thailand | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | XSP | Singapore | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | XME | Malaysia | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | XID | Indonesia | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| ILP | - | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| ILP | Lebanon | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | XSG | United Arab Emirates | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | XFV | South Africa | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| ACR | Saudi Arabia | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| ACR | Ghana | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | DKR | Kenya | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | TUN | Tunisia | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | ECT | Nigeria | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
@@ -49,12 +55,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | AFG | Afghanistan | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | ILO | Israel | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | EUY | Europe | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| ARO | Argentina | [X406BXXS8CZI2](https://samfirm.shop/build/X406BXXS8CZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-11 |
-| PEO | Peru | [X406BXXS8CZI2](https://samfirm.shop/build/X406BXXS8CZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-11 |
-| TCE | Mexico | [X406BXXS8CZI2](https://samfirm.shop/build/X406BXXS8CZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-11 |
-| MXO | Mexico | [X406BXXS8CZI2](https://samfirm.shop/build/X406BXXS8CZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-11 |
-| BVO | Bolivia | [X406BXXS8CZI2](https://samfirm.shop/build/X406BXXS8CZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-11 |
-| ZTO | Brazil | [X406BXXS8CZI2](https://samfirm.shop/build/X406BXXS8CZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-11 |
 
 ## How to flash SM-X406B firmware
 

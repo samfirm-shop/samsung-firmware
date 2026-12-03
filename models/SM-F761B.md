@@ -11,7 +11,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
 | TGP | Paraguay | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
-| PSP | Argentina | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
+| PSP | Paraguay | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | CTP | Paraguay | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | UPO | Uruguay | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | COM | Colombia | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
@@ -19,12 +19,12 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | COO | Colombia | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | ARO | Argentina | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | PGU | Guatemala | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
-| GLO | - | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
+| GLO | Guatemala | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | PSN | Argentina | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | CDR | Dominican Republic | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | ECO | Ecuador | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | PET | Peru | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
-| EON | Trinidad & Tobago | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
+| EON | Ecuador | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | UFN | Argentina | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | PEO | Peru | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
 | DOR | Dominican Republic | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-06 |
@@ -46,8 +46,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ECT | Nigeria | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | AFR | Kenya | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | DKR | Kenya | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| ACR | Saudi Arabia | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| CAU | Kazakhstan | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
+| ACR | Ghana | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
+| CAU | Caucasus | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | XFV | South Africa | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | XSG | United Arab Emirates | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | CAC | Uzbekistan | [F761BXXSECZK1](https://samfirm.shop/build/F761BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
@@ -88,7 +88,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | MWD | Morocco | [F761BXXS8AZC2](https://samfirm.shop/build/F761BXXS8AZC2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-03 | 2026-03-23 |
 | FWD | Morocco | [F761BXXS8AZC2](https://samfirm.shop/build/F761BXXS8AZC2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-03 | 2026-03-23 |
 | AFG | Afghanistan | [F761BXXS8AZC2](https://samfirm.shop/build/F761BXXS8AZC2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-03 | 2026-03-23 |
-| ILP | - | [F761BXXS3AYH3](https://samfirm.shop/build/F761BXXS3AYH3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2025-08 | 2025-08-21 |
+| ILP | Lebanon | [F761BXXS3AYH3](https://samfirm.shop/build/F761BXXS3AYH3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2025-08 | 2025-08-21 |
 | ILO | Israel | [F761BXXS3AYH3](https://samfirm.shop/build/F761BXXS3AYH3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2025-08 | 2025-08-21 |
 
 ## How to flash SM-F761B firmware

@@ -10,7 +10,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
-| ILP | - | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| ILP | Lebanon | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | ILO | Israel | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | STH | Singapore | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | SIN | Singapore | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
@@ -21,7 +21,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XSP | Singapore | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XID | Indonesia | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | BRI | Taiwan | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| TGY | Hong Kong SAR China | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| TGY | Hong Kong | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | SLK | Sri Lanka | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | INS | India | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | SOZ | - | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
@@ -33,7 +33,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ZTO | Brazil | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | GTO | Guatemala | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | BVO | Bolivia | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| CAU | Kazakhstan | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| CAU | Caucasus | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XSG | United Arab Emirates | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | AFG | Afghanistan | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | PAK | Pakistan | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
@@ -46,7 +46,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | EGY | Egypt | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | MID | Iraq | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | TUN | Tunisia | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| ACR | Saudi Arabia | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| ACR | Ghana | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | TUR | Turkey | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XXV | Vietnam | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XTC | Philippines | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |

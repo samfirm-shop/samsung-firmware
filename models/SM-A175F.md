@@ -19,7 +19,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XSA | Australia | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
 | PNG | Papua New Guinea | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
 | XNZ | New Zealand | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
-| CAU | Kazakhstan | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
+| CAU | Caucasus | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
 | XFA | South Africa | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
 | SIN | Singapore | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
 | STH | Singapore | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
@@ -34,10 +34,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | MWD | Morocco | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
 | TUR | Turkey | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
 | GLB | Philippines | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
-| ACR | Saudi Arabia | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
+| ACR | Ghana | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
 | AFR | Kenya | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
 | SER | Russia | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
-| ILP | - | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
+| ILP | Lebanon | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
 | ECT | Nigeria | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
 | ILO | Israel | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
 | XTC | Philippines | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
@@ -86,7 +86,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ECO | Ecuador | [A175FXXS7CZI4](https://samfirm.shop/build/A175FXXS7CZI4?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-13 |
 | PET | Peru | [A175FXXS7CZI4](https://samfirm.shop/build/A175FXXS7CZI4?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-13 |
 | EBE | Ecuador | [A175FXXS7CZI4](https://samfirm.shop/build/A175FXXS7CZI4?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-13 |
-| EON | Trinidad & Tobago | [A175FXXS7CZI4](https://samfirm.shop/build/A175FXXS7CZI4?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-13 |
+| EON | Ecuador | [A175FXXS7CZI4](https://samfirm.shop/build/A175FXXS7CZI4?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-13 |
 | XID | Indonesia | [A175FXXS7CZI4](https://samfirm.shop/build/A175FXXS7CZI4?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-10 |
 
 ## How to flash SM-A175F firmware

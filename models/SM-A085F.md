@@ -38,17 +38,17 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | MID | Iraq | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | LYS | Libya | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | KSA | Saudi Arabia | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
-| CAU | Kazakhstan | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
+| CAU | Caucasus | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | CAC | Uzbekistan | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | FWD | Morocco | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | ECT | Nigeria | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | ILO | Israel | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
-| ILP | - | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
+| ILP | Lebanon | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | EGY | Egypt | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | DKR | Kenya | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | AFR | Kenya | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | AFG | Afghanistan | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
-| ACR | Saudi Arabia | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
+| ACR | Ghana | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | XFV | South Africa | [A085FXXS2AZI1](https://samfirm.shop/build/A085FXXS2AZI1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 
 ## How to flash SM-A085F firmware

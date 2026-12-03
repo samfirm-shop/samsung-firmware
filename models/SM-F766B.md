@@ -12,12 +12,12 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 |---|---|---|---|---|---|
 | UPO | Uruguay | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | UFN | Argentina | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| PSP | Argentina | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
+| PSP | Paraguay | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | TGP | Paraguay | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | PSN | Argentina | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | PGU | Guatemala | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | CTP | Paraguay | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| GLO | - | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
+| GLO | Guatemala | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | CTI | Argentina | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | CRC | Chile | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | CGU | Guatemala | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
@@ -62,13 +62,13 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | VIP | Croatia | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | PLS | Poland | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | AFR | Kenya | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| CAU | Kazakhstan | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
+| CAU | Caucasus | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | DKR | Kenya | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | ECT | Nigeria | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | ILO | Israel | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| ILP | - | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
+| ILP | Lebanon | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | KSA | Saudi Arabia | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| ACR | Saudi Arabia | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
+| ACR | Ghana | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | MOT | Slovenia | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | SIM | Slovenia | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | EUX | Europe | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
@@ -81,7 +81,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | MET | Ireland | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | TOP | Montenegro | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | EUY | Europe | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| EON | Trinidad & Tobago | [F766BXXUDCZJB](https://samfirm.shop/build/F766BXXUDCZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-18 |
+| EON | Ecuador | [F766BXXUDCZJB](https://samfirm.shop/build/F766BXXUDCZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-18 |
 | EBE | Ecuador | [F766BXXUDCZJB](https://samfirm.shop/build/F766BXXUDCZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-18 |
 | ECO | Ecuador | [F766BXXUDCZJB](https://samfirm.shop/build/F766BXXUDCZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-18 |
 | CHO | Chile | [F766BXXUDCZJB](https://samfirm.shop/build/F766BXXUDCZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-18 |

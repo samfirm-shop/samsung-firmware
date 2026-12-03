@@ -35,7 +35,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | UFN | Argentina | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | COL | Colombia | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | DOR | Dominican Republic | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
-| GLO | - | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
+| GLO | Guatemala | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | COM | Colombia | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | MXO | Mexico | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | TCE | Mexico | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
@@ -62,7 +62,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | DKR | Kenya | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | XFV | South Africa | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | XFA | South Africa | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
-| ACR | Saudi Arabia | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
+| ACR | Ghana | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | INS | India | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-06 |
 | SLK | Sri Lanka | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-06 |
 | NPB | Nepal | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-06 |

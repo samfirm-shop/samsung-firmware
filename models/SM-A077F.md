@@ -21,8 +21,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | SEE | Serbia | [A077FXXS2BZK2](https://samfirm.shop/build/A077FXXS2BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XFV | South Africa | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | AFG | Afghanistan | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| CAU | Kazakhstan | [A077FXXS2BZK2](https://samfirm.shop/build/A077FXXS2BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| ACR | Saudi Arabia | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| CAU | Caucasus | [A077FXXS2BZK2](https://samfirm.shop/build/A077FXXS2BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| ACR | Ghana | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XFA | South Africa | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | PKD | Pakistan | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | TUR | Turkey | [A077FXXS2BZK2](https://samfirm.shop/build/A077FXXS2BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |

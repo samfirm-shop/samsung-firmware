@@ -1,15 +1,18 @@
-# Galaxy Tab S12+ 5G (SM-X846B) firmware: X846BXXU2AZJA, Android 17
+# Galaxy Tab S12+ 5G (SM-X846B) firmware: X846BXXS2AZK8, Android 17
 
 Latest stock firmware for the Samsung Galaxy Tab S12+ 5G (SM-X846B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [X846BXXU2AZJA stock ROM download](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-02
+- **Latest build:** [X846BXXS2AZK8 stock ROM download](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-17
 - **All SM-X846B firmware** (older builds, changelog, every region): [Galaxy Tab S12+ 5G firmware download](https://samfirm.shop/model/SM-X846B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-X846B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| EUX | Europe | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| TUR | Turkey | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| EUY | Europe | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | ECT | Nigeria | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
 | AFR | Kenya | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
 | DKR | Kenya | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
@@ -43,9 +46,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XID | Indonesia | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
 | TGY | Hong Kong | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
 | BRI | Taiwan | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
-| TUR | Turkey | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
-| EUX | Europe | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
-| EUY | Europe | [X846BXXU2AZJA](https://samfirm.shop/build/X846BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
 
 ## How to flash SM-X846B firmware
 

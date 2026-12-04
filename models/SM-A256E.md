@@ -15,6 +15,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | NPB | Nepal | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-01 |
 | BKD | Bangladesh | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-01 |
 | SLK | Sri Lanka | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-01 |
+| CGU | Guatemala | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | ZVV | Brazil | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | ZTA | Brazil | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | ZTO | Brazil | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
@@ -67,7 +68,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CHO | Chile | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 | CHL | Chile | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 | CHX | Chile | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| CGU | Guatemala | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 | CTU | Uruguay | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 | UFU | Uruguay | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 | ANC | Argentina | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |

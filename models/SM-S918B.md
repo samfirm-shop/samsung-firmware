@@ -10,6 +10,14 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| ARO | Argentina | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
+| CTI | Argentina | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
+| PSN | Argentina | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
+| UPO | Uruguay | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
+| UFN | Argentina | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
+| PSP | Paraguay | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
+| CTP | Paraguay | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
+| TGP | Paraguay | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | TPA | Panama | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | GTO | Guatemala | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | BVO | Bolivia | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
@@ -89,20 +97,12 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | UFU | Uruguay | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | ANC | Argentina | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | CTU | Uruguay | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
-| UPO | Uruguay | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
-| TGP | Paraguay | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
-| CTP | Paraguay | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
-| PSP | Paraguay | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | CDR | Dominican Republic | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | PEO | Peru | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | PET | Peru | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | PNT | Peru | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | SAM | Peru | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | COM | Colombia | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
-| CTI | Argentina | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
-| PSN | Argentina | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
-| UFN | Argentina | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
-| ARO | Argentina | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | COB | Colombia | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | COL | Colombia | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | COO | Colombia | [S918BXXUAGZIF](https://samfirm.shop/build/S918BXXUAGZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |

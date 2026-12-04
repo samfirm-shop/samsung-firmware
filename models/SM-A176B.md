@@ -26,6 +26,11 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XID | Indonesia | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
 | XTC | Philippines | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
 | GLB | Philippines | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-13 |
+| PET | Peru | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
+| PNT | Peru | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
+| PEO | Peru | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
+| SAM | Peru | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
+| CDR | Dominican Republic | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | PGU | Guatemala | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | COO | Colombia | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | PSN | Argentina | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
@@ -83,15 +88,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | EUX | Europe | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-06 |
 | SFR | France | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-06 |
 | CRC | Chile | [A176BXXS8CZI7](https://samfirm.shop/build/A176BXXS8CZI7?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-21 |
-| PET | Peru | [A176BXXS8CZI7](https://samfirm.shop/build/A176BXXS8CZI7?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-21 |
-| PNT | Peru | [A176BXXS8CZI7](https://samfirm.shop/build/A176BXXS8CZI7?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-21 |
-| PEO | Peru | [A176BXXS8CZI7](https://samfirm.shop/build/A176BXXS8CZI7?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-21 |
 | CHO | Chile | [A176BXXS8CZI7](https://samfirm.shop/build/A176BXXS8CZI7?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-21 |
-| SAM | Peru | [A176BXXS8CZI7](https://samfirm.shop/build/A176BXXS8CZI7?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-21 |
 | CHE | Chile | [A176BXXS8CZI7](https://samfirm.shop/build/A176BXXS8CZI7?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-21 |
 | CHL | Chile | [A176BXXS8CZI7](https://samfirm.shop/build/A176BXXS8CZI7?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-21 |
 | CHT | Chile | [A176BXXS8CZI7](https://samfirm.shop/build/A176BXXS8CZI7?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-21 |
-| CDR | Dominican Republic | [A176BXXS8CZI7](https://samfirm.shop/build/A176BXXS8CZI7?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-21 |
 
 ## How to flash SM-A176B firmware
 

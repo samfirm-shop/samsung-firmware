@@ -10,6 +10,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| PNT | Peru | [S938BXXSEDZK4](https://samfirm.shop/build/S938BXXSEDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| PEO | Peru | [S938BXXSEDZK4](https://samfirm.shop/build/S938BXXSEDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| SAM | Peru | [S938BXXSEDZK4](https://samfirm.shop/build/S938BXXSEDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| PET | Peru | [S938BXXSEDZK4](https://samfirm.shop/build/S938BXXSEDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | COB | Colombia | [S938BXXSEDZK4](https://samfirm.shop/build/S938BXXSEDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | PSN | Argentina | [S938BXXSEDZK4](https://samfirm.shop/build/S938BXXSEDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | ECO | Ecuador | [S938BXXSEDZK4](https://samfirm.shop/build/S938BXXSEDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
@@ -104,10 +108,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | IUS | Mexico | [S938BXXUDDZJB](https://samfirm.shop/build/S938BXXUDDZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
 | MXO | Mexico | [S938BXXUDDZJB](https://samfirm.shop/build/S938BXXUDDZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
 | TCE | Mexico | [S938BXXUDDZJB](https://samfirm.shop/build/S938BXXUDDZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
-| PEO | Peru | [S938BXXUDDZJB](https://samfirm.shop/build/S938BXXUDDZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
-| PNT | Peru | [S938BXXUDDZJB](https://samfirm.shop/build/S938BXXUDDZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
-| PET | Peru | [S938BXXUDDZJB](https://samfirm.shop/build/S938BXXUDDZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
-| SAM | Peru | [S938BXXUDDZJB](https://samfirm.shop/build/S938BXXUDDZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
 | CHT | Chile | [S938BXXSDDZJ1](https://samfirm.shop/build/S938BXXSDDZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
 | CHL | Chile | [S938BXXSDDZJ1](https://samfirm.shop/build/S938BXXSDDZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
 | CHE | Chile | [S938BXXSDDZJ1](https://samfirm.shop/build/S938BXXSDDZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |

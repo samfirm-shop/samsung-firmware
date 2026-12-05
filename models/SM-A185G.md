@@ -10,8 +10,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
-| BNG | Bangladesh | [A185GXXS2AZK5](https://samfirm.shop/build/A185GXXS2AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-26 |
-| BKD | Bangladesh | [A185GXXS2AZK5](https://samfirm.shop/build/A185GXXS2AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-26 |
+| BNG | Bangladesh | [A185GXXS2AZK5](https://samfirm.shop/build/A185GXXS2AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-26 |
+| BKD | Bangladesh | [A185GXXS2AZK5](https://samfirm.shop/build/A185GXXS2AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-26 |
 | PEO | Peru | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | MXO | Mexico | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | PET | Peru | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |

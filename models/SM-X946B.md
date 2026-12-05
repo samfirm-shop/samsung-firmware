@@ -10,9 +10,9 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
-| TUR | Turkey | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-17 |
-| EUX | Europe | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-17 |
-| EUY | Europe | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-17 |
+| TUR | Turkey | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| EUX | Europe | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| EUY | Europe | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | ECT | Nigeria | [X946BXXU2AZJA](https://samfirm.shop/build/X946BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
 | AFR | Kenya | [X946BXXU2AZJA](https://samfirm.shop/build/X946BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |
 | DKR | Kenya | [X946BXXU2AZJA](https://samfirm.shop/build/X946BXXU2AZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-02 |

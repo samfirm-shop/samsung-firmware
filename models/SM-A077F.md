@@ -10,7 +10,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
-| NPL | Nepal | [A077FXXS2BZK3](https://samfirm.shop/build/A077FXXS2BZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-18 |
+| NPL | Nepal | [A077FXXS2BZK3](https://samfirm.shop/build/A077FXXS2BZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | XSP | Singapore | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | EGY | Egypt | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | FWD | Morocco | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |

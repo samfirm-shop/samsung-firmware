@@ -10,10 +10,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
-| SLK | Sri Lanka | [A366EXXSDDZK5](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-16 |
-| NPB | Nepal | [A366EXXSDDZK5](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-16 |
-| BKD | Bangladesh | [A366EXXSDDZK5](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-16 |
-| INS | India | [A366EXXSDDZK5](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-16 |
+| SLK | Sri Lanka | [A366EXXSDDZK5](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
+| NPB | Nepal | [A366EXXSDDZK5](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
+| BKD | Bangladesh | [A366EXXSDDZK5](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
+| INS | India | [A366EXXSDDZK5](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | ZVV | Brazil | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | ZTM | Brazil | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | PSN | Argentina | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |

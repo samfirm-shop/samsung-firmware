@@ -7,7 +7,7 @@ update servers (FUS) for every model and CSC region.
 Each device links to its firmware page with all regions (CSC), older builds, changelog and the full
 AP/BL/CP/CSC package for Odin. Not affiliated with Samsung.
 
-Last update: 2026-12-05 02:30 UTC. Firmware for every other Galaxy model: [https://samfirm.shop](https://samfirm.shop?utm_source=github&utm_medium=referral&utm_campaign=readme).
+Last update: 2026-12-06 02:30 UTC. Firmware for every other Galaxy model: [https://samfirm.shop](https://samfirm.shop?utm_source=github&utm_medium=referral&utm_campaign=readme).
 
 ## Latest notable builds
 
@@ -59,7 +59,7 @@ Last update: 2026-12-05 02:30 UTC. Firmware for every other Galaxy model: [https
 | [Galaxy A18](models/SM-A185G.md) | [SM-A185G firmware](https://samfirm.shop/model/SM-A185G?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A185GXXS2AZK5 stock ROM download](https://samfirm.shop/build/A185GXXS2AZK5?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-26 |
 | [Galaxy A26 5G](models/SM-A266B.md) | [SM-A266B firmware](https://samfirm.shop/model/SM-A266B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A266BXXSDDZK4 stock ROM download](https://samfirm.shop/build/A266BXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-18 |
 | [Galaxy A36 5G](models/SM-A366E.md) | [SM-A366E firmware](https://samfirm.shop/model/SM-A366E?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A366EXXSDDZK5 stock ROM download](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-16 |
-| [Galaxy A08](models/SM-A085F.md) | [SM-A085F firmware](https://samfirm.shop/model/SM-A085F?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A085FXXS3AZK7 stock ROM download](https://samfirm.shop/build/A085FXXS3AZK7?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | - | 2026-11-18 |
+| [Galaxy A08](models/SM-A085F.md) | [SM-A085F firmware](https://samfirm.shop/model/SM-A085F?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A085FXXS3AZK7 stock ROM download](https://samfirm.shop/build/A085FXXS3AZK7?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-18 |
 | [Galaxy A55 5G](models/SM-A556E.md) | [SM-A556E firmware](https://samfirm.shop/model/SM-A556E?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A556EXXSJEZK2 stock ROM download](https://samfirm.shop/build/A556EXXSJEZK2?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-19 |
 | [Galaxy A56 5G](models/SM-A566B.md) | [SM-A566B firmware](https://samfirm.shop/model/SM-A566B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A566BXXSFDZK1 stock ROM download](https://samfirm.shop/build/A566BXXSFDZK1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-04 |
 | [Galaxy A35 5G](models/SM-A356E.md) | [SM-A356E firmware](https://samfirm.shop/model/SM-A356E?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A356EXXSCEZK2 stock ROM download](https://samfirm.shop/build/A356EXXSCEZK2?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-16 |

@@ -14,6 +14,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XID | Indonesia | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | TGY | Hong Kong | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | BRI | Taiwan | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| XNZ | New Zealand | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | BKD | Bangladesh | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | XFV | South Africa | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | XFA | South Africa | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
@@ -48,7 +49,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | MXO | Mexico | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-16 |
 | BVO | Bolivia | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-16 |
 | ZTO | Brazil | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-16 |
-| XNZ | New Zealand | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-08 |
 
 ## How to flash SM-X135G firmware
 

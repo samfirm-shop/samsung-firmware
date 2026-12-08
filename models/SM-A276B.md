@@ -10,6 +10,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| NPB | Nepal | [A276BXXS4BZK5](https://samfirm.shop/build/A276BXXS4BZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| SLK | Sri Lanka | [A276BXXS4BZK5](https://samfirm.shop/build/A276BXXS4BZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | BKD | Bangladesh | [A276BXXS4BZK5](https://samfirm.shop/build/A276BXXS4BZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | INS | India | [A276BXXS4BZK5](https://samfirm.shop/build/A276BXXS4BZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | EON | Ecuador | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
@@ -90,8 +92,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CHL | Chile | [A276BXXU3BZIF](https://samfirm.shop/build/A276BXXU3BZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHT | Chile | [A276BXXU3BZIF](https://samfirm.shop/build/A276BXXU3BZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHE | Chile | [A276BXXU3BZIF](https://samfirm.shop/build/A276BXXU3BZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
-| SLK | Sri Lanka | [A276BXXU3BZIF](https://samfirm.shop/build/A276BXXU3BZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
-| NPB | Nepal | [A276BXXU3BZIF](https://samfirm.shop/build/A276BXXU3BZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CRC | Chile | [A276BXXS3AZHF](https://samfirm.shop/build/A276BXXS3AZHF?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-14 |
 | CDR | Dominican Republic | [A276BXXS3AZHF](https://samfirm.shop/build/A276BXXS3AZHF?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-14 |
 

@@ -11,12 +11,12 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
 | GTO | Guatemala | [A376BXXU7BZK5](https://samfirm.shop/build/A376BXXU7BZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-29 |
+| XSP | Singapore | [A376BXXU7BZK4](https://samfirm.shop/build/A376BXXU7BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-26 |
+| MM1 | Singapore | [A376BXXU7BZK4](https://samfirm.shop/build/A376BXXU7BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-26 |
+| SIN | Singapore | [A376BXXU7BZK4](https://samfirm.shop/build/A376BXXU7BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-26 |
+| STH | Singapore | [A376BXXU7BZK4](https://samfirm.shop/build/A376BXXU7BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-26 |
 | ILO | Israel | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |
 | ILP | Lebanon | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |
-| XSP | Singapore | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |
-| MM1 | Singapore | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |
-| SIN | Singapore | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |
-| STH | Singapore | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |
 | XID | Indonesia | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |
 | XSG | United Arab Emirates | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |
 | AFG | Afghanistan | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |

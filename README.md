@@ -7,12 +7,14 @@ update servers (FUS) for every model and CSC region.
 Each device links to its firmware page with all regions (CSC), older builds, changelog and the full
 AP/BL/CP/CSC package for Odin. Not affiliated with Samsung.
 
-Last update: 2026-12-08 02:30 UTC. Firmware for every other Galaxy model: [https://samfirm.shop](https://samfirm.shop?utm_source=github&utm_medium=referral&utm_campaign=readme).
+Last update: 2026-12-09 02:30 UTC. Firmware for every other Galaxy model: [https://samfirm.shop](https://samfirm.shop?utm_source=github&utm_medium=referral&utm_campaign=readme).
 
 ## Latest notable builds
 
 | Date | Event | Device | Model firmware | Build | First region |
 |---|---|---|---|---|---|
+| 2026-12-08 | Android 17 | Galaxy F34 5G | [SM-E346B firmware](https://samfirm.shop/model/SM-E346B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [E346BXXUEGZK2 firmware download](https://samfirm.shop/build/E346BXXUEGZK2?utm_source=github&utm_medium=referral&utm_campaign=readme) | INS |
+| 2026-12-08 | Android 17 | Galaxy A15 5G | [SM-S156V firmware](https://samfirm.shop/model/SM-S156V?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S156VUDUDFZJD firmware download](https://samfirm.shop/build/S156VUDUDFZJD?utm_source=github&utm_medium=referral&utm_campaign=readme) | TFN |
 | 2026-12-07 | Android 17 | Galaxy F70 5G | [SM-E176E firmware](https://samfirm.shop/model/SM-E176E?utm_source=github&utm_medium=referral&utm_campaign=readme) | [E176EXXU1BZK6 firmware download](https://samfirm.shop/build/E176EXXU1BZK6?utm_source=github&utm_medium=referral&utm_campaign=readme) | INS |
 | 2026-12-07 | Android 17 | Galaxy A25 5G | [SM-S256VL firmware](https://samfirm.shop/model/SM-S256VL?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S256VLUDUEFZJ8 firmware download](https://samfirm.shop/build/S256VLUDUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=readme) | TFV |
 | 2026-12-07 | Android 17 | Galaxy Wide7 | [SM-M156S firmware](https://samfirm.shop/model/SM-M156S?utm_source=github&utm_medium=referral&utm_campaign=readme) | [M156SKSUAEZK7 firmware download](https://samfirm.shop/build/M156SKSUAEZK7?utm_source=github&utm_medium=referral&utm_campaign=readme) | SKC |
@@ -21,8 +23,6 @@ Last update: 2026-12-08 02:30 UTC. Firmware for every other Galaxy model: [https
 | 2026-12-01 | Android 17 | Galaxy M34 5G | [SM-M346B firmware](https://samfirm.shop/model/SM-M346B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [M346BXXUEGZK2 firmware download](https://samfirm.shop/build/M346BXXUEGZK2?utm_source=github&utm_medium=referral&utm_campaign=readme) | INS |
 | 2026-12-01 | Android 17 | Galaxy M34 5G | [SM-M346B1 firmware](https://samfirm.shop/model/SM-M346B1?utm_source=github&utm_medium=referral&utm_campaign=readme) | [M346B1DXUEGZK2 firmware download](https://samfirm.shop/build/M346B1DXUEGZK2?utm_source=github&utm_medium=referral&utm_campaign=readme) | XME |
 | 2026-12-01 | Android 17 | Galaxy M34 5G | [SM-M346B2 firmware](https://samfirm.shop/model/SM-M346B2?utm_source=github&utm_medium=referral&utm_campaign=readme) | [M346B2ZHUEGZK2 firmware download](https://samfirm.shop/build/M346B2ZHUEGZK2?utm_source=github&utm_medium=referral&utm_campaign=readme) | BRI |
-| 2026-11-30 | Android 17 | Galaxy Tab S10+ 5G | [SM-X828U firmware](https://samfirm.shop/model/SM-X828U?utm_source=github&utm_medium=referral&utm_campaign=readme) | [X828USQUBEZK4 firmware download](https://samfirm.shop/build/X828USQUBEZK4?utm_source=github&utm_medium=referral&utm_campaign=readme) | ASR |
-| 2026-11-30 | Android 17 | Galaxy Tab S6 Lite | [SM-P620 firmware](https://samfirm.shop/model/SM-P620?utm_source=github&utm_medium=referral&utm_campaign=readme) | [P620XXUEDZK6 firmware download](https://samfirm.shop/build/P620XXUEDZK6?utm_source=github&utm_medium=referral&utm_campaign=readme) | EUY |
 
 ## Popular Galaxy models
 
@@ -51,7 +51,7 @@ Last update: 2026-12-08 02:30 UTC. Firmware for every other Galaxy model: [https
 
 | Device | Model firmware | Latest firmware download | Android | Security patch | Build date |
 |---|---|---|---|---|---|
-| [Galaxy A57 5G](models/SM-A576B.md) | [SM-A576B firmware](https://samfirm.shop/model/SM-A576B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A576BXXS7BZK2 stock ROM download](https://samfirm.shop/build/A576BXXS7BZK2?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-19 |
+| [Galaxy A57 5G](models/SM-A576B.md) | [SM-A576B firmware](https://samfirm.shop/model/SM-A576B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A576BXXU7BZK2 stock ROM download](https://samfirm.shop/build/A576BXXU7BZK2?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-25 |
 | [Galaxy A27 5G](models/SM-A276B.md) | [SM-A276B firmware](https://samfirm.shop/model/SM-A276B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A276BXXS4BZK5 stock ROM download](https://samfirm.shop/build/A276BXXS4BZK5?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-17 |
 | [Galaxy A37 5G](models/SM-A376B.md) | [SM-A376B firmware](https://samfirm.shop/model/SM-A376B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A376BXXU7BZK5 stock ROM download](https://samfirm.shop/build/A376BXXU7BZK5?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | - | 2026-11-29 |
 | [Galaxy A17 5G](models/SM-A176B.md) | [SM-A176B firmware](https://samfirm.shop/model/SM-A176B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A176BXXS8DZK6 stock ROM download](https://samfirm.shop/build/A176BXXS8DZK6?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | - | 2026-11-25 |
@@ -63,7 +63,7 @@ Last update: 2026-12-08 02:30 UTC. Firmware for every other Galaxy model: [https
 | [Galaxy A55 5G](models/SM-A556E.md) | [SM-A556E firmware](https://samfirm.shop/model/SM-A556E?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A556EXXSJEZK2 stock ROM download](https://samfirm.shop/build/A556EXXSJEZK2?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-19 |
 | [Galaxy A56 5G](models/SM-A566B.md) | [SM-A566B firmware](https://samfirm.shop/model/SM-A566B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A566BXXSFDZK1 stock ROM download](https://samfirm.shop/build/A566BXXSFDZK1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-04 |
 | [Galaxy A35 5G](models/SM-A356E.md) | [SM-A356E firmware](https://samfirm.shop/model/SM-A356E?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A356EXXSCEZK2 stock ROM download](https://samfirm.shop/build/A356EXXSCEZK2?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-16 |
-| [Galaxy A25 5G](models/SM-A256E.md) | [SM-A256E firmware](https://samfirm.shop/model/SM-A256E?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A256EXXUEFZJ8 stock ROM download](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-10 | 2026-11-02 |
+| [Galaxy A25 5G](models/SM-A256E.md) | [SM-A256E firmware](https://samfirm.shop/model/SM-A256E?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A256EXXSEFZK5 stock ROM download](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-19 |
 | [Galaxy A07](models/SM-A075F.md) | [SM-A075F firmware](https://samfirm.shop/model/SM-A075F?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A075FXXS7DZK4 stock ROM download](https://samfirm.shop/build/A075FXXS7DZK4?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-22 |
 | [Galaxy A07s](models/SM-A077F.md) | [SM-A077F firmware](https://samfirm.shop/model/SM-A077F?utm_source=github&utm_medium=referral&utm_campaign=readme) | [A077FXXS2BZK3 stock ROM download](https://samfirm.shop/build/A077FXXS2BZK3?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-18 |
 

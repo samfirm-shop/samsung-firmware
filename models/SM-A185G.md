@@ -18,6 +18,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | MID | Iraq | [A185GXXU2AZL2](https://samfirm.shop/build/A185GXXU2AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
 | BNG | Bangladesh | [A185GXXS2AZK5](https://samfirm.shop/build/A185GXXS2AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-26 |
 | BKD | Bangladesh | [A185GXXS2AZK5](https://samfirm.shop/build/A185GXXS2AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-26 |
+| COL | Colombia | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | PEO | Peru | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | MXO | Mexico | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | PET | Peru | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
@@ -61,7 +62,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CHO | Chile | [A185GXXU1AZJ3](https://samfirm.shop/build/A185GXXU1AZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-10-08 |
 | PGU | Guatemala | [A185GXXS1AZJ1](https://samfirm.shop/build/A185GXXS1AZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | ECO | Ecuador | [A185GXXS1AZJ1](https://samfirm.shop/build/A185GXXS1AZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
-| COL | Colombia | [A185GXXS1AZJ1](https://samfirm.shop/build/A185GXXS1AZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | COM | Colombia | [A185GXXS1AZJ1](https://samfirm.shop/build/A185GXXS1AZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | XFV | South Africa | [A185GXXS1AZJ1](https://samfirm.shop/build/A185GXXS1AZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |
 | XFA | South Africa | [A185GXXS1AZJ1](https://samfirm.shop/build/A185GXXS1AZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-01 |

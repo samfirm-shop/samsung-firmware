@@ -94,11 +94,11 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | GLB | Philippines | [S731BXXSBCZK3](https://samfirm.shop/build/S731BXXSBCZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
 | XTC | Philippines | [S731BXXSBCZK3](https://samfirm.shop/build/S731BXXSBCZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
 | XSA | Australia | [S731BXXSBCZK3](https://samfirm.shop/build/S731BXXSBCZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
+| CHL | Chile | [S731BXXUACZJC](https://samfirm.shop/build/S731BXXUACZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| CHE | Chile | [S731BXXUACZJC](https://samfirm.shop/build/S731BXXUACZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| CHO | Chile | [S731BXXUACZJC](https://samfirm.shop/build/S731BXXUACZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| CHT | Chile | [S731BXXUACZJC](https://samfirm.shop/build/S731BXXUACZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | PGU | Guatemala | [S731BXXUACZJC](https://samfirm.shop/build/S731BXXUACZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
-| CHL | Chile | [S731BXXS9CZJ2](https://samfirm.shop/build/S731BXXS9CZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
-| CHE | Chile | [S731BXXS9CZJ2](https://samfirm.shop/build/S731BXXS9CZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
-| CHO | Chile | [S731BXXS9CZJ2](https://samfirm.shop/build/S731BXXS9CZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
-| CHT | Chile | [S731BXXS9CZJ2](https://samfirm.shop/build/S731BXXS9CZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
 
 ## How to flash SM-S731B firmware
 

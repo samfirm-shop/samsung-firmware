@@ -10,6 +10,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| XID | Indonesia | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | VFJ | Fiji | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | PNG | Papua New Guinea | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | XNZ | New Zealand | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
@@ -45,7 +46,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CGU | Guatemala | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
 | BVO | Bolivia | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
 | GTO | Guatemala | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-20 |
-| XID | Indonesia | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
 | XFA | South Africa | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
 | TKD | - | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
 | XFV | South Africa | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |

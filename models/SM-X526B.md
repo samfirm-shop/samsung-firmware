@@ -1,16 +1,20 @@
-# Galaxy Tab S10 FE 5G (SM-X526B) firmware: X526BXXSBCZK1, Android 16
+# Galaxy Tab S10 FE 5G (SM-X526B) firmware: X526BXXUBDZK2, Android 17
 
 Latest stock firmware for the Samsung Galaxy Tab S10 FE 5G (SM-X526B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [X526BXXSBCZK1 stock ROM download](https://samfirm.shop/build/X526BXXSBCZK1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 16, built 2026-11-17
+- **Latest build:** [X526BXXUBDZK2 stock ROM download](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-25
 - **All SM-X526B firmware** (older builds, changelog, every region): [Galaxy Tab S10 FE 5G firmware download](https://samfirm.shop/model/SM-X526B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-X526B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
-| TCE | Mexico | [X526BXXSBCZK1](https://samfirm.shop/build/X526BXXSBCZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-11-17 |
+| MM1 | Singapore | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-25 |
+| SIN | Singapore | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-25 |
+| STH | Singapore | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-25 |
+| XSP | Singapore | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-25 |
+| TCE | Mexico | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
 | ILO | Israel | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | ECT | Nigeria | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XFV | South Africa | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
@@ -27,10 +31,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | UPO | Uruguay | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | PEO | Peru | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | MXO | Mexico | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| MM1 | Singapore | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| SIN | Singapore | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| STH | Singapore | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| XSP | Singapore | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XSA | Australia | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | BRI | Taiwan | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | TGY | Hong Kong | [X526BXXUBDZK2](https://samfirm.shop/build/X526BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |

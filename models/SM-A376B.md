@@ -42,6 +42,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XNZ | New Zealand | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |
 | THL | Thailand | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |
 | GLB | Philippines | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-05 |
+| EON | Ecuador | [A376BXXS7BZK2](https://samfirm.shop/build/A376BXXS7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
+| ECO | Ecuador | [A376BXXS7BZK2](https://samfirm.shop/build/A376BXXS7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | PSP | Paraguay | [A376BXXS7BZK2](https://samfirm.shop/build/A376BXXS7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | IUS | Mexico | [A376BXXS7BZK2](https://samfirm.shop/build/A376BXXS7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | MXO | Mexico | [A376BXXS7BZK2](https://samfirm.shop/build/A376BXXS7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
@@ -82,8 +84,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | BOG | France | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | PLS | Poland | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | EUY | Europe | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| EON | Ecuador | [A376BXXS6BZJ2](https://samfirm.shop/build/A376BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-21 |
-| ECO | Ecuador | [A376BXXS6BZJ2](https://samfirm.shop/build/A376BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-21 |
 | CRC | Chile | [A376BXXS5AZH5](https://samfirm.shop/build/A376BXXS5AZH5?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 | CHT | Chile | [A376BXXS5AZH5](https://samfirm.shop/build/A376BXXS5AZH5?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 | CHO | Chile | [A376BXXS5AZH5](https://samfirm.shop/build/A376BXXS5AZH5?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |

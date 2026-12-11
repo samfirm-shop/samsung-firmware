@@ -54,6 +54,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XSA | Australia | [A356EXXSCEZK2](https://samfirm.shop/build/A356EXXSCEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
 | XNZ | New Zealand | [A356EXXSCEZK2](https://samfirm.shop/build/A356EXXSCEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
 | XME | Malaysia | [A356EXXSCEZK2](https://samfirm.shop/build/A356EXXSCEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
+| UYO | Uruguay | [A356EXXUBEZJ2](https://samfirm.shop/build/A356EXXUBEZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
+| ANC | Argentina | [A356EXXUBEZJ2](https://samfirm.shop/build/A356EXXUBEZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
+| UFU | Uruguay | [A356EXXUBEZJ2](https://samfirm.shop/build/A356EXXUBEZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
+| CTU | Uruguay | [A356EXXUBEZJ2](https://samfirm.shop/build/A356EXXUBEZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
 | SAM | Peru | [A356EXXUBEZJ2](https://samfirm.shop/build/A356EXXUBEZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
 | COO | Colombia | [A356EXXUBEZJ2](https://samfirm.shop/build/A356EXXUBEZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
 | PEO | Peru | [A356EXXUBEZJ2](https://samfirm.shop/build/A356EXXUBEZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-08 |
@@ -93,10 +97,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | EON | Ecuador | [A356EXXSBDZH1](https://samfirm.shop/build/A356EXXSBDZH1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-25 |
 | ECO | Ecuador | [A356EXXSBDZH1](https://samfirm.shop/build/A356EXXSBDZH1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-25 |
 | DOR | Dominican Republic | [A356EXXSBDZH1](https://samfirm.shop/build/A356EXXSBDZH1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-25 |
-| UYO | Uruguay | [A356EXXSBDZH1](https://samfirm.shop/build/A356EXXSBDZH1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-19 |
-| ANC | Argentina | [A356EXXSBDZH1](https://samfirm.shop/build/A356EXXSBDZH1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-19 |
-| CTU | Uruguay | [A356EXXSBDZH1](https://samfirm.shop/build/A356EXXSBDZH1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-19 |
-| UFU | Uruguay | [A356EXXSBDZH1](https://samfirm.shop/build/A356EXXSBDZH1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-19 |
 | CDR | Dominican Republic | [A356EXXU3AXH3](https://samfirm.shop/build/A356EXXU3AXH3?utm_source=github&utm_medium=referral&utm_campaign=model) | 14 | 2024-07 | 2024-08-26 |
 
 ## How to flash SM-A356E firmware

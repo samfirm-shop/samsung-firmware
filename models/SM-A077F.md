@@ -1,29 +1,30 @@
-# Galaxy A07s (SM-A077F) firmware: A077FXXS2BZK3, Android 17
+# Galaxy A07s (SM-A077F) firmware: A077FXXS3BZL1, Android 17
 
 Latest stock firmware for the Samsung Galaxy A07s (SM-A077F) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [A077FXXS2BZK3 stock ROM download](https://samfirm.shop/build/A077FXXS2BZK3?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-18
+- **Latest build:** [A077FXXS3BZL1 stock ROM download](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-06
 - **All SM-A077F firmware** (older builds, changelog, every region): [Galaxy A07s firmware download](https://samfirm.shop/model/SM-A077F?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-A077F firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| XFV | South Africa | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
+| ACR | Ghana | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
+| AFR | Kenya | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
+| DKR | Kenya | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
+| XFA | South Africa | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
+| ECT | Nigeria | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | NPL | Nepal | [A077FXXS2BZK3](https://samfirm.shop/build/A077FXXS2BZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | XSP | Singapore | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | EGY | Egypt | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | FWD | Morocco | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| DKR | Kenya | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | KSA | Saudi Arabia | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | CAC | Uzbekistan | [A077FXXS2BZK2](https://samfirm.shop/build/A077FXXS2BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| AFR | Kenya | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | SEE | Serbia | [A077FXXS2BZK2](https://samfirm.shop/build/A077FXXS2BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| XFV | South Africa | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | AFG | Afghanistan | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | CAU | Caucasus | [A077FXXS2BZK2](https://samfirm.shop/build/A077FXXS2BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| ACR | Ghana | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| XFA | South Africa | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | PKD | Pakistan | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | TUR | Turkey | [A077FXXS2BZK2](https://samfirm.shop/build/A077FXXS2BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | VFJ | Fiji | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
@@ -38,7 +39,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | SKZ | Kazakhstan | [A077FXXS2BZK2](https://samfirm.shop/build/A077FXXS2BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | SER | Russia | [A077FXXS2BZK2](https://samfirm.shop/build/A077FXXS2BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XSG | United Arab Emirates | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| ECT | Nigeria | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | GLB | Philippines | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XXV | Vietnam | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XTC | Philippines | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |

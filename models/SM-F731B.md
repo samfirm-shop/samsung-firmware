@@ -10,6 +10,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| COM | Colombia | [F731BXXS7HZK3](https://samfirm.shop/build/F731BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
 | UFU | Uruguay | [F731BXXS7HZK3](https://samfirm.shop/build/F731BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
 | UYO | Uruguay | [F731BXXS7HZK3](https://samfirm.shop/build/F731BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
 | UFN | Argentina | [F731BXXS7HZK3](https://samfirm.shop/build/F731BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
@@ -111,7 +112,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CHT | Chile | [F731BXXU7HZIJ](https://samfirm.shop/build/F731BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-28 |
 | CHX | Chile | [F731BXXU7HZIJ](https://samfirm.shop/build/F731BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-28 |
 | CHL | Chile | [F731BXXU7HZIJ](https://samfirm.shop/build/F731BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-28 |
-| COM | Colombia | [F731BXXU7HZIJ](https://samfirm.shop/build/F731BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-28 |
 | WWA | - | [F731BXXU1AWG3](https://samfirm.shop/build/F731BXXU1AWG3?utm_source=github&utm_medium=referral&utm_campaign=model) | 13 | - | 2023-07-27 |
 | WWC | - | [F731BXXU1AWG3](https://samfirm.shop/build/F731BXXU1AWG3?utm_source=github&utm_medium=referral&utm_campaign=model) | 13 | - | 2023-07-27 |
 | WWD | - | [F731BXXU1AWG3](https://samfirm.shop/build/F731BXXU1AWG3?utm_source=github&utm_medium=referral&utm_campaign=model) | 13 | - | 2023-07-27 |

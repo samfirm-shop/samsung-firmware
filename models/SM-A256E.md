@@ -3,13 +3,21 @@
 Latest stock firmware for the Samsung Galaxy A25 5G (SM-A256E) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [A256EXXSEFZK5 stock ROM download](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-24
+- **Latest build:** [A256EXXSEFZK5 stock ROM download](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-01
 - **All SM-A256E firmware** (older builds, changelog, every region): [Galaxy A25 5G firmware download](https://samfirm.shop/model/SM-A256E?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-A256E firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| TMM | Mexico | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
+| IUS | Mexico | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
+| GTO | Guatemala | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
+| BVO | Bolivia | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
+| TCE | Mexico | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
+| TPA | Panama | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
+| CGU | Guatemala | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
+| MXO | Mexico | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
 | XID | Indonesia | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-24 |
 | SKZ | Kazakhstan | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-22 |
 | CAU | Caucasus | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-22 |
@@ -37,20 +45,12 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | SLK | Sri Lanka | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | BKD | Bangladesh | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | INS | India | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
-| TMM | Mexico | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
-| IUS | Mexico | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | PGU | Guatemala | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
-| TCE | Mexico | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | COM | Colombia | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
-| MXO | Mexico | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
-| GTO | Guatemala | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
-| CGU | Guatemala | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | ZVV | Brazil | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | ZTA | Brazil | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | ZTO | Brazil | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | ZTM | Brazil | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
-| BVO | Bolivia | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
-| TPA | Panama | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | ILO | Israel | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | ILP | Lebanon | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | TUR | Turkey | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |

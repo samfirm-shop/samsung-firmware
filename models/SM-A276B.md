@@ -1,15 +1,19 @@
-# Galaxy A27 5G (SM-A276B) firmware: A276BXXS4BZK5, Android 17
+# Galaxy A27 5G (SM-A276B) firmware: A276BXXU4BZK6, Android 17
 
 Latest stock firmware for the Samsung Galaxy A27 5G (SM-A276B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [A276BXXS4BZK5 stock ROM download](https://samfirm.shop/build/A276BXXS4BZK5?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-17
+- **Latest build:** [A276BXXU4BZK6 stock ROM download](https://samfirm.shop/build/A276BXXU4BZK6?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-08
 - **All SM-A276B firmware** (older builds, changelog, every region): [Galaxy A27 5G firmware download](https://samfirm.shop/model/SM-A276B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-A276B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| XSP | Singapore | [A276BXXU4BZK6](https://samfirm.shop/build/A276BXXU4BZK6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-08 |
+| STH | Singapore | [A276BXXU4BZK6](https://samfirm.shop/build/A276BXXU4BZK6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-08 |
+| MM1 | Singapore | [A276BXXU4BZK6](https://samfirm.shop/build/A276BXXU4BZK6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-08 |
+| SIN | Singapore | [A276BXXU4BZK6](https://samfirm.shop/build/A276BXXU4BZK6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-08 |
 | NPB | Nepal | [A276BXXS4BZK5](https://samfirm.shop/build/A276BXXS4BZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | SLK | Sri Lanka | [A276BXXS4BZK5](https://samfirm.shop/build/A276BXXS4BZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | BKD | Bangladesh | [A276BXXS4BZK5](https://samfirm.shop/build/A276BXXS4BZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
@@ -56,9 +60,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CAU | Caucasus | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | AFR | Kenya | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | AFG | Afghanistan | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| STH | Singapore | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | THL | Thailand | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| MM1 | Singapore | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | SER | Russia | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | SOZ | - | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | XME | Malaysia | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
@@ -67,7 +69,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ACR | Ghana | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | XXV | Vietnam | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | XTC | Philippines | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| XSP | Singapore | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | XSG | United Arab Emirates | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | CAC | Uzbekistan | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | VFJ | Fiji | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
@@ -80,7 +81,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | TUN | Tunisia | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | KSA | Saudi Arabia | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | ILO | Israel | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| SIN | Singapore | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | ILP | Lebanon | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | XNZ | New Zealand | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | TUR | Turkey | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |

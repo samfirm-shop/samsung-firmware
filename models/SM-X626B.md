@@ -1,16 +1,16 @@
-# Galaxy Tab S10 FE+ 5G (SM-X626B) firmware: X626BXXSBCZK1, Android 16
+# Galaxy Tab S10 FE+ 5G (SM-X626B) firmware: X626BXXUBDZK2, Android 17
 
 Latest stock firmware for the Samsung Galaxy Tab S10 FE+ 5G (SM-X626B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [X626BXXSBCZK1 stock ROM download](https://samfirm.shop/build/X626BXXSBCZK1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 16, built 2026-11-17
+- **Latest build:** [X626BXXUBDZK2 stock ROM download](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-23
 - **All SM-X626B firmware** (older builds, changelog, every region): [Galaxy Tab S10 FE+ 5G firmware download](https://samfirm.shop/model/SM-X626B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-X626B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
-| TCE | Mexico | [X626BXXSBCZK1](https://samfirm.shop/build/X626BXXSBCZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-11-17 |
+| TCE | Mexico | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
 | XNZ | New Zealand | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XID | Indonesia | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | ECT | Nigeria | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |

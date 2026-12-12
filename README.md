@@ -7,7 +7,7 @@ update servers (FUS) for every model and CSC region.
 Each device links to its firmware page with all regions (CSC), older builds, changelog and the full
 AP/BL/CP/CSC package for Odin. Not affiliated with Samsung.
 
-Last update: 2026-12-11 02:30 UTC. Firmware for every other Galaxy model: [https://samfirm.shop](https://samfirm.shop?utm_source=github&utm_medium=referral&utm_campaign=readme).
+Last update: 2026-12-12 02:30 UTC. Firmware for every other Galaxy model: [https://samfirm.shop](https://samfirm.shop?utm_source=github&utm_medium=referral&utm_campaign=readme).
 
 ## Latest notable builds
 
@@ -37,7 +37,7 @@ Last update: 2026-12-11 02:30 UTC. Firmware for every other Galaxy model: [https
 | [Galaxy S26 FE](models/SM-S741B.md) | [SM-S741B firmware](https://samfirm.shop/model/SM-S741B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S741BXXS3AZK1 stock ROM download](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-05 |
 | [Galaxy S24 FE](models/SM-S721B.md) | [SM-S721B firmware](https://samfirm.shop/model/SM-S721B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S721BXXSGEZK1 stock ROM download](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-23 |
 | [Galaxy S25 Ultra](models/SM-S938B.md) | [SM-S938B firmware](https://samfirm.shop/model/SM-S938B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S938BXXSEDZL1 stock ROM download](https://samfirm.shop/build/S938BXXSEDZL1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-12 | 2026-12-09 |
-| [Galaxy S25](models/SM-S931B.md) | [SM-S931B firmware](https://samfirm.shop/model/SM-S931B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S931BXXSEDZL1 stock ROM download](https://samfirm.shop/build/S931BXXSEDZL1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-12 | 2026-12-02 |
+| [Galaxy S25](models/SM-S931B.md) | [SM-S931B firmware](https://samfirm.shop/model/SM-S931B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S931BXXSEDZL1 stock ROM download](https://samfirm.shop/build/S931BXXSEDZL1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-12 | 2026-12-09 |
 | [Galaxy S25+](models/SM-S936B.md) | [SM-S936B firmware](https://samfirm.shop/model/SM-S936B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S936BXXSEDZL1 stock ROM download](https://samfirm.shop/build/S936BXXSEDZL1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-12 | 2026-12-09 |
 | [Galaxy S24 Ultra](models/SM-S928B.md) | [SM-S928B firmware](https://samfirm.shop/model/SM-S928B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S928BXXS6EZK1 stock ROM download](https://samfirm.shop/build/S928BXXS6EZK1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-17 |
 | [Galaxy S24+](models/SM-S926B.md) | [SM-S926B firmware](https://samfirm.shop/model/SM-S926B?utm_source=github&utm_medium=referral&utm_campaign=readme) | [S926BXXSJEZK1 stock ROM download](https://samfirm.shop/build/S926BXXSJEZK1?utm_source=github&utm_medium=referral&utm_campaign=readme) | 17 | 2026-11 | 2026-11-13 |

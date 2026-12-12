@@ -14,6 +14,17 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | NPB | Nepal | [A366EXXSDDZK5](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | BKD | Bangladesh | [A366EXXSDDZK5](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | INS | India | [A366EXXSDDZK5](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
+| CRC | Chile | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| DOR | Dominican Republic | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| PGU | Guatemala | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| GLO | Guatemala | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| COL | Colombia | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| CGU | Guatemala | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| COO | Colombia | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| ECO | Ecuador | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| EBE | Ecuador | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| COB | Colombia | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| EON | Ecuador | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | PNT | Peru | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | PEO | Peru | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | PET | Peru | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
@@ -46,21 +57,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CAU | Caucasus | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | CAC | Uzbekistan | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | SOZ | - | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| EBE | Ecuador | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
-| EON | Ecuador | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
-| ECO | Ecuador | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
-| DOR | Dominican Republic | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
-| GLO | Guatemala | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
-| CRC | Chile | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHO | Chile | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHT | Chile | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHE | Chile | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHL | Chile | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
-| PGU | Guatemala | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
-| CGU | Guatemala | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
-| COB | Colombia | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
-| COO | Colombia | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
-| COL | Colombia | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CDR | Dominican Republic | [A366EXXSCCZH3](https://samfirm.shop/build/A366EXXSCCZH3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-13 |
 
 ## How to flash SM-A366E firmware

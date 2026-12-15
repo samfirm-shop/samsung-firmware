@@ -57,11 +57,11 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CAU | Caucasus | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | CAC | Uzbekistan | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | SOZ | - | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
+| CDR | Dominican Republic | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHO | Chile | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHT | Chile | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHE | Chile | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHL | Chile | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
-| CDR | Dominican Republic | [A366EXXSCCZH3](https://samfirm.shop/build/A366EXXSCCZH3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-13 |
 
 ## How to flash SM-A366E firmware
 

@@ -84,11 +84,11 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | BOG | France | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | PLS | Poland | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | EUY | Europe | [A376BXXS7BZK1](https://samfirm.shop/build/A376BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
+| CHL | Chile | [A376BXXU5BZI6](https://samfirm.shop/build/A376BXXU5BZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
+| CHO | Chile | [A376BXXU5BZI6](https://samfirm.shop/build/A376BXXU5BZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
+| CHE | Chile | [A376BXXU5BZI6](https://samfirm.shop/build/A376BXXU5BZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
+| CHT | Chile | [A376BXXU5BZI6](https://samfirm.shop/build/A376BXXU5BZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-21 |
 | CRC | Chile | [A376BXXS5AZH5](https://samfirm.shop/build/A376BXXS5AZH5?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| CHT | Chile | [A376BXXS5AZH5](https://samfirm.shop/build/A376BXXS5AZH5?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| CHO | Chile | [A376BXXS5AZH5](https://samfirm.shop/build/A376BXXS5AZH5?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| CHL | Chile | [A376BXXS5AZH5](https://samfirm.shop/build/A376BXXS5AZH5?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| CHE | Chile | [A376BXXS5AZH5](https://samfirm.shop/build/A376BXXS5AZH5?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 
 ## How to flash SM-A376B firmware
 

@@ -1,15 +1,19 @@
-# Galaxy Z Fold8 (SM-F971B) firmware: F971BXXS4AZK5, Android 17
+# Galaxy Z Fold8 (SM-F971B) firmware: F971BXXU4AZK8, Android 17
 
 Latest stock firmware for the Samsung Galaxy Z Fold8 (SM-F971B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [F971BXXS4AZK5 stock ROM download](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-10
+- **Latest build:** [F971BXXU4AZK8 stock ROM download](https://samfirm.shop/build/F971BXXU4AZK8?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-01
 - **All SM-F971B firmware** (older builds, changelog, every region): [Galaxy Z Fold8 firmware download](https://samfirm.shop/model/SM-F971B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-F971B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| SIN | Singapore | [F971BXXU4AZK8](https://samfirm.shop/build/F971BXXU4AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
+| STH | Singapore | [F971BXXU4AZK8](https://samfirm.shop/build/F971BXXU4AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
+| XSP | Singapore | [F971BXXU4AZK8](https://samfirm.shop/build/F971BXXU4AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
+| MM1 | Singapore | [F971BXXU4AZK8](https://samfirm.shop/build/F971BXXU4AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
 | EUX | Europe | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | THL | Thailand | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | INS | India | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
@@ -32,14 +36,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | DKR | Kenya | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | DOR | Dominican Republic | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | GLO | Guatemala | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| MM1 | Singapore | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| SIN | Singapore | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | SKZ | Kazakhstan | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| STH | Singapore | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XFA | South Africa | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XME | Malaysia | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XNZ | New Zealand | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| XSP | Singapore | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | ZTA | Brazil | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XTC | Philippines | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | MXO | Mexico | [F971BXXS4AZK5](https://samfirm.shop/build/F971BXXS4AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |

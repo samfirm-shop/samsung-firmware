@@ -10,6 +10,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| ANC | Argentina | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
+| UYO | Uruguay | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
+| UFU | Uruguay | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
+| CTU | Uruguay | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
 | COO | Colombia | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
 | SAM | Peru | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
 | GLO | Guatemala | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
@@ -109,10 +113,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CHT | Chile | [S721BXXUFEZJ6](https://samfirm.shop/build/S721BXXUFEZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-26 |
 | CHO | Chile | [S721BXXUFEZJ6](https://samfirm.shop/build/S721BXXUFEZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-26 |
 | CHL | Chile | [S721BXXUFEZJ6](https://samfirm.shop/build/S721BXXUFEZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-26 |
-| ANC | Argentina | [S721BXXUFEZJ6](https://samfirm.shop/build/S721BXXUFEZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-26 |
-| UFU | Uruguay | [S721BXXUFEZJ6](https://samfirm.shop/build/S721BXXUFEZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-26 |
-| UYO | Uruguay | [S721BXXUFEZJ6](https://samfirm.shop/build/S721BXXUFEZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-26 |
-| CTU | Uruguay | [S721BXXUFEZJ6](https://samfirm.shop/build/S721BXXUFEZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-26 |
 | EVR | United Kingdom | [S721BXXU1AXI3](https://samfirm.shop/build/S721BXXU1AXI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 14 | - | 2024-09-12 |
 
 ## How to flash SM-S721B firmware

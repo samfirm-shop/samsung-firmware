@@ -88,12 +88,12 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | PLS | Poland | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | PRT | Poland | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | EUY | Europe | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
+| CDR | Dominican Republic | [A276BXXU3BZIF](https://samfirm.shop/build/A276BXXU3BZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHO | Chile | [A276BXXU3BZIF](https://samfirm.shop/build/A276BXXU3BZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHL | Chile | [A276BXXU3BZIF](https://samfirm.shop/build/A276BXXU3BZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHT | Chile | [A276BXXU3BZIF](https://samfirm.shop/build/A276BXXU3BZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHE | Chile | [A276BXXU3BZIF](https://samfirm.shop/build/A276BXXU3BZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CRC | Chile | [A276BXXS3AZHF](https://samfirm.shop/build/A276BXXS3AZHF?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-14 |
-| CDR | Dominican Republic | [A276BXXS3AZHF](https://samfirm.shop/build/A276BXXS3AZHF?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-14 |
 
 ## How to flash SM-A276B firmware
 

@@ -95,11 +95,11 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XSG | United Arab Emirates | [A556EXXSJEZK2](https://samfirm.shop/build/A556EXXSJEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | MYM | Myanmar | [A556EXXSJEZK2](https://samfirm.shop/build/A556EXXSJEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | XSP | Singapore | [A556EXXSJEZK2](https://samfirm.shop/build/A556EXXSJEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| CHX | Chile | [A556EXXSIDZI3](https://samfirm.shop/build/A556EXXSIDZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-14 |
-| CHO | Chile | [A556EXXSIDZI3](https://samfirm.shop/build/A556EXXSIDZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-14 |
-| CHT | Chile | [A556EXXSIDZI3](https://samfirm.shop/build/A556EXXSIDZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-14 |
-| CHL | Chile | [A556EXXSIDZI3](https://samfirm.shop/build/A556EXXSIDZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-14 |
-| CHE | Chile | [A556EXXSIDZI3](https://samfirm.shop/build/A556EXXSIDZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-14 |
+| CHO | Chile | [A556EXXUIEZJ1](https://samfirm.shop/build/A556EXXUIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-04 |
+| CHT | Chile | [A556EXXUIEZJ1](https://samfirm.shop/build/A556EXXUIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-04 |
+| CHL | Chile | [A556EXXUIEZJ1](https://samfirm.shop/build/A556EXXUIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-04 |
+| CHE | Chile | [A556EXXUIEZJ1](https://samfirm.shop/build/A556EXXUIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-04 |
+| CHX | Chile | [A556EXXUIEZJ1](https://samfirm.shop/build/A556EXXUIEZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-04 |
 
 ## How to flash SM-A556E firmware
 

@@ -3,13 +3,15 @@
 Latest stock firmware for the Samsung Galaxy S26 FE (SM-S741B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [S741BXXS4AZL2 stock ROM download](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-06
+- **Latest build:** [S741BXXS4AZL2 stock ROM download](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-11
 - **All SM-S741B firmware** (older builds, changelog, every region): [Galaxy S26 FE firmware download](https://samfirm.shop/model/SM-S741B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-S741B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| BVO | Bolivia | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| GTO | Guatemala | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | SLK | Sri Lanka | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | BKD | Bangladesh | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
 | NPB | Nepal | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
@@ -61,7 +63,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | PSN | Argentina | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | ARO | Argentina | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | COM | Colombia | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| BVO | Bolivia | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | CDR | Dominican Republic | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | ECO | Ecuador | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | GLO | Guatemala | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
@@ -78,11 +79,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | PGU | Guatemala | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | PNT | Peru | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | XID | Indonesia | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| GTO | Guatemala | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| CHT | Chile | [S741BXXS2AZI5](https://samfirm.shop/build/S741BXXS2AZI5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-22 |
-| CHO | Chile | [S741BXXS2AZI5](https://samfirm.shop/build/S741BXXS2AZI5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-22 |
-| CHL | Chile | [S741BXXS2AZI5](https://samfirm.shop/build/S741BXXS2AZI5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-22 |
-| CHE | Chile | [S741BXXS2AZI5](https://samfirm.shop/build/S741BXXS2AZI5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-22 |
+| CHL | Chile | [S741BXXU2AZJ5](https://samfirm.shop/build/S741BXXU2AZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
+| CHE | Chile | [S741BXXU2AZJ5](https://samfirm.shop/build/S741BXXU2AZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
+| CHO | Chile | [S741BXXU2AZJ5](https://samfirm.shop/build/S741BXXU2AZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
+| CHT | Chile | [S741BXXU2AZJ5](https://samfirm.shop/build/S741BXXU2AZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
 
 ## How to flash SM-S741B firmware
 

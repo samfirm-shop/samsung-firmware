@@ -11,6 +11,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
 | XID | Indonesia | [F946BTBS7HZK3](https://samfirm.shop/build/F946BTBS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-11-18 |
+| SAM | Peru | [F946BXXS7HZK3](https://samfirm.shop/build/F946BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| PNT | Peru | [F946BXXS7HZK3](https://samfirm.shop/build/F946BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| PET | Peru | [F946BXXS7HZK3](https://samfirm.shop/build/F946BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
+| PEO | Peru | [F946BXXS7HZK3](https://samfirm.shop/build/F946BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | TCE | Mexico | [F946BXXS7HZK3](https://samfirm.shop/build/F946BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | PSN | Argentina | [F946BXXS7HZK3](https://samfirm.shop/build/F946BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | PSP | Paraguay | [F946BXXS7HZK3](https://samfirm.shop/build/F946BXXS7HZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
@@ -106,10 +110,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CHX | Chile | [F946BXXU7HZIJ](https://samfirm.shop/build/F946BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-02 |
 | CHO | Chile | [F946BXXU7HZIJ](https://samfirm.shop/build/F946BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-02 |
 | CHL | Chile | [F946BXXU7HZIJ](https://samfirm.shop/build/F946BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-02 |
-| SAM | Peru | [F946BXXU7HZIJ](https://samfirm.shop/build/F946BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-02 |
-| PNT | Peru | [F946BXXU7HZIJ](https://samfirm.shop/build/F946BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-02 |
-| PEO | Peru | [F946BXXU7HZIJ](https://samfirm.shop/build/F946BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-02 |
-| PET | Peru | [F946BXXU7HZIJ](https://samfirm.shop/build/F946BXXU7HZIJ?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-02 |
 | COL | Colombia | [F946BXXU1AWG4](https://samfirm.shop/build/F946BXXU1AWG4?utm_source=github&utm_medium=referral&utm_campaign=model) | 13 | - | 2023-07-07 |
 | WWD | - | [F946BXXU1AWG4](https://samfirm.shop/build/F946BXXU1AWG4?utm_source=github&utm_medium=referral&utm_campaign=model) | 13 | - | 2023-07-06 |
 | WWC | - | [F946BXXU1AWG4](https://samfirm.shop/build/F946BXXU1AWG4?utm_source=github&utm_medium=referral&utm_campaign=model) | 13 | - | 2023-07-06 |

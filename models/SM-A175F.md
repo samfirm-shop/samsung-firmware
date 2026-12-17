@@ -10,6 +10,9 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| ILP | Lebanon | [A175FXXS8DZL1](https://samfirm.shop/build/A175FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-02 |
+| ILO | Israel | [A175FXXS8DZL1](https://samfirm.shop/build/A175FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-02 |
+| TKD | - | [A175FXXS8DZL1](https://samfirm.shop/build/A175FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-02 |
 | DKR | Kenya | [A175FXXS8DZL1](https://samfirm.shop/build/A175FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-02 |
 | XFA | South Africa | [A175FXXS8DZL1](https://samfirm.shop/build/A175FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-02 |
 | XSG | United Arab Emirates | [A175FXXS8DZL1](https://samfirm.shop/build/A175FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-02 |
@@ -78,9 +81,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | STH | Singapore | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | XSA | Australia | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | EUY | Europe | [A175FXXS8DZK3](https://samfirm.shop/build/A175FXXS8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| TKD | - | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
-| ILP | Lebanon | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
-| ILO | Israel | [A175FXXU7DZJ7](https://samfirm.shop/build/A175FXXU7DZJ7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-19 |
 | ECO | Ecuador | [A175FXXU7DZJ3](https://samfirm.shop/build/A175FXXU7DZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-09 |
 | EBE | Ecuador | [A175FXXU7DZJ3](https://samfirm.shop/build/A175FXXU7DZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-09 |
 | EON | Ecuador | [A175FXXU7DZJ3](https://samfirm.shop/build/A175FXXU7DZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-09 |

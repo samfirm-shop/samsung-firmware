@@ -29,6 +29,9 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | PKD | Pakistan | [A175FXXS8DZL1](https://samfirm.shop/build/A175FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-02 |
 | MWD | Morocco | [A175FXXS8DZL1](https://samfirm.shop/build/A175FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-02 |
 | ACR | Ghana | [A175FXXS8DZL1](https://samfirm.shop/build/A175FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-02 |
+| TCE | Mexico | [A175FXXS8DZK3](https://samfirm.shop/build/A175FXXS8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
+| MXO | Mexico | [A175FXXS8DZK3](https://samfirm.shop/build/A175FXXS8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
+| IUS | Mexico | [A175FXXS8DZK3](https://samfirm.shop/build/A175FXXS8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | SAM | Peru | [A175FXXS8DZK3](https://samfirm.shop/build/A175FXXS8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | PEO | Peru | [A175FXXS8DZK3](https://samfirm.shop/build/A175FXXS8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | PNT | Peru | [A175FXXS8DZK3](https://samfirm.shop/build/A175FXXS8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
@@ -84,9 +87,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ECO | Ecuador | [A175FXXU7DZJ3](https://samfirm.shop/build/A175FXXU7DZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-09 |
 | EBE | Ecuador | [A175FXXU7DZJ3](https://samfirm.shop/build/A175FXXU7DZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-09 |
 | EON | Ecuador | [A175FXXU7DZJ3](https://samfirm.shop/build/A175FXXU7DZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-09 |
-| IUS | Mexico | [A175FXXU7DZJ3](https://samfirm.shop/build/A175FXXU7DZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-09 |
-| MXO | Mexico | [A175FXXU7DZJ3](https://samfirm.shop/build/A175FXXU7DZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-09 |
-| TCE | Mexico | [A175FXXU7DZJ3](https://samfirm.shop/build/A175FXXU7DZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-09 |
 | CHO | Chile | [A175FXXU7DZJ3](https://samfirm.shop/build/A175FXXU7DZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-09 |
 
 ## How to flash SM-A175F firmware

@@ -3,13 +3,18 @@
 Latest stock firmware for the Samsung Galaxy S26 (SM-S942B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [S942BXXS7BZL3 stock ROM download](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-02
+- **Latest build:** [S942BXXS7BZL3 stock ROM download](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-11
 - **All SM-S942B firmware** (older builds, changelog, every region): [Galaxy S26 firmware download](https://samfirm.shop/model/SM-S942B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-S942B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| TCE | Mexico | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| MXO | Mexico | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| IUS | Mexico | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| BVO | Bolivia | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| GTO | Guatemala | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | TUR | Turkey | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | XSA | Australia | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | XSP | Singapore | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
@@ -59,9 +64,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | NPB | Nepal | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | XTC | Philippines | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | EUY | Europe | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
-| MXO | Mexico | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| IUS | Mexico | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| TCE | Mexico | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | CTU | Uruguay | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | COO | Colombia | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | CTP | Paraguay | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
@@ -90,8 +92,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ZTA | Brazil | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | ZTO | Brazil | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | ZTM | Brazil | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| BVO | Bolivia | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| GTO | Guatemala | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | CHT | Chile | [S942BXXS4BZIG](https://samfirm.shop/build/S942BXXS4BZIG?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-23 |
 | CHE | Chile | [S942BXXS4BZIG](https://samfirm.shop/build/S942BXXS4BZIG?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-23 |
 | CHL | Chile | [S942BXXS4BZIG](https://samfirm.shop/build/S942BXXS4BZIG?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-23 |

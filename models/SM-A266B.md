@@ -1,15 +1,16 @@
-# Galaxy A26 5G (SM-A266B) firmware: A266BXXSDDZK4, Android 17
+# Galaxy A26 5G (SM-A266B) firmware: A266BXXSEDZL6, Android 17
 
 Latest stock firmware for the Samsung Galaxy A26 5G (SM-A266B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [A266BXXSDDZK4 stock ROM download](https://samfirm.shop/build/A266BXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-18
+- **Latest build:** [A266BXXSEDZL6 stock ROM download](https://samfirm.shop/build/A266BXXSEDZL6?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-08
 - **All SM-A266B firmware** (older builds, changelog, every region): [Galaxy A26 5G firmware download](https://samfirm.shop/model/SM-A266B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-A266B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| XXV | Vietnam | [A266BXXSEDZL6](https://samfirm.shop/build/A266BXXSEDZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-08 |
 | BKD | Bangladesh | [A266BXXSDDZK4](https://samfirm.shop/build/A266BXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | NPB | Nepal | [A266BXXSDDZK4](https://samfirm.shop/build/A266BXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | SLK | Sri Lanka | [A266BXXSDDZK4](https://samfirm.shop/build/A266BXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
@@ -51,7 +52,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XME | Malaysia | [A266BXXSDDZK3](https://samfirm.shop/build/A266BXXSDDZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
 | XSA | Australia | [A266BXXSDDZK3](https://samfirm.shop/build/A266BXXSDDZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
 | XSG | United Arab Emirates | [A266BXXSDDZK3](https://samfirm.shop/build/A266BXXSDDZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
-| XXV | Vietnam | [A266BXXSDDZK3](https://samfirm.shop/build/A266BXXSDDZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
 | MET | Ireland | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
 | SIM | Slovenia | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
 | PLS | Poland | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |

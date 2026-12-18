@@ -10,6 +10,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| PGU | Guatemala | [S731BXXSBCZK3](https://samfirm.shop/build/S731BXXSBCZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-15 |
 | EBE | Ecuador | [S731BXXSBCZK3](https://samfirm.shop/build/S731BXXSBCZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-15 |
 | DOR | Dominican Republic | [S731BXXSBCZK3](https://samfirm.shop/build/S731BXXSBCZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-15 |
 | CRC | Chile | [S731BXXSBCZK3](https://samfirm.shop/build/S731BXXSBCZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-15 |
@@ -98,7 +99,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CHE | Chile | [S731BXXUACZJC](https://samfirm.shop/build/S731BXXUACZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | CHO | Chile | [S731BXXUACZJC](https://samfirm.shop/build/S731BXXUACZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | CHT | Chile | [S731BXXUACZJC](https://samfirm.shop/build/S731BXXUACZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
-| PGU | Guatemala | [S731BXXUACZJC](https://samfirm.shop/build/S731BXXUACZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 
 ## How to flash SM-S731B firmware
 

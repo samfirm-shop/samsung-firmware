@@ -10,6 +10,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| ZVV | Brazil | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| ZTO | Brazil | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| ZTM | Brazil | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| ZTA | Brazil | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | ECO | Ecuador | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | COO | Colombia | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | COM | Colombia | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
@@ -70,11 +74,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | PSN | Argentina | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | ARO | Argentina | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | CDR | Dominican Republic | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| ZVV | Brazil | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | SAM | Peru | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| ZTA | Brazil | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| ZTM | Brazil | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| ZTO | Brazil | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | PEO | Peru | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | PET | Peru | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | PNT | Peru | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |

@@ -10,7 +10,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
-| XXV | Vietnam | [A266BXXSEDZL6](https://samfirm.shop/build/A266BXXSEDZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-08 |
+| XXV | Vietnam | [A266BXXSEDZL6](https://samfirm.shop/build/A266BXXSEDZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | BKD | Bangladesh | [A266BXXSDDZK4](https://samfirm.shop/build/A266BXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | NPB | Nepal | [A266BXXSDDZK4](https://samfirm.shop/build/A266BXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | SLK | Sri Lanka | [A266BXXSDDZK4](https://samfirm.shop/build/A266BXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |

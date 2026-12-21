@@ -1,15 +1,24 @@
-# Galaxy Z Flip7 (SM-F766B) firmware: F766BXXSECZK1, Android 17
+# Galaxy Z Flip7 (SM-F766B) firmware: F766BXXSFCZL3, Android 17
 
 Latest stock firmware for the Samsung Galaxy Z Flip7 (SM-F766B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [F766BXXSECZK1 stock ROM download](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-03
+- **Latest build:** [F766BXXSFCZL3 stock ROM download](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-02
 - **All SM-F766B firmware** (older builds, changelog, every region): [Galaxy Z Flip7 firmware download](https://samfirm.shop/model/SM-F766B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-F766B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| VIP | Croatia | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-02 |
+| BOG | France | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-02 |
+| PLS | Poland | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-02 |
+| PRT | Poland | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-02 |
+| MSR | Serbia | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-02 |
+| MOB | Austria | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-02 |
+| TOP | Montenegro | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-02 |
+| MEO | Portugal | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-02 |
+| SFR | France | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-02 |
 | EON | Ecuador | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | ECO | Ecuador | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | EBE | Ecuador | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
@@ -61,9 +70,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XID | Indonesia | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | INS | India | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | CAC | Uzbekistan | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| BOG | France | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| VIP | Croatia | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| PLS | Poland | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | AFR | Kenya | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | CAU | Caucasus | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | DKR | Kenya | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
@@ -76,13 +82,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | SIM | Slovenia | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | EUX | Europe | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | SWC | Switzerland | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| MSR | Serbia | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| PRT | Poland | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| SFR | France | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| MOB | Austria | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| MEO | Portugal | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | MET | Ireland | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| TOP | Montenegro | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | EUY | Europe | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | CHO | Chile | [F766BXXUDCZJB](https://samfirm.shop/build/F766BXXUDCZJB?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-18 |
 | TUN | Tunisia | [F766BXXUABZF3](https://samfirm.shop/build/F766BXXUABZF3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-06 | 2026-06-07 |

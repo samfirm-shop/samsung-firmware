@@ -1,19 +1,25 @@
-# Galaxy A36 5G (SM-A366E) firmware: A366EXXSDDZK5, Android 17
+# Galaxy A36 5G (SM-A366E) firmware: A366EXXSEDZL1, Android 17
 
 Latest stock firmware for the Samsung Galaxy A36 5G (SM-A366E) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [A366EXXSDDZK5 stock ROM download](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-16
+- **Latest build:** [A366EXXSEDZL1 stock ROM download](https://samfirm.shop/build/A366EXXSEDZL1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-07
 - **All SM-A366E firmware** (older builds, changelog, every region): [Galaxy A36 5G firmware download](https://samfirm.shop/model/SM-A366E?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-A366E firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| SER | Russia | [A366EXXSEDZL1](https://samfirm.shop/build/A366EXXSEDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| SKZ | Kazakhstan | [A366EXXSEDZL1](https://samfirm.shop/build/A366EXXSEDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| CAU | Caucasus | [A366EXXSEDZL1](https://samfirm.shop/build/A366EXXSEDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| SOZ | - | [A366EXXSEDZL1](https://samfirm.shop/build/A366EXXSEDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| CAC | Uzbekistan | [A366EXXSEDZL1](https://samfirm.shop/build/A366EXXSEDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
 | SLK | Sri Lanka | [A366EXXSDDZK5](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | NPB | Nepal | [A366EXXSDDZK5](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | BKD | Bangladesh | [A366EXXSDDZK5](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | INS | India | [A366EXXSDDZK5](https://samfirm.shop/build/A366EXXSDDZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
+| CDR | Dominican Republic | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | CRC | Chile | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | DOR | Dominican Republic | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | PGU | Guatemala | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
@@ -52,12 +58,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | MXO | Mexico | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | TPA | Panama | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | IUS | Mexico | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| SKZ | Kazakhstan | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| SER | Russia | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| CAU | Caucasus | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| CAC | Uzbekistan | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| SOZ | - | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| CDR | Dominican Republic | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHO | Chile | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHT | Chile | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHE | Chile | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |

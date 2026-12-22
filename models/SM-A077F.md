@@ -10,6 +10,11 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| VFJ | Fiji | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
+| PNG | Papua New Guinea | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
+| XID | Indonesia | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
+| XNZ | New Zealand | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
+| XSP | Singapore | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | GLB | Philippines | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | XXV | Vietnam | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | THL | Thailand | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
@@ -38,11 +43,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XFA | South Africa | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | ECT | Nigeria | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | NPL | Nepal | [A077FXXS2BZK3](https://samfirm.shop/build/A077FXXS2BZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| XSP | Singapore | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| VFJ | Fiji | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| PNG | Papua New Guinea | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| XNZ | New Zealand | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| XID | Indonesia | [A077FXXS2BZK1](https://samfirm.shop/build/A077FXXS2BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XME | Malaysia | [A077FXXU1AZG6](https://samfirm.shop/build/A077FXXU1AZG6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | - | 2026-07-21 |
 
 ## How to flash SM-A077F firmware

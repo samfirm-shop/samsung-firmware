@@ -10,6 +10,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| CTI | Argentina | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| ARO | Argentina | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| UFN | Argentina | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| PSN | Argentina | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | ZVV | Brazil | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | ZTO | Brazil | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | ZTM | Brazil | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
@@ -69,10 +73,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | EUY | Europe | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
 | EUX | Europe | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
 | TUR | Turkey | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
-| CTI | Argentina | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| UFN | Argentina | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| PSN | Argentina | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| ARO | Argentina | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | CDR | Dominican Republic | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | SAM | Peru | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | PEO | Peru | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |

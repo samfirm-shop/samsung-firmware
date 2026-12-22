@@ -3,67 +3,67 @@
 Latest stock firmware for the Samsung Galaxy Watch Ultra2 (SM-L715F) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [L715FXXU1AZL2 stock ROM download](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-15
+- **Latest build:** [L715FXXU1AZL2 stock ROM download](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-20
 - **All SM-L715F firmware** (older builds, changelog, every region): [Galaxy Watch Ultra2 firmware download](https://samfirm.shop/model/SM-L715F?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-L715F firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| XAC | Canada | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| XSG | United Arab Emirates | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| XSK | Slovakia | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| XSA | Australia | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| XXV | Vietnam | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| SIO | Slovenia | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| ZTO | Brazil | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| THL | Thailand | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| XTC | Philippines | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| TGY | Hong Kong | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| XEF | France | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| SKZ | Kazakhstan | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| XNZ | New Zealand | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| TPH | Portugal | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| SEB | Baltic Europe | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| ROM | Romania | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| SEE | Serbia | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| PHN | Netherlands | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| LUX | Luxembourg | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| TUR | Turkey | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| ITV | Italy | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| EUR | Greece | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| KSA | Saudi Arabia | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| EGY | Egypt | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| PHE | Spain | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| NEE | Nordic Europe | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| XME | Malaysia | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| XEO | Poland | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| INS | India | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| XFA | South Africa | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| ILO | Israel | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| XEH | Hungary | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| GTO | Guatemala | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| MID | Iraq | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| PEO | Peru | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| BRI | Taiwan | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| MWD | Morocco | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| COO | Colombia | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| CHO | Chile | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| AUT | Switzerland | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| ATO | Austria | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| DBT | Germany | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| BGL | Bulgaria | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| ARO | Argentina | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| BTU | United Kingdom | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| CAU | Caucasus | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| SEK | Ukraine | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| XSP | Singapore | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| XEZ | Czechia | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
+| MXO | Mexico | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-20 |
 | KDI | Japan | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
 | SBM | Japan | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
 | DCM | Japan | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
 | SJP | Japan | [L715FXXU1AZL2](https://samfirm.shop/build/L715FXXU1AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| XXV | Vietnam | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| ZTO | Brazil | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| XTC | Philippines | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| XSK | Slovakia | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| XSG | United Arab Emirates | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| XSA | Australia | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| XNZ | New Zealand | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| SIO | Slovenia | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| SEE | Serbia | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| SKZ | Kazakhstan | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| TGY | Hong Kong | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| THL | Thailand | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| TPH | Portugal | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| TUR | Turkey | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| XEF | France | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| SEB | Baltic Europe | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| ROM | Romania | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| PHN | Netherlands | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| EGY | Egypt | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| EUR | Greece | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| ILO | Israel | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| INS | India | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| ITV | Italy | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| KSA | Saudi Arabia | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| LUX | Luxembourg | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| MID | Iraq | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| NEE | Nordic Europe | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| PHE | Spain | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| XEH | Hungary | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| XEO | Poland | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| XFA | South Africa | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| XME | Malaysia | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| GTO | Guatemala | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| MWD | Morocco | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| PEO | Peru | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| BRI | Taiwan | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| XSP | Singapore | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| CHO | Chile | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| BTU | United Kingdom | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| CAU | Caucasus | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| MXO | Mexico | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| ATO | Austria | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| AUT | Switzerland | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| BGL | Bulgaria | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| DBT | Germany | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| ARO | Argentina | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| COO | Colombia | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| XEZ | Czechia | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| XAC | Canada | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
-| SEK | Ukraine | [L715FXXS1AZH4](https://samfirm.shop/build/L715FXXS1AZH4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-08 | 2026-08-31 |
 
 ## How to flash SM-L715F firmware
 

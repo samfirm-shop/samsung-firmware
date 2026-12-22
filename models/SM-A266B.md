@@ -11,6 +11,21 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
 | XXV | Vietnam | [A266BXXSEDZL6](https://samfirm.shop/build/A266BXXSEDZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| MET | Ireland | [A266BXXSEDZL5](https://samfirm.shop/build/A266BXXSEDZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| MOT | Slovenia | [A266BXXSEDZL5](https://samfirm.shop/build/A266BXXSEDZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| SIM | Slovenia | [A266BXXSEDZL5](https://samfirm.shop/build/A266BXXSEDZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| SFR | France | [A266BXXSEDZL5](https://samfirm.shop/build/A266BXXSEDZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| SWC | Switzerland | [A266BXXSEDZL5](https://samfirm.shop/build/A266BXXSEDZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| PLS | Poland | [A266BXXSEDZL5](https://samfirm.shop/build/A266BXXSEDZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| PRT | Poland | [A266BXXSEDZL5](https://samfirm.shop/build/A266BXXSEDZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| VIP | Croatia | [A266BXXSEDZL5](https://samfirm.shop/build/A266BXXSEDZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| MEO | Portugal | [A266BXXSEDZL5](https://samfirm.shop/build/A266BXXSEDZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| TUR | Turkey | [A266BXXSEDZL5](https://samfirm.shop/build/A266BXXSEDZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| BOG | France | [A266BXXSEDZL5](https://samfirm.shop/build/A266BXXSEDZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| EUY | Europe | [A266BXXSEDZL5](https://samfirm.shop/build/A266BXXSEDZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| MSR | Serbia | [A266BXXSEDZL5](https://samfirm.shop/build/A266BXXSEDZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| EUX | Europe | [A266BXXSEDZL5](https://samfirm.shop/build/A266BXXSEDZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| TOP | Montenegro | [A266BXXSEDZL5](https://samfirm.shop/build/A266BXXSEDZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
 | BKD | Bangladesh | [A266BXXSDDZK4](https://samfirm.shop/build/A266BXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | NPB | Nepal | [A266BXXSDDZK4](https://samfirm.shop/build/A266BXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | SLK | Sri Lanka | [A266BXXSDDZK4](https://samfirm.shop/build/A266BXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
@@ -52,21 +67,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XME | Malaysia | [A266BXXSDDZK3](https://samfirm.shop/build/A266BXXSDDZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
 | XSA | Australia | [A266BXXSDDZK3](https://samfirm.shop/build/A266BXXSDDZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
 | XSG | United Arab Emirates | [A266BXXSDDZK3](https://samfirm.shop/build/A266BXXSDDZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-09 |
-| MET | Ireland | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
-| SIM | Slovenia | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
-| PLS | Poland | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
-| SFR | France | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
-| MOT | Slovenia | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
-| MEO | Portugal | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
-| PRT | Poland | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
-| SWC | Switzerland | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
-| TUR | Turkey | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
-| VIP | Croatia | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
-| BOG | France | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
-| MSR | Serbia | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
-| EUX | Europe | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
-| TOP | Montenegro | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
-| EUY | Europe | [A266BXXSDDZK2](https://samfirm.shop/build/A266BXXSDDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-08 |
 
 ## How to flash SM-A266B firmware
 

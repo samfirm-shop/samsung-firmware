@@ -1,15 +1,18 @@
-# Galaxy Tab S11 5G (SM-X736B) firmware: X736BXXSACZK3, Android 17
+# Galaxy Tab S11 5G (SM-X736B) firmware: X736BXXSBCZL1, Android 17
 
 Latest stock firmware for the Samsung Galaxy Tab S11 5G (SM-X736B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [X736BXXSACZK3 stock ROM download](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-10
+- **Latest build:** [X736BXXSBCZL1 stock ROM download](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-08
 - **All SM-X736B firmware** (older builds, changelog, every region): [Galaxy Tab S11 5G firmware download](https://samfirm.shop/model/SM-X736B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-X736B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| TUR | Turkey | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| EUX | Europe | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| EUY | Europe | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | ILP | Lebanon | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | ILO | Israel | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | STH | Singapore | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
@@ -47,13 +50,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | MID | Iraq | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | TUN | Tunisia | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | ACR | Ghana | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| TUR | Turkey | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XXV | Vietnam | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XTC | Philippines | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | THL | Thailand | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | XME | Malaysia | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| EUX | Europe | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| EUY | Europe | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 
 ## How to flash SM-X736B firmware
 

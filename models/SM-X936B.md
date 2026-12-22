@@ -1,15 +1,18 @@
-# Galaxy Tab S11 Ultra (SM-X936B) firmware: X936BXXSACZK3, Android 17
+# Galaxy Tab S11 Ultra (SM-X936B) firmware: X936BXXSBCZL1, Android 17
 
 Latest stock firmware for the Samsung Galaxy Tab S11 Ultra (SM-X936B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [X936BXXSACZK3 stock ROM download](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-11
+- **Latest build:** [X936BXXSBCZL1 stock ROM download](https://samfirm.shop/build/X936BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-08
 - **All SM-X936B firmware** (older builds, changelog, every region): [Galaxy Tab S11 Ultra firmware download](https://samfirm.shop/model/SM-X936B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-X936B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| TUR | Turkey | [X936BXXSBCZL1](https://samfirm.shop/build/X936BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-08 |
+| EUX | Europe | [X936BXXSBCZL1](https://samfirm.shop/build/X936BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-08 |
+| EUY | Europe | [X936BXXSBCZL1](https://samfirm.shop/build/X936BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-08 |
 | ILP | Lebanon | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | ILO | Israel | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | XFV | South Africa | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
@@ -47,9 +50,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | KSA | Saudi Arabia | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | ACR | Ghana | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | AFR | Kenya | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| TUR | Turkey | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| EUX | Europe | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| EUY | Europe | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 
 ## How to flash SM-X936B firmware
 

@@ -1,15 +1,25 @@
-# Galaxy A57 5G (SM-A576B) firmware: A576BXXU7BZK2, Android 17
+# Galaxy A57 5G (SM-A576B) firmware: A576BXXS8BZL1, Android 17
 
 Latest stock firmware for the Samsung Galaxy A57 5G (SM-A576B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [A576BXXU7BZK2 stock ROM download](https://samfirm.shop/build/A576BXXU7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-11-25
+- **Latest build:** [A576BXXS8BZL1 stock ROM download](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-08
 - **All SM-A576B firmware** (older builds, changelog, every region): [Galaxy A57 5G firmware download](https://samfirm.shop/model/SM-A576B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-A576B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| TUR | Turkey | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| PRT | Poland | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| SWC | Switzerland | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| SIM | Slovenia | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| EUY | Europe | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| SFR | France | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| MOB | Austria | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| EUX | Europe | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| PLS | Poland | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| BOG | France | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | MM1 | Singapore | [A576BXXU7BZK2](https://samfirm.shop/build/A576BXXU7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-25 |
 | SIN | Singapore | [A576BXXU7BZK2](https://samfirm.shop/build/A576BXXU7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-25 |
 | STH | Singapore | [A576BXXU7BZK2](https://samfirm.shop/build/A576BXXU7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-25 |
@@ -84,16 +94,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | SKZ | Kazakhstan | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | SER | Russia | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | SOZ | - | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| TUR | Turkey | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| SIM | Slovenia | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| EUX | Europe | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| SWC | Switzerland | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| SFR | France | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| PRT | Poland | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| BOG | France | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| MOB | Austria | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| PLS | Poland | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| EUY | Europe | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | CHL | Chile | [A576BXXS6BZJ2](https://samfirm.shop/build/A576BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | CHT | Chile | [A576BXXS6BZJ2](https://samfirm.shop/build/A576BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | CHE | Chile | [A576BXXS6BZJ2](https://samfirm.shop/build/A576BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |

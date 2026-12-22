@@ -1,15 +1,19 @@
-# Galaxy Z Fold8 Ultra (SM-F976B) firmware: F976BXXS5AZL5, Android 17
+# Galaxy Z Fold8 Ultra (SM-F976B) firmware: F976BXXS5AZL8, Android 17
 
 Latest stock firmware for the Samsung Galaxy Z Fold8 Ultra (SM-F976B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [F976BXXS5AZL5 stock ROM download](https://samfirm.shop/build/F976BXXS5AZL5?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-02
+- **Latest build:** [F976BXXS5AZL8 stock ROM download](https://samfirm.shop/build/F976BXXS5AZL8?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-08
 - **All SM-F976B firmware** (older builds, changelog, every region): [Galaxy Z Fold8 Ultra firmware download](https://samfirm.shop/model/SM-F976B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-F976B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| MM1 | Singapore | [F976BXXS5AZL8](https://samfirm.shop/build/F976BXXS5AZL8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| XSP | Singapore | [F976BXXS5AZL8](https://samfirm.shop/build/F976BXXS5AZL8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| STH | Singapore | [F976BXXS5AZL8](https://samfirm.shop/build/F976BXXS5AZL8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| SIN | Singapore | [F976BXXS5AZL8](https://samfirm.shop/build/F976BXXS5AZL8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | ILP | Lebanon | [F976BXXS5AZL5](https://samfirm.shop/build/F976BXXS5AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | GLB | Philippines | [F976BXXS5AZL5](https://samfirm.shop/build/F976BXXS5AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | EUY | Europe | [F976BXXS5AZL5](https://samfirm.shop/build/F976BXXS5AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
@@ -52,10 +56,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CDR | Dominican Republic | [F976BXXS5AZL5](https://samfirm.shop/build/F976BXXS5AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
 | CGU | Guatemala | [F976BXXS5AZL5](https://samfirm.shop/build/F976BXXS5AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
 | DOR | Dominican Republic | [F976BXXS5AZL5](https://samfirm.shop/build/F976BXXS5AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
-| MM1 | Singapore | [F976BXXU4AZK8](https://samfirm.shop/build/F976BXXU4AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
-| STH | Singapore | [F976BXXU4AZK8](https://samfirm.shop/build/F976BXXU4AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
-| SIN | Singapore | [F976BXXU4AZK8](https://samfirm.shop/build/F976BXXU4AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
-| XSP | Singapore | [F976BXXU4AZK8](https://samfirm.shop/build/F976BXXU4AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
 
 ## How to flash SM-F976B firmware
 

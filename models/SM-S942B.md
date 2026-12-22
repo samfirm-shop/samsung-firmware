@@ -92,10 +92,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ZTA | Brazil | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | ZTO | Brazil | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | ZTM | Brazil | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| CHT | Chile | [S942BXXS4BZIG](https://samfirm.shop/build/S942BXXS4BZIG?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-23 |
-| CHE | Chile | [S942BXXS4BZIG](https://samfirm.shop/build/S942BXXS4BZIG?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-23 |
-| CHL | Chile | [S942BXXS4BZIG](https://samfirm.shop/build/S942BXXS4BZIG?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-23 |
-| CHO | Chile | [S942BXXS4BZIG](https://samfirm.shop/build/S942BXXS4BZIG?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-09-23 |
+| CHO | Chile | [S942BXXU5BZJA](https://samfirm.shop/build/S942BXXU5BZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
+| CHT | Chile | [S942BXXU5BZJA](https://samfirm.shop/build/S942BXXU5BZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
+| CHL | Chile | [S942BXXU5BZJA](https://samfirm.shop/build/S942BXXU5BZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
+| CHE | Chile | [S942BXXU5BZJA](https://samfirm.shop/build/S942BXXU5BZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
 | CRC | Chile | [S942BXXS4AZHA](https://samfirm.shop/build/S942BXXS4AZHA?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-13 |
 
 ## How to flash SM-S942B firmware

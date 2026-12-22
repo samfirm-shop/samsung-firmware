@@ -14,6 +14,11 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | STH | Singapore | [A276BXXU4BZK6](https://samfirm.shop/build/A276BXXU4BZK6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-08 |
 | MM1 | Singapore | [A276BXXU4BZK6](https://samfirm.shop/build/A276BXXU4BZK6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-08 |
 | SIN | Singapore | [A276BXXU4BZK6](https://samfirm.shop/build/A276BXXU4BZK6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-08 |
+| EUX | Europe | [A276BXXS5BZL1](https://samfirm.shop/build/A276BXXS5BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
+| TUR | Turkey | [A276BXXS5BZL1](https://samfirm.shop/build/A276BXXS5BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
+| PLS | Poland | [A276BXXS5BZL1](https://samfirm.shop/build/A276BXXS5BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
+| PRT | Poland | [A276BXXS5BZL1](https://samfirm.shop/build/A276BXXS5BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
+| EUY | Europe | [A276BXXS5BZL1](https://samfirm.shop/build/A276BXXS5BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | NPB | Nepal | [A276BXXS4BZK5](https://samfirm.shop/build/A276BXXS4BZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | SLK | Sri Lanka | [A276BXXS4BZK5](https://samfirm.shop/build/A276BXXS4BZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | BKD | Bangladesh | [A276BXXS4BZK5](https://samfirm.shop/build/A276BXXS4BZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
@@ -83,11 +88,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ILO | Israel | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | ILP | Lebanon | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | XNZ | New Zealand | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| TUR | Turkey | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| EUX | Europe | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| PLS | Poland | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| PRT | Poland | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| EUY | Europe | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | CDR | Dominican Republic | [A276BXXU3BZIF](https://samfirm.shop/build/A276BXXU3BZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHO | Chile | [A276BXXU3BZIF](https://samfirm.shop/build/A276BXXU3BZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 | CHL | Chile | [A276BXXU3BZIF](https://samfirm.shop/build/A276BXXU3BZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |

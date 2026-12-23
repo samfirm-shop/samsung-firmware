@@ -68,6 +68,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XME | Malaysia | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-03 |
 | EGY | Egypt | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-03 |
 | EUY | Europe | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-03 |
+| CHO | Chile | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | GLO | Guatemala | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | CDR | Dominican Republic | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | CGU | Guatemala | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
@@ -90,7 +91,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ZTA | Brazil | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | GTO | Guatemala | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | TPA | Panama | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| CHO | Chile | [F956BXXU4EZJC](https://samfirm.shop/build/F956BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-11-03 |
 
 ## How to flash SM-F956B firmware
 

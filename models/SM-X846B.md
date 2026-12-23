@@ -14,6 +14,20 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | SIN | Singapore | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | MM1 | Singapore | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | XSP | Singapore | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| ACR | Ghana | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| TUN | Tunisia | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| MWD | Morocco | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| XFV | South Africa | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| LYS | Libya | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| XSG | United Arab Emirates | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| XFA | South Africa | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| AFG | Afghanistan | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| EGY | Egypt | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| AFR | Kenya | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| DKR | Kenya | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| ECT | Nigeria | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| MID | Iraq | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| KSA | Saudi Arabia | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | SKZ | Kazakhstan | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | THL | Thailand | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XSA | Australia | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
@@ -28,24 +42,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | EUY | Europe | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | INS | India | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | SLK | Sri Lanka | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| KSA | Saudi Arabia | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| MWD | Morocco | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | TGY | Hong Kong | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| ECT | Nigeria | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | ILO | Israel | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| EGY | Egypt | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | ILP | Lebanon | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | BRI | Taiwan | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| DKR | Kenya | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| LYS | Libya | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| AFG | Afghanistan | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| XFV | South Africa | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| MID | Iraq | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| XFA | South Africa | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| AFR | Kenya | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| TUN | Tunisia | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| ACR | Ghana | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| XSG | United Arab Emirates | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 
 ## How to flash SM-X846B firmware
 

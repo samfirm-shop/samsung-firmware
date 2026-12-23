@@ -75,29 +75,29 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | SLK | Sri Lanka | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | BKD | Bangladesh | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | INS | India | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
+| ECO | Ecuador | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| PSN | Argentina | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| ANC | Argentina | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| CTU | Uruguay | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| UFU | Uruguay | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| ARO | Argentina | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| CTI | Argentina | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| UYO | Uruguay | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| UFN | Argentina | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| EON | Ecuador | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| EBE | Ecuador | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | CHL | Chile | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | CHE | Chile | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | CHT | Chile | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | CHX | Chile | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | CHO | Chile | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
-| PSN | Argentina | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| CTU | Uruguay | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| UFU | Uruguay | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| ANC | Argentina | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| UYO | Uruguay | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 | PNT | Peru | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 | DOR | Dominican Republic | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| EON | Ecuador | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| UFN | Argentina | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| ARO | Argentina | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| CTI | Argentina | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| EBE | Ecuador | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 | PEO | Peru | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 | CRC | Chile | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 | PET | Peru | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 | GLO | Guatemala | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 | SAM | Peru | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| ECO | Ecuador | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 
 ## How to flash SM-A256E firmware
 

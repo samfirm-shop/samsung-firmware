@@ -10,6 +10,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| CHO | Chile | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
+| UYO | Uruguay | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
+| PEO | Peru | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
+| BVO | Bolivia | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | COO | Colombia | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | ARO | Argentina | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | ZTO | Brazil | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
@@ -45,10 +49,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | MWD | Morocco | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | ACR | Ghana | [X135GDXU5CZK3](https://samfirm.shop/build/X135GDXU5CZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | ECO | Ecuador | [X135GDXS5BZJ1](https://samfirm.shop/build/X135GDXS5BZJ1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-10-22 |
-| UYO | Uruguay | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-16 |
-| CHO | Chile | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-16 |
-| PEO | Peru | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-16 |
-| BVO | Bolivia | [X135GDXS5BZI3](https://samfirm.shop/build/X135GDXS5BZI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-09-16 |
 
 ## How to flash SM-X135G firmware
 

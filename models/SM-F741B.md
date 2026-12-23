@@ -3,15 +3,17 @@
 Latest stock firmware for the Samsung Galaxy Z Flip6 (SM-F741B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [F741BXXS4EZL1 stock ROM download](https://samfirm.shop/build/F741BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-07
+- **Latest build:** [F741BXXS4EZL1 stock ROM download](https://samfirm.shop/build/F741BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-09
 - **All SM-F741B firmware** (older builds, changelog, every region): [Galaxy Z Flip6 firmware download](https://samfirm.shop/model/SM-F741B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-F741B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| ARO | Argentina | [F741BXXS4EZL1](https://samfirm.shop/build/F741BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-09 |
 | XID | Indonesia | [F741BXXS4EZL1](https://samfirm.shop/build/F741BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-07 |
 | XEF | France | [F741BOPS4EZL1](https://samfirm.shop/build/F741BOPS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-06 |
+| GTO | Guatemala | [F741BXXS4EZL1](https://samfirm.shop/build/F741BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-03 |
 | DKR | Kenya | [F741BXXS4EZL1](https://samfirm.shop/build/F741BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-03 |
 | ECT | Nigeria | [F741BXXS4EZL1](https://samfirm.shop/build/F741BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-03 |
 | XNZ | New Zealand | [F741BXXS4EZL1](https://samfirm.shop/build/F741BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-03 |
@@ -69,6 +71,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XSG | United Arab Emirates | [F741BXXS4EZL1](https://samfirm.shop/build/F741BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-03 |
 | SKZ | Kazakhstan | [F741BXXS4EZL1](https://samfirm.shop/build/F741BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-03 |
 | EUY | Europe | [F741BXXS4EZL1](https://samfirm.shop/build/F741BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-03 |
+| CHO | Chile | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | EBE | Ecuador | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | CTI | Argentina | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | GLO | Guatemala | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
@@ -89,10 +92,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | COM | Colombia | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | ZTM | Brazil | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | MXO | Mexico | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| ARO | Argentina | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | TPA | Panama | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| GTO | Guatemala | [F741BXXS4EZK4](https://samfirm.shop/build/F741BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| CHO | Chile | [F741BXXU4EZJC](https://samfirm.shop/build/F741BXXU4EZJC?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-28 |
 
 ## How to flash SM-F741B firmware
 

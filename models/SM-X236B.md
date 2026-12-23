@@ -10,6 +10,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| TGY | Hong Kong | [X236BXXS8CZL2](https://samfirm.shop/build/X236BXXS8CZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
+| BRI | Taiwan | [X236BXXS8CZL2](https://samfirm.shop/build/X236BXXS8CZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | ACR | Ghana | [X236BXXS8CZL2](https://samfirm.shop/build/X236BXXS8CZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | XSG | United Arab Emirates | [X236BXXS8CZL2](https://samfirm.shop/build/X236BXXS8CZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | KSA | Saudi Arabia | [X236BXXS8CZL2](https://samfirm.shop/build/X236BXXS8CZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
@@ -54,8 +56,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ARO | Argentina | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | COO | Colombia | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | GTO | Guatemala | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| TGY | Hong Kong | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| BRI | Taiwan | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | SLK | Sri Lanka | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | BNG | Bangladesh | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | NPL | Nepal | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |

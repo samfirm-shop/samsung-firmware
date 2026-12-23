@@ -10,6 +10,15 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| CHT | Chile | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| CHO | Chile | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| CHL | Chile | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| CHE | Chile | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| CDR | Dominican Republic | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| SAM | Peru | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| PNT | Peru | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| PEO | Peru | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| PET | Peru | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | CTI | Argentina | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | ARO | Argentina | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | UFN | Argentina | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
@@ -73,16 +82,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | EUY | Europe | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
 | EUX | Europe | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
 | TUR | Turkey | [S741BXXS4AZL2](https://samfirm.shop/build/S741BXXS4AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
-| CDR | Dominican Republic | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| SAM | Peru | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| PEO | Peru | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| PET | Peru | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| PNT | Peru | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | XID | Indonesia | [S741BXXS3AZK1](https://samfirm.shop/build/S741BXXS3AZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| CHL | Chile | [S741BXXU2AZJ5](https://samfirm.shop/build/S741BXXU2AZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
-| CHE | Chile | [S741BXXU2AZJ5](https://samfirm.shop/build/S741BXXU2AZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
-| CHO | Chile | [S741BXXU2AZJ5](https://samfirm.shop/build/S741BXXU2AZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
-| CHT | Chile | [S741BXXU2AZJ5](https://samfirm.shop/build/S741BXXU2AZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
 
 ## How to flash SM-S741B firmware
 

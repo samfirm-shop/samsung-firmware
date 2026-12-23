@@ -3,13 +3,26 @@
 Latest stock firmware for the Samsung Galaxy Tab S12 Ultra 5G (SM-X946B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [X946BXXS3AZL3 stock ROM download](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-08
+- **Latest build:** [X946BXXS3AZL3 stock ROM download](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-09
 - **All SM-X946B firmware** (older builds, changelog, every region): [Galaxy Tab S12 Ultra 5G firmware download](https://samfirm.shop/model/SM-X946B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-X946B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| XSP | Singapore | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| STH | Singapore | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| MM1 | Singapore | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| SIN | Singapore | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| XME | Malaysia | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| TGY | Hong Kong | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| XID | Indonesia | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| THL | Thailand | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| XTC | Philippines | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| XNZ | New Zealand | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| BRI | Taiwan | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| ILP | Lebanon | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| ILO | Israel | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | AFG | Afghanistan | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XSG | United Arab Emirates | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | TUN | Tunisia | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
@@ -33,20 +46,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | TUR | Turkey | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | EUX | Europe | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | EUY | Europe | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
-| XSP | Singapore | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-03 |
-| STH | Singapore | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-03 |
-| MM1 | Singapore | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-03 |
-| SIN | Singapore | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-03 |
-| BRI | Taiwan | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| TGY | Hong Kong | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| XTC | Philippines | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| THL | Thailand | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| XID | Indonesia | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| XME | Malaysia | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| XNZ | New Zealand | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | SLK | Sri Lanka | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| ILO | Israel | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| ILP | Lebanon | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | INS | India | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 
 ## How to flash SM-X946B firmware

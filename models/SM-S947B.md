@@ -10,6 +10,26 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| CTP | Paraguay | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| DOR | Dominican Republic | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| CTU | Uruguay | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| COO | Colombia | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| CDR | Dominican Republic | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| CTI | Argentina | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| COM | Colombia | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| CGU | Guatemala | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| COB | Colombia | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| ARO | Argentina | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| EON | Ecuador | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| GLO | Guatemala | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| PSP | Paraguay | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| ECO | Ecuador | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| PGU | Guatemala | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| PSN | Argentina | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| TGP | Paraguay | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| UFN | Argentina | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| UPO | Uruguay | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| UYO | Uruguay | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | BVO | Bolivia | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | MXO | Mexico | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | IUS | Mexico | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
@@ -62,38 +82,18 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | SKZ | Kazakhstan | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | SWC | Switzerland | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | EUY | Europe | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
-| ARO | Argentina | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| COM | Colombia | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| CTP | Paraguay | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| EON | Ecuador | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| DOR | Dominican Republic | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| CTI | Argentina | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| ECO | Ecuador | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| UFN | Argentina | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| PGU | Guatemala | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| UYO | Uruguay | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| COO | Colombia | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| CDR | Dominican Republic | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| GLO | Guatemala | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| CTU | Uruguay | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| UPO | Uruguay | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
+| CHT | Chile | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
+| CHE | Chile | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
+| CHO | Chile | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
+| CHL | Chile | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | PET | Peru | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | PNT | Peru | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | PEO | Peru | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| PSP | Paraguay | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | SAM | Peru | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| PSN | Argentina | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| TGP | Paraguay | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| COB | Colombia | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| CGU | Guatemala | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | ZVV | Brazil | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | ZTM | Brazil | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | ZTA | Brazil | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | ZTO | Brazil | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| CHT | Chile | [S947BXXU5BZJA](https://samfirm.shop/build/S947BXXU5BZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
-| CHE | Chile | [S947BXXU5BZJA](https://samfirm.shop/build/S947BXXU5BZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
-| CHO | Chile | [S947BXXU5BZJA](https://samfirm.shop/build/S947BXXU5BZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
-| CHL | Chile | [S947BXXU5BZJA](https://samfirm.shop/build/S947BXXU5BZJA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-16 |
 | CRC | Chile | [S947BXXS4AZHA](https://samfirm.shop/build/S947BXXS4AZHA?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-13 |
 | TUN | Tunisia | [S947BXXU1AZAQ](https://samfirm.shop/build/S947BXXU1AZAQ?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | - | 2026-02-10 |
 | LYS | Libya | [S947BXXU1AZAQ](https://samfirm.shop/build/S947BXXU1AZAQ?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | - | 2026-02-10 |

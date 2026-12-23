@@ -10,6 +10,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| CHO | Chile | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-04 |
+| COM | Colombia | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-04 |
 | UFN | Argentina | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-04 |
 | ZTA | Brazil | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-04 |
 | CDR | Dominican Republic | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-04 |
@@ -80,11 +82,9 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | TOP | Montenegro | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | MEO | Portugal | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | SFR | France | [F766BXXSFCZL3](https://samfirm.shop/build/F766BXXSFCZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
-| CHO | Chile | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | EON | Ecuador | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | ECO | Ecuador | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | EBE | Ecuador | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| COM | Colombia | [F766BXXSECZK1](https://samfirm.shop/build/F766BXXSECZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | TUN | Tunisia | [F766BXXUABZF3](https://samfirm.shop/build/F766BXXUABZF3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-06 | 2026-06-07 |
 | LYS | Libya | [F766BXXUABZF3](https://samfirm.shop/build/F766BXXUABZF3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-06 | 2026-06-07 |
 | EGY | Egypt | [F766BXXUABZF3](https://samfirm.shop/build/F766BXXUABZF3?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-06 | 2026-06-07 |

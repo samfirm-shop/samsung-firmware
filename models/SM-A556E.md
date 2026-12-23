@@ -3,13 +3,21 @@
 Latest stock firmware for the Samsung Galaxy A55 5G (SM-A556E) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [A556EXXSKEZL2 stock ROM download](https://samfirm.shop/build/A556EXXSKEZL2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-09
+- **Latest build:** [A556EXXSKEZL2 stock ROM download](https://samfirm.shop/build/A556EXXSKEZL2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-13
 - **All SM-A556E firmware** (older builds, changelog, every region): [Galaxy A55 5G firmware download](https://samfirm.shop/model/SM-A556E?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-A556E firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| BNG | Bangladesh | [A556EXXSKEZL2](https://samfirm.shop/build/A556EXXSKEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| BKD | Bangladesh | [A556EXXSKEZL2](https://samfirm.shop/build/A556EXXSKEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| SLK | Sri Lanka | [A556EXXSKEZL2](https://samfirm.shop/build/A556EXXSKEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| NPB | Nepal | [A556EXXSKEZL2](https://samfirm.shop/build/A556EXXSKEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| INS | India | [A556EXXSKEZL2](https://samfirm.shop/build/A556EXXSKEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| ILO | Israel | [A556EXXSKEZL2](https://samfirm.shop/build/A556EXXSKEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| THL | Thailand | [A556EXXSKEZL2](https://samfirm.shop/build/A556EXXSKEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| ILP | Lebanon | [A556EXXSKEZL2](https://samfirm.shop/build/A556EXXSKEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | ECT | Nigeria | [A556EXXSKEZL2](https://samfirm.shop/build/A556EXXSKEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | FWD | Morocco | [A556EXXSKEZL2](https://samfirm.shop/build/A556EXXSKEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | XSP | Singapore | [A556EXXSKEZL2](https://samfirm.shop/build/A556EXXSKEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
@@ -92,14 +100,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CDR | Dominican Republic | [A556EXXSJEZK2](https://samfirm.shop/build/A556EXXSJEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | PGU | Guatemala | [A556EXXSJEZK2](https://samfirm.shop/build/A556EXXSJEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | TPA | Panama | [A556EXXSJEZK2](https://samfirm.shop/build/A556EXXSJEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
-| BNG | Bangladesh | [A556EXXSJEZK2](https://samfirm.shop/build/A556EXXSJEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
-| BKD | Bangladesh | [A556EXXSJEZK2](https://samfirm.shop/build/A556EXXSJEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
-| SLK | Sri Lanka | [A556EXXSJEZK2](https://samfirm.shop/build/A556EXXSJEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
-| NPB | Nepal | [A556EXXSJEZK2](https://samfirm.shop/build/A556EXXSJEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
-| INS | India | [A556EXXSJEZK2](https://samfirm.shop/build/A556EXXSJEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
-| THL | Thailand | [A556EXXSJEZK2](https://samfirm.shop/build/A556EXXSJEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| ILO | Israel | [A556EXXSJEZK2](https://samfirm.shop/build/A556EXXSJEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| ILP | Lebanon | [A556EXXSJEZK2](https://samfirm.shop/build/A556EXXSJEZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 
 ## How to flash SM-A556E firmware
 

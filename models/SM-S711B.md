@@ -3,14 +3,18 @@
 Latest stock firmware for the Samsung Galaxy S23 FE (SM-S711B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [S711BXXSLGZL2 stock ROM download](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 16, built 2026-12-08
+- **Latest build:** [S711BXXSLGZL2 stock ROM download](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 16, built 2026-12-13
 - **All SM-S711B firmware** (older builds, changelog, every region): [Galaxy S23 FE firmware download](https://samfirm.shop/model/SM-S711B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-S711B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| INS | India | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-13 |
+| NPB | Nepal | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-13 |
+| BNG | Bangladesh | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-13 |
 | XID | Indonesia | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-08 |
+| XNZ | New Zealand | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-07 |
 | XXV | Vietnam | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-07 |
 | XTC | Philippines | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-07 |
 | XSP | Singapore | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-07 |
@@ -65,10 +69,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | PRT | Poland | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-07 |
 | BOG | France | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-07 |
 | EUY | Europe | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-07 |
-| BNG | Bangladesh | [S711BXXSKGZK1](https://samfirm.shop/build/S711BXXSKGZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-11 | 2026-11-22 |
-| NPB | Nepal | [S711BXXSKGZK1](https://samfirm.shop/build/S711BXXSKGZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-11 | 2026-11-22 |
-| INS | India | [S711BXXSKGZK1](https://samfirm.shop/build/S711BXXSKGZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-11 | 2026-11-22 |
-| XNZ | New Zealand | [S711BXXSKGZK1](https://samfirm.shop/build/S711BXXSKGZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-11 | 2026-11-18 |
 | ZTM | Brazil | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | ZVV | Brazil | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | ZTO | Brazil | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |

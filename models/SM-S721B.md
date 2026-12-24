@@ -3,13 +3,18 @@
 Latest stock firmware for the Samsung Galaxy S24 FE (SM-S721B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [S721BXXSHEZL2 stock ROM download](https://samfirm.shop/build/S721BXXSHEZL2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-11
+- **Latest build:** [S721BXXSHEZL2 stock ROM download](https://samfirm.shop/build/S721BXXSHEZL2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-14
 - **All SM-S721B firmware** (older builds, changelog, every region): [Galaxy S24 FE firmware download](https://samfirm.shop/model/SM-S721B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-S721B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| BNG | Bangladesh | [S721BXXSHEZL2](https://samfirm.shop/build/S721BXXSHEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-14 |
+| BKD | Bangladesh | [S721BXXSHEZL2](https://samfirm.shop/build/S721BXXSHEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-14 |
+| SLK | Sri Lanka | [S721BXXSHEZL2](https://samfirm.shop/build/S721BXXSHEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-14 |
+| INS | India | [S721BXXSHEZL2](https://samfirm.shop/build/S721BXXSHEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-14 |
+| NPB | Nepal | [S721BXXSHEZL2](https://samfirm.shop/build/S721BXXSHEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-14 |
 | TMM | Mexico | [S721BXXSHEZL2](https://samfirm.shop/build/S721BXXSHEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | TCE | Mexico | [S721BXXSHEZL2](https://samfirm.shop/build/S721BXXSHEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | MXO | Mexico | [S721BXXSHEZL2](https://samfirm.shop/build/S721BXXSHEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
@@ -108,11 +113,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CTI | Argentina | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
 | PSN | Argentina | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
 | UFN | Argentina | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
-| BNG | Bangladesh | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
-| NPB | Nepal | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
-| BKD | Bangladesh | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
-| SLK | Sri Lanka | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
-| INS | India | [S721BXXSGEZK1](https://samfirm.shop/build/S721BXXSGEZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | EVR | United Kingdom | [S721BXXU1AXI3](https://samfirm.shop/build/S721BXXU1AXI3?utm_source=github&utm_medium=referral&utm_campaign=model) | 14 | - | 2024-09-12 |
 
 ## How to flash SM-S721B firmware

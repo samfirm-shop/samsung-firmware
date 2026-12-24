@@ -20,7 +20,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | BNG | Bangladesh | [A356EXXSDEZL1](https://samfirm.shop/build/A356EXXSDEZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | SLK | Sri Lanka | [A356EXXSDEZL1](https://samfirm.shop/build/A356EXXSDEZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | INS | India | [A356EXXSDEZL1](https://samfirm.shop/build/A356EXXSDEZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
-| XID | Indonesia | [A356EXXSDEZL2](https://samfirm.shop/build/A356EXXSDEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-08 |
+| XID | Indonesia | [A356EXXSDEZL2](https://samfirm.shop/build/A356EXXSDEZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | THL | Thailand | [A356EXXSDEZL1](https://samfirm.shop/build/A356EXXSDEZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
 | TUR | Turkey | [A356EXXSDEZL1](https://samfirm.shop/build/A356EXXSDEZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
 | XFV | South Africa | [A356EXXSDEZL1](https://samfirm.shop/build/A356EXXSDEZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |

@@ -10,6 +10,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| TGY | Hong Kong | [X936BXXSBCZL1](https://samfirm.shop/build/X936BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| BRI | Taiwan | [X936BXXSBCZL1](https://samfirm.shop/build/X936BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XXV | Vietnam | [X936BXXSBCZL1](https://samfirm.shop/build/X936BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | LYS | Libya | [X936BXXSBCZL1](https://samfirm.shop/build/X936BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | ECT | Nigeria | [X936BXXSBCZL1](https://samfirm.shop/build/X936BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
@@ -46,8 +48,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | TUR | Turkey | [X936BXXSBCZL1](https://samfirm.shop/build/X936BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | EUX | Europe | [X936BXXSBCZL1](https://samfirm.shop/build/X936BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | EUY | Europe | [X936BXXSBCZL1](https://samfirm.shop/build/X936BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
-| BRI | Taiwan | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| TGY | Hong Kong | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | SLK | Sri Lanka | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | INS | India | [X936BXXSACZK3](https://samfirm.shop/build/X936BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 

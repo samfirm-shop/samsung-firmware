@@ -40,10 +40,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CTP | Paraguay | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
 | UFN | Argentina | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
 | ZVV | Brazil | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
-| STH | Singapore | [A576BXXS8BZL6](https://samfirm.shop/build/A576BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-09 |
-| SIN | Singapore | [A576BXXS8BZL6](https://samfirm.shop/build/A576BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-09 |
-| MM1 | Singapore | [A576BXXS8BZL6](https://samfirm.shop/build/A576BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-09 |
-| XSP | Singapore | [A576BXXS8BZL6](https://samfirm.shop/build/A576BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-09 |
+| STH | Singapore | [A576BXXS8BZL6](https://samfirm.shop/build/A576BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| SIN | Singapore | [A576BXXS8BZL6](https://samfirm.shop/build/A576BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| MM1 | Singapore | [A576BXXS8BZL6](https://samfirm.shop/build/A576BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| XSP | Singapore | [A576BXXS8BZL6](https://samfirm.shop/build/A576BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | XFA | South Africa | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | FWD | Morocco | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | EGY | Egypt | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |

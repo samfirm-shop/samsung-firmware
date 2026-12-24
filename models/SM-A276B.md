@@ -16,10 +16,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | BKD | Bangladesh | [A276BXXS5BZL3](https://samfirm.shop/build/A276BXXS5BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-09 |
 | SLK | Sri Lanka | [A276BXXS5BZL3](https://samfirm.shop/build/A276BXXS5BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-09 |
 | NPB | Nepal | [A276BXXS5BZL3](https://samfirm.shop/build/A276BXXS5BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-09 |
-| MM1 | Singapore | [A276BXXS5BZL2](https://samfirm.shop/build/A276BXXS5BZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-09 |
-| XSP | Singapore | [A276BXXS5BZL2](https://samfirm.shop/build/A276BXXS5BZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-09 |
-| STH | Singapore | [A276BXXS5BZL2](https://samfirm.shop/build/A276BXXS5BZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-09 |
-| SIN | Singapore | [A276BXXS5BZL2](https://samfirm.shop/build/A276BXXS5BZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-09 |
+| MM1 | Singapore | [A276BXXS5BZL2](https://samfirm.shop/build/A276BXXS5BZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| XSP | Singapore | [A276BXXS5BZL2](https://samfirm.shop/build/A276BXXS5BZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| STH | Singapore | [A276BXXS5BZL2](https://samfirm.shop/build/A276BXXS5BZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| SIN | Singapore | [A276BXXS5BZL2](https://samfirm.shop/build/A276BXXS5BZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | VFJ | Fiji | [A276BXXS5BZL1](https://samfirm.shop/build/A276BXXS5BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
 | THL | Thailand | [A276BXXS5BZL1](https://samfirm.shop/build/A276BXXS5BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
 | XME | Malaysia | [A276BXXS5BZL1](https://samfirm.shop/build/A276BXXS5BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |

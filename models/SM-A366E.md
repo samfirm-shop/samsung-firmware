@@ -19,6 +19,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CAU | Caucasus | [A366EXXSEDZL1](https://samfirm.shop/build/A366EXXSEDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
 | SOZ | - | [A366EXXSEDZL1](https://samfirm.shop/build/A366EXXSEDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
 | CAC | Uzbekistan | [A366EXXSEDZL1](https://samfirm.shop/build/A366EXXSEDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| CHO | Chile | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| CHT | Chile | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| CHL | Chile | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
+| CHE | Chile | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | CDR | Dominican Republic | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | CRC | Chile | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | DOR | Dominican Republic | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
@@ -58,10 +62,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | MXO | Mexico | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | TPA | Panama | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | IUS | Mexico | [A366EXXSDDZK4](https://samfirm.shop/build/A366EXXSDDZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| CHO | Chile | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
-| CHT | Chile | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
-| CHE | Chile | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
-| CHL | Chile | [A366EXXUCDZIF](https://samfirm.shop/build/A366EXXUCDZIF?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-09 | 2026-09-28 |
 
 ## How to flash SM-A366E firmware
 

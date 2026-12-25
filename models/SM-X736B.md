@@ -10,6 +10,13 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| SOZ | - | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| SER | Russia | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| CAC | Uzbekistan | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| TGY | Hong Kong | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| SKZ | Kazakhstan | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| BRI | Taiwan | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| CAU | Caucasus | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XNZ | New Zealand | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | MWD | Morocco | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | ACR | Ghana | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
@@ -41,19 +48,12 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | TUR | Turkey | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | EUX | Europe | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | EUY | Europe | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
-| BRI | Taiwan | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| TGY | Hong Kong | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | SLK | Sri Lanka | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | INS | India | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| SOZ | - | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| SER | Russia | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| SKZ | Kazakhstan | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| CAC | Uzbekistan | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | MXO | Mexico | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | ZTO | Brazil | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | GTO | Guatemala | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | BVO | Bolivia | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| CAU | Caucasus | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 
 ## How to flash SM-X736B firmware
 

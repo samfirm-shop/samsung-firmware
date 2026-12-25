@@ -10,10 +10,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
-| BKD | Bangladesh | [A266BXXSEDZL7](https://samfirm.shop/build/A266BXXSEDZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| NPB | Nepal | [A266BXXSEDZL7](https://samfirm.shop/build/A266BXXSEDZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| SLK | Sri Lanka | [A266BXXSEDZL7](https://samfirm.shop/build/A266BXXSEDZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| INS | India | [A266BXXSEDZL7](https://samfirm.shop/build/A266BXXSEDZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
+| BKD | Bangladesh | [A266BXXSEDZL7](https://samfirm.shop/build/A266BXXSEDZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| NPB | Nepal | [A266BXXSEDZL7](https://samfirm.shop/build/A266BXXSEDZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| SLK | Sri Lanka | [A266BXXSEDZL7](https://samfirm.shop/build/A266BXXSEDZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| INS | India | [A266BXXSEDZL7](https://samfirm.shop/build/A266BXXSEDZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
 | SIN | Singapore | [A266BXXSEDZL6](https://samfirm.shop/build/A266BXXSEDZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XSP | Singapore | [A266BXXSEDZL6](https://samfirm.shop/build/A266BXXSEDZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | MM1 | Singapore | [A266BXXSEDZL6](https://samfirm.shop/build/A266BXXSEDZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |

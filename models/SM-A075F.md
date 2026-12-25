@@ -1,15 +1,20 @@
-# Galaxy A07 (SM-A075F) firmware: A075FXXS8DZL1, Android 17
+# Galaxy A07 (SM-A075F) firmware: A075FXXS8DZL7, Android 17
 
 Latest stock firmware for the Samsung Galaxy A07 (SM-A075F) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [A075FXXS8DZL1 stock ROM download](https://samfirm.shop/build/A075FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-01
+- **Latest build:** [A075FXXS8DZL7 stock ROM download](https://samfirm.shop/build/A075FXXS8DZL7?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-20
 - **All SM-A075F firmware** (older builds, changelog, every region): [Galaxy A07 firmware download](https://samfirm.shop/model/SM-A075F?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-A075F firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| XXV | Vietnam | [A075FXXS8DZL7](https://samfirm.shop/build/A075FXXS8DZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-20 |
+| THL | Thailand | [A075FXXS8DZL7](https://samfirm.shop/build/A075FXXS8DZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-20 |
+| XME | Malaysia | [A075FXXS8DZL7](https://samfirm.shop/build/A075FXXS8DZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-20 |
+| XTC | Philippines | [A075FXXS8DZL7](https://samfirm.shop/build/A075FXXS8DZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-20 |
+| GLB | Philippines | [A075FXXS8DZL7](https://samfirm.shop/build/A075FXXS8DZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-20 |
 | TKD | - | [A075FXXS8DZL1](https://samfirm.shop/build/A075FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
 | MWD | Morocco | [A075FXXS8DZL1](https://samfirm.shop/build/A075FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
 | EGY | Egypt | [A075FXXS8DZL1](https://samfirm.shop/build/A075FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-01 |
@@ -47,11 +52,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | VFJ | Fiji | [A075FXXS7DZK3](https://samfirm.shop/build/A075FXXS7DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | SER | Russia | [A075FXXS7DZK3](https://samfirm.shop/build/A075FXXS7DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | CAU | Caucasus | [A075FXXS7DZK3](https://samfirm.shop/build/A075FXXS7DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
-| THL | Thailand | [A075FXXS7DZK3](https://samfirm.shop/build/A075FXXS7DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
-| XXV | Vietnam | [A075FXXS7DZK3](https://samfirm.shop/build/A075FXXS7DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
-| XME | Malaysia | [A075FXXS7DZK3](https://samfirm.shop/build/A075FXXS7DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
-| XTC | Philippines | [A075FXXS7DZK3](https://samfirm.shop/build/A075FXXS7DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
-| GLB | Philippines | [A075FXXS7DZK3](https://samfirm.shop/build/A075FXXS7DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 
 ## How to flash SM-A075F firmware
 

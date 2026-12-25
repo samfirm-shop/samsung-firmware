@@ -43,7 +43,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XFA | South Africa | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | ECT | Nigeria | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | NPL | Nepal | [A077FXXS2BZK3](https://samfirm.shop/build/A077FXXS2BZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| XME | Malaysia | [A077FXXU1AZG6](https://samfirm.shop/build/A077FXXU1AZG6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | - | 2026-07-21 |
+| XME | Malaysia | [A077FXXU1BZJ5](https://samfirm.shop/build/A077FXXU1BZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-21 |
 
 ## How to flash SM-A077F firmware
 

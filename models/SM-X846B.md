@@ -14,6 +14,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | SIN | Singapore | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | MM1 | Singapore | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | XSP | Singapore | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| ILP | Lebanon | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| ILO | Israel | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | BRI | Taiwan | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | TGY | Hong Kong | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | ACR | Ghana | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
@@ -44,8 +46,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | EUY | Europe | [X846BXXS3AZL3](https://samfirm.shop/build/X846BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | INS | India | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | SLK | Sri Lanka | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| ILO | Israel | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| ILP | Lebanon | [X846BXXS2AZK8](https://samfirm.shop/build/X846BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 
 ## How to flash SM-X846B firmware
 

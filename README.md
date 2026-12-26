@@ -7,12 +7,13 @@ update servers (FUS) for every model and CSC region.
 Each device links to its firmware page with all regions (CSC), older builds, changelog and the full
 AP/BL/CP/CSC package for Odin. Not affiliated with Samsung.
 
-Last update: 2026-12-25 02:30 UTC. Firmware for every other Galaxy model: [https://samfirm.shop](https://samfirm.shop?utm_source=github&utm_medium=referral&utm_campaign=readme).
+Last update: 2026-12-26 02:30 UTC. Firmware for every other Galaxy model: [https://samfirm.shop](https://samfirm.shop?utm_source=github&utm_medium=referral&utm_campaign=readme).
 
 ## Latest notable builds
 
 | Date | Event | Device | Model firmware | Build | First region |
 |---|---|---|---|---|---|
+| 2026-12-25 | Android 17 | Galaxy Watch8 | [SM-L3350 firmware](https://samfirm.shop/model/SM-L3350?utm_source=github&utm_medium=referral&utm_campaign=readme) | [L3350ZCU3BZL4 firmware download](https://samfirm.shop/build/L3350ZCU3BZL4?utm_source=github&utm_medium=referral&utm_campaign=readme) | CHC |
 | 2026-12-23 | Android 17 | Galaxy Watch6 | [SM-R9450 firmware](https://samfirm.shop/model/SM-R9450?utm_source=github&utm_medium=referral&utm_campaign=readme) | [R9450ZCU2DZL1 firmware download](https://samfirm.shop/build/R9450ZCU2DZL1?utm_source=github&utm_medium=referral&utm_campaign=readme) | CHC |
 | 2026-12-23 | Android 17 | Galaxy Watch6 Classic | [SM-R9650 firmware](https://samfirm.shop/model/SM-R9650?utm_source=github&utm_medium=referral&utm_campaign=readme) | [R9650ZCU2DZL1 firmware download](https://samfirm.shop/build/R9650ZCU2DZL1?utm_source=github&utm_medium=referral&utm_campaign=readme) | CHC |
 | 2026-12-23 | Android 17 | Galaxy Watch Ultra | [SM-L7050 firmware](https://samfirm.shop/model/SM-L7050?utm_source=github&utm_medium=referral&utm_campaign=readme) | [L7050ZCU3CZK2 firmware download](https://samfirm.shop/build/L7050ZCU3CZK2?utm_source=github&utm_medium=referral&utm_campaign=readme) | CHC |
@@ -22,7 +23,6 @@ Last update: 2026-12-25 02:30 UTC. Firmware for every other Galaxy model: [https
 | 2026-12-22 | Android 17 | Galaxy Watch6 Classic | [SM-R950 firmware](https://samfirm.shop/model/SM-R950?utm_source=github&utm_medium=referral&utm_campaign=readme) | [R950XXU2DZL1 firmware download](https://samfirm.shop/build/R950XXU2DZL1?utm_source=github&utm_medium=referral&utm_campaign=readme) | KOO |
 | 2026-12-22 | Android 17 | Galaxy Watch6 | [SM-R930 firmware](https://samfirm.shop/model/SM-R930?utm_source=github&utm_medium=referral&utm_campaign=readme) | [R930TBU2DZL1 firmware download](https://samfirm.shop/build/R930TBU2DZL1?utm_source=github&utm_medium=referral&utm_campaign=readme) | KOO |
 | 2026-12-22 | Android 17 | Galaxy Watch6 | [SM-R940 firmware](https://samfirm.shop/model/SM-R940?utm_source=github&utm_medium=referral&utm_campaign=readme) | [R940XXU2DZL1 firmware download](https://samfirm.shop/build/R940XXU2DZL1?utm_source=github&utm_medium=referral&utm_campaign=readme) | KOO |
-| 2026-12-22 | Android 17 | Galaxy Watch6 Classic | [SM-R960 firmware](https://samfirm.shop/model/SM-R960?utm_source=github&utm_medium=referral&utm_campaign=readme) | [R960XXU2DZL1 firmware download](https://samfirm.shop/build/R960XXU2DZL1?utm_source=github&utm_medium=referral&utm_campaign=readme) | KOO |
 
 ## Popular Galaxy models
 

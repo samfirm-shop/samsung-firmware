@@ -12,7 +12,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 |---|---|---|---|---|---|
 | ARO | Argentina | [F741BXXS4EZL1](https://samfirm.shop/build/F741BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | XID | Indonesia | [F741BXXS4EZL1](https://samfirm.shop/build/F741BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
-| XEF | France | [F741BOPS4EZL1](https://samfirm.shop/build/F741BOPS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-06 |
+| XEF | France | [F741BOPS4EZL1](https://samfirm.shop/build/F741BOPS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | GTO | Guatemala | [F741BXXS4EZL1](https://samfirm.shop/build/F741BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-03 |
 | DKR | Kenya | [F741BXXS4EZL1](https://samfirm.shop/build/F741BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-03 |
 | ECT | Nigeria | [F741BXXS4EZL1](https://samfirm.shop/build/F741BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-03 |

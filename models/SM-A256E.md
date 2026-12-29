@@ -75,6 +75,13 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | SLK | Sri Lanka | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | BKD | Bangladesh | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | INS | India | [A256EXXSEFZK5](https://samfirm.shop/build/A256EXXSEFZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
+| SAM | Peru | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| GLO | Guatemala | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| PET | Peru | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| PNT | Peru | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| DOR | Dominican Republic | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| PEO | Peru | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
+| CRC | Chile | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | ECO | Ecuador | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | PSN | Argentina | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | ANC | Argentina | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
@@ -91,13 +98,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CHT | Chile | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | CHX | Chile | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
 | CHO | Chile | [A256EXXUEFZJ8](https://samfirm.shop/build/A256EXXUEFZJ8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-30 |
-| PNT | Peru | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| DOR | Dominican Republic | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| PEO | Peru | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| CRC | Chile | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| PET | Peru | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| GLO | Guatemala | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
-| SAM | Peru | [A256EXXSEEZH9](https://samfirm.shop/build/A256EXXSEEZH9?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-18 |
 
 ## How to flash SM-A256E firmware
 

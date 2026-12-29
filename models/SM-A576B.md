@@ -40,6 +40,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CTP | Paraguay | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
 | UFN | Argentina | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
 | ZVV | Brazil | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
+| INS | India | [A576BXXS8BZL4](https://samfirm.shop/build/A576BXXS8BZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| SLK | Sri Lanka | [A576BXXS8BZL4](https://samfirm.shop/build/A576BXXS8BZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| NPB | Nepal | [A576BXXS8BZL4](https://samfirm.shop/build/A576BXXS8BZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| BKD | Bangladesh | [A576BXXS8BZL4](https://samfirm.shop/build/A576BXXS8BZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | STH | Singapore | [A576BXXS8BZL6](https://samfirm.shop/build/A576BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | SIN | Singapore | [A576BXXS8BZL6](https://samfirm.shop/build/A576BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | MM1 | Singapore | [A576BXXS8BZL6](https://samfirm.shop/build/A576BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
@@ -86,10 +90,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | EUX | Europe | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | PLS | Poland | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | BOG | France | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
-| INS | India | [A576BXXS7BZK2](https://samfirm.shop/build/A576BXXS7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
-| SLK | Sri Lanka | [A576BXXS7BZK2](https://samfirm.shop/build/A576BXXS7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
-| NPB | Nepal | [A576BXXS7BZK2](https://samfirm.shop/build/A576BXXS7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
-| BKD | Bangladesh | [A576BXXS7BZK2](https://samfirm.shop/build/A576BXXS7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | PEO | Peru | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | PET | Peru | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | SAM | Peru | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |

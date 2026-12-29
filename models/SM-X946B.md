@@ -14,6 +14,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | STH | Singapore | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | MM1 | Singapore | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | SIN | Singapore | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| SLK | Sri Lanka | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| INS | India | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XME | Malaysia | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | TGY | Hong Kong | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XID | Indonesia | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
@@ -46,8 +48,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | TUR | Turkey | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | EUX | Europe | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | EUY | Europe | [X946BXXS3AZL3](https://samfirm.shop/build/X946BXXS3AZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
-| SLK | Sri Lanka | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| INS | India | [X946BXXS2AZK8](https://samfirm.shop/build/X946BXXS2AZK8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 
 ## How to flash SM-X946B firmware
 

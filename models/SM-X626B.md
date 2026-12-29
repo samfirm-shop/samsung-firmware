@@ -10,6 +10,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| ILO | Israel | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| ILP | Lebanon | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XNZ | New Zealand | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XID | Indonesia | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XSP | Singapore | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
@@ -55,9 +57,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | MXO | Mexico | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | GTO | Guatemala | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | SLK | Sri Lanka | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| ILO | Israel | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | INS | India | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| ILP | Lebanon | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 
 ## How to flash SM-X626B firmware
 

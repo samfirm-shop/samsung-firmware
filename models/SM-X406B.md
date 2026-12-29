@@ -10,6 +10,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| INS | India | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | TGY | Hong Kong | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | BRI | Taiwan | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | MID | Iraq | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
@@ -54,7 +55,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | BVO | Bolivia | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
 | ZTO | Brazil | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
 | GTO | Guatemala | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
-| INS | India | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 
 ## How to flash SM-X406B firmware
 

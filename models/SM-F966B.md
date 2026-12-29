@@ -10,6 +10,11 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| UFN | Argentina | [F966BXXSFCZL4](https://samfirm.shop/build/F966BXXSFCZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
+| CHO | Chile | [F966BXXSFCZL4](https://samfirm.shop/build/F966BXXSFCZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
+| ARO | Argentina | [F966BXXSFCZL4](https://samfirm.shop/build/F966BXXSFCZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
+| CTI | Argentina | [F966BXXSFCZL4](https://samfirm.shop/build/F966BXXSFCZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
+| PSN | Argentina | [F966BXXSFCZL4](https://samfirm.shop/build/F966BXXSFCZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
 | DOR | Dominican Republic | [F966BXXSFCZL4](https://samfirm.shop/build/F966BXXSFCZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
 | CDR | Dominican Republic | [F966BXXSFCZL4](https://samfirm.shop/build/F966BXXSFCZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
 | CGU | Guatemala | [F966BXXSFCZL4](https://samfirm.shop/build/F966BXXSFCZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
@@ -79,11 +84,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XSP | Singapore | [F966BXXSFCZL4](https://samfirm.shop/build/F966BXXSFCZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XNZ | New Zealand | [F966BXXSFCZL4](https://samfirm.shop/build/F966BXXSFCZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | INS | India | [F966BXXSFCZL4](https://samfirm.shop/build/F966BXXSFCZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
-| CHO | Chile | [F966BXXSECZK2](https://samfirm.shop/build/F966BXXSECZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| PSN | Argentina | [F966BXXSECZK2](https://samfirm.shop/build/F966BXXSECZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| CTI | Argentina | [F966BXXSECZK2](https://samfirm.shop/build/F966BXXSECZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| ARO | Argentina | [F966BXXSECZK2](https://samfirm.shop/build/F966BXXSECZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| UFN | Argentina | [F966BXXSECZK2](https://samfirm.shop/build/F966BXXSECZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | TUN | Tunisia | [F966BXXUABZF1](https://samfirm.shop/build/F966BXXUABZF1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-06 | 2026-06-01 |
 | EGY | Egypt | [F966BXXUABZF1](https://samfirm.shop/build/F966BXXUABZF1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-06 | 2026-06-01 |
 | LYS | Libya | [F966BXXUABZF1](https://samfirm.shop/build/F966BXXUABZF1?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-06 | 2026-06-01 |

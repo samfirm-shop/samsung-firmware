@@ -3,14 +3,23 @@
 Latest stock firmware for the Samsung Galaxy Z Fold6 (SM-F956B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [F956BXXS4EZL1 stock ROM download](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-06
+- **Latest build:** [F956BXXS4EZL1 stock ROM download](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-09
 - **All SM-F956B firmware** (older builds, changelog, every region): [Galaxy Z Fold6 firmware download](https://samfirm.shop/model/SM-F956B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-F956B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| MXO | Mexico | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| ARO | Argentina | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| UPO | Uruguay | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| PEO | Peru | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| TCE | Mexico | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| UYO | Uruguay | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| COO | Colombia | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | XID | Indonesia | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
+| GTO | Guatemala | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-03 |
+| TPA | Panama | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-03 |
 | MOT | Slovenia | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-03 |
 | MOB | Austria | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-03 |
 | VIP | Croatia | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-03 |
@@ -80,17 +89,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ECO | Ecuador | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | ZTO | Brazil | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | ZVV | Brazil | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| COO | Colombia | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| MXO | Mexico | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| UPO | Uruguay | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| ARO | Argentina | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| TCE | Mexico | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| PEO | Peru | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| UYO | Uruguay | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | ZTM | Brazil | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | ZTA | Brazil | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| GTO | Guatemala | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| TPA | Panama | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 
 ## How to flash SM-F956B firmware
 

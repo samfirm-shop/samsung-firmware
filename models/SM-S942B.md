@@ -10,6 +10,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| ZTM | Brazil | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| ZVV | Brazil | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| ZTA | Brazil | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| ZTO | Brazil | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | PSN | Argentina | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | PSP | Paraguay | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | TGP | Paraguay | [S942BXXS7BZL3](https://samfirm.shop/build/S942BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
@@ -92,10 +96,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | PET | Peru | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | PNT | Peru | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | SAM | Peru | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| ZVV | Brazil | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| ZTA | Brazil | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| ZTO | Brazil | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| ZTM | Brazil | [S942BXXS6BZK1](https://samfirm.shop/build/S942BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | CRC | Chile | [S942BXXS4AZHA](https://samfirm.shop/build/S942BXXS4AZHA?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-13 |
 
 ## How to flash SM-S942B firmware

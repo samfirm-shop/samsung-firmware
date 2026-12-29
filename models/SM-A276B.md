@@ -10,6 +10,9 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| MXO | Mexico | [A276BXXS5BZL4](https://samfirm.shop/build/A276BXXS5BZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-16 |
+| TCE | Mexico | [A276BXXS5BZL4](https://samfirm.shop/build/A276BXXS5BZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-16 |
+| IUS | Mexico | [A276BXXS5BZL4](https://samfirm.shop/build/A276BXXS5BZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-16 |
 | BVO | Bolivia | [A276BXXS5BZL4](https://samfirm.shop/build/A276BXXS5BZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-16 |
 | GTO | Guatemala | [A276BXXS5BZL4](https://samfirm.shop/build/A276BXXS5BZL4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-16 |
 | INS | India | [A276BXXS5BZL3](https://samfirm.shop/build/A276BXXS5BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
@@ -80,11 +83,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | COM | Colombia | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | UYO | Uruguay | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | COO | Colombia | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| MXO | Mexico | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | COL | Colombia | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| TCE | Mexico | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | COB | Colombia | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
-| IUS | Mexico | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | CGU | Guatemala | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | ILO | Israel | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | ILP | Lebanon | [A276BXXS4BZK4](https://samfirm.shop/build/A276BXXS4BZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |

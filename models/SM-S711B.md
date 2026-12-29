@@ -13,6 +13,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | INS | India | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-13 |
 | NPB | Nepal | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-13 |
 | BNG | Bangladesh | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-13 |
+| GTO | Guatemala | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-11 |
+| COM | Colombia | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-11 |
+| BVO | Bolivia | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-11 |
+| TPA | Panama | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-11 |
 | XID | Indonesia | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-08 |
 | XNZ | New Zealand | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-07 |
 | XXV | Vietnam | [S711BXXSLGZL2](https://samfirm.shop/build/S711BXXSLGZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-12 | 2026-12-07 |
@@ -77,7 +81,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | IUS | Mexico | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | MXO | Mexico | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | TMM | Mexico | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
-| BVO | Bolivia | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | UYO | Uruguay | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | GLO | Guatemala | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | CRC | Chile | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
@@ -85,7 +88,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | UFU | Uruguay | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | CTU | Uruguay | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | ANC | Argentina | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
-| GTO | Guatemala | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | PEO | Peru | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | CHL | Chile | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | UPO | Uruguay | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
@@ -100,7 +102,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | PSP | Paraguay | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | COB | Colombia | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | ARO | Argentina | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
-| TPA | Panama | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | COL | Colombia | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | CTP | Paraguay | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | ECO | Ecuador | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
@@ -111,7 +112,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | EON | Ecuador | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | PNT | Peru | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | SAM | Peru | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
-| COM | Colombia | [S711BXXSJGZI6](https://samfirm.shop/build/S711BXXSJGZI6?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-09-24 |
 | DOR | Dominican Republic | [S711BXXS6DYBH](https://samfirm.shop/build/S711BXXS6DYBH?utm_source=github&utm_medium=referral&utm_campaign=model) | 14 | 2025-03 | 2025-03-26 |
 | CDR | Dominican Republic | [S711BXXS4CXGC](https://samfirm.shop/build/S711BXXS4CXGC?utm_source=github&utm_medium=referral&utm_campaign=model) | 14 | 2024-08 | 2024-09-10 |
 

@@ -1,15 +1,30 @@
-# Galaxy A17 5G (SM-A176B) firmware: A176BXXS8DZK5, Android 17
+# Galaxy A17 5G (SM-A176B) firmware: A176BXXS9DZL2, Android 17
 
 Latest stock firmware for the Samsung Galaxy A17 5G (SM-A176B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [A176BXXS8DZK5 stock ROM download](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-09
+- **Latest build:** [A176BXXS9DZL2 stock ROM download](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-13
 - **All SM-A176B firmware** (older builds, changelog, every region): [Galaxy A17 5G firmware download](https://samfirm.shop/model/SM-A176B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-A176B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| MSR | Serbia | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| SIM | Slovenia | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| VIP | Croatia | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| PLS | Poland | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| MOB | Austria | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| MOT | Slovenia | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| PRT | Poland | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| SWC | Switzerland | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| MET | Ireland | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| TOP | Montenegro | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| SFR | France | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| EUX | Europe | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| BOG | France | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| TUR | Turkey | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| EUY | Europe | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
 | CDR | Dominican Republic | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-09 |
 | ZTO | Brazil | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-09 |
 | ZVV | Brazil | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-09 |
@@ -72,21 +87,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | VFJ | Fiji | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-24 |
 | ACR | Ghana | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-24 |
 | XFV | South Africa | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-24 |
-| TUR | Turkey | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
-| BOG | France | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
-| EUX | Europe | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
-| SFR | France | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
-| TOP | Montenegro | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
-| EUY | Europe | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
-| MET | Ireland | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
-| SWC | Switzerland | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
-| PRT | Poland | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
-| MOT | Slovenia | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
-| MOB | Austria | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
-| VIP | Croatia | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
-| SIM | Slovenia | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
-| MSR | Serbia | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
-| PLS | Poland | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
 | CHO | Chile | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | CHE | Chile | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | CHL | Chile | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |

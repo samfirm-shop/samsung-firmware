@@ -90,14 +90,14 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | EUX | Europe | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | PLS | Poland | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | BOG | France | [A576BXXS8BZL1](https://samfirm.shop/build/A576BXXS8BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| CHL | Chile | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| CHT | Chile | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| CHO | Chile | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
+| CHE | Chile | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | PEO | Peru | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | PET | Peru | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | SAM | Peru | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | PNT | Peru | [A576BXXS7BZK1](https://samfirm.shop/build/A576BXXS7BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| CHL | Chile | [A576BXXS6BZJ2](https://samfirm.shop/build/A576BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
-| CHT | Chile | [A576BXXS6BZJ2](https://samfirm.shop/build/A576BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
-| CHE | Chile | [A576BXXS6BZJ2](https://samfirm.shop/build/A576BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
-| CHO | Chile | [A576BXXS6BZJ2](https://samfirm.shop/build/A576BXXS6BZJ2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-14 |
 | CRC | Chile | [A576BXXS6AZI2](https://samfirm.shop/build/A576BXXS6AZI2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-03 |
 
 ## How to flash SM-A576B firmware

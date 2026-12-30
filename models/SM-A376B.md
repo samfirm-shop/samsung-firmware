@@ -1,15 +1,16 @@
-# Galaxy A37 5G (SM-A376B) firmware: A376BXXS8BZL6, Android 17
+# Galaxy A37 5G (SM-A376B) firmware: A376BXXS8BZL9, Android 17
 
 Latest stock firmware for the Samsung Galaxy A37 5G (SM-A376B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [A376BXXS8BZL6 stock ROM download](https://samfirm.shop/build/A376BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-10
+- **Latest build:** [A376BXXS8BZL9 stock ROM download](https://samfirm.shop/build/A376BXXS8BZL9?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-28
 - **All SM-A376B firmware** (older builds, changelog, every region): [Galaxy A37 5G firmware download](https://samfirm.shop/model/SM-A376B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-A376B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| GTO | Guatemala | [A376BXXS8BZL9](https://samfirm.shop/build/A376BXXS8BZL9?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-28 |
 | XSP | Singapore | [A376BXXS8BZL6](https://samfirm.shop/build/A376BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
 | MM1 | Singapore | [A376BXXS8BZL6](https://samfirm.shop/build/A376BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
 | SIN | Singapore | [A376BXXS8BZL6](https://samfirm.shop/build/A376BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
@@ -41,7 +42,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CGU | Guatemala | [A376BXXS8BZL7](https://samfirm.shop/build/A376BXXS8BZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | COO | Colombia | [A376BXXS8BZL7](https://samfirm.shop/build/A376BXXS8BZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | IUS | Mexico | [A376BXXS8BZL7](https://samfirm.shop/build/A376BXXS8BZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
-| GTO | Guatemala | [A376BXXS8BZL8](https://samfirm.shop/build/A376BXXS8BZL8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | PSP | Paraguay | [A376BXXS8BZL7](https://samfirm.shop/build/A376BXXS8BZL7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | ILO | Israel | [A376BXXS8BZL5](https://samfirm.shop/build/A376BXXS8BZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | ILP | Lebanon | [A376BXXS8BZL5](https://samfirm.shop/build/A376BXXS8BZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |

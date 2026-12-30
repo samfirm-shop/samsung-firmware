@@ -1,15 +1,17 @@
-# Galaxy A17 (SM-A175F) firmware: A175FXXS8DZL1, Android 17
+# Galaxy A17 (SM-A175F) firmware: A175FXXS9DZL5, Android 17
 
 Latest stock firmware for the Samsung Galaxy A17 (SM-A175F) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [A175FXXS8DZL1 stock ROM download](https://samfirm.shop/build/A175FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-02
+- **Latest build:** [A175FXXS9DZL5 stock ROM download](https://samfirm.shop/build/A175FXXS9DZL5?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-20
 - **All SM-A175F firmware** (older builds, changelog, every region): [Galaxy A17 firmware download](https://samfirm.shop/model/SM-A175F?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-A175F firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| THL | Thailand | [A175FXXS9DZL5](https://samfirm.shop/build/A175FXXS9DZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-20 |
+| XXV | Vietnam | [A175FXXS9DZL5](https://samfirm.shop/build/A175FXXS9DZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-20 |
 | ILP | Lebanon | [A175FXXS8DZL1](https://samfirm.shop/build/A175FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-02 |
 | ILO | Israel | [A175FXXS8DZL1](https://samfirm.shop/build/A175FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-02 |
 | TKD | - | [A175FXXS8DZL1](https://samfirm.shop/build/A175FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-02 |
@@ -29,6 +31,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | PKD | Pakistan | [A175FXXS8DZL1](https://samfirm.shop/build/A175FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-02 |
 | MWD | Morocco | [A175FXXS8DZL1](https://samfirm.shop/build/A175FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-02 |
 | ACR | Ghana | [A175FXXS8DZL1](https://samfirm.shop/build/A175FXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-02 |
+| CHO | Chile | [A175FXXS8DZK3](https://samfirm.shop/build/A175FXXS8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | ECO | Ecuador | [A175FXXS8DZK3](https://samfirm.shop/build/A175FXXS8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | EBE | Ecuador | [A175FXXS8DZK3](https://samfirm.shop/build/A175FXXS8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | EON | Ecuador | [A175FXXS8DZK3](https://samfirm.shop/build/A175FXXS8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
@@ -62,12 +65,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XNZ | New Zealand | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | TUR | Turkey | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | CAC | Uzbekistan | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| XXV | Vietnam | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | SKZ | Kazakhstan | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | SER | Russia | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | CAU | Caucasus | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | XSP | Singapore | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| THL | Thailand | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | SIN | Singapore | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | XTC | Philippines | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | MM1 | Singapore | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
@@ -87,7 +88,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | STH | Singapore | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | XSA | Australia | [A175FXXS8DZK4](https://samfirm.shop/build/A175FXXS8DZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | EUY | Europe | [A175FXXS8DZK3](https://samfirm.shop/build/A175FXXS8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| CHO | Chile | [A175FXXU7DZJ3](https://samfirm.shop/build/A175FXXU7DZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-09 |
 
 ## How to flash SM-A175F firmware
 

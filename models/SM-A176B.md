@@ -25,6 +25,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | BOG | France | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
 | TUR | Turkey | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
 | EUY | Europe | [A176BXXS9DZL2](https://samfirm.shop/build/A176BXXS9DZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-13 |
+| CHO | Chile | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-09 |
+| CHE | Chile | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-09 |
+| CHL | Chile | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-09 |
+| CHT | Chile | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-09 |
 | CDR | Dominican Republic | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-09 |
 | ZTO | Brazil | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-09 |
 | ZVV | Brazil | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-09 |
@@ -87,10 +91,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | VFJ | Fiji | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-24 |
 | ACR | Ghana | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-24 |
 | XFV | South Africa | [A176BXXS8DZK5](https://samfirm.shop/build/A176BXXS8DZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-24 |
-| CHO | Chile | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
-| CHE | Chile | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
-| CHL | Chile | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
-| CHT | Chile | [A176BXXU8DZJ5](https://samfirm.shop/build/A176BXXU8DZJ5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-10 | 2026-10-07 |
 | CRC | Chile | [A176BXXS8CZI7](https://samfirm.shop/build/A176BXXS8CZI7?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-09 | 2026-09-21 |
 
 ## How to flash SM-A176B firmware

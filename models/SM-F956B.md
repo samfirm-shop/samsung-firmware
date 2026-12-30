@@ -10,6 +10,20 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| ZTA | Brazil | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| CRC | Chile | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| CGU | Guatemala | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| ECO | Ecuador | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| ZTM | Brazil | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| CDR | Dominican Republic | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| CHO | Chile | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| PGU | Guatemala | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| COM | Colombia | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| GLO | Guatemala | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| EON | Ecuador | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| CTI | Argentina | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| ZVV | Brazil | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
+| ZTO | Brazil | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | MXO | Mexico | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | ARO | Argentina | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | UPO | Uruguay | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
@@ -77,20 +91,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XME | Malaysia | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-03 |
 | EGY | Egypt | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-03 |
 | EUY | Europe | [F956BXXS4EZL1](https://samfirm.shop/build/F956BXXS4EZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-03 |
-| CHO | Chile | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| GLO | Guatemala | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| CDR | Dominican Republic | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| CGU | Guatemala | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| CTI | Argentina | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| PGU | Guatemala | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| CRC | Chile | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| EON | Ecuador | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| COM | Colombia | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| ECO | Ecuador | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| ZTO | Brazil | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| ZVV | Brazil | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| ZTM | Brazil | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
-| ZTA | Brazil | [F956BXXS4EZK4](https://samfirm.shop/build/F956BXXS4EZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 
 ## How to flash SM-F956B firmware
 

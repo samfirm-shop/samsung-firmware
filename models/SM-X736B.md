@@ -10,6 +10,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| MXO | Mexico | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| GTO | Guatemala | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| ZTO | Brazil | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| BVO | Bolivia | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | SOZ | - | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | SER | Russia | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | CAC | Uzbekistan | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
@@ -50,10 +54,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | EUY | Europe | [X736BXXSBCZL1](https://samfirm.shop/build/X736BXXSBCZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | SLK | Sri Lanka | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 | INS | India | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| MXO | Mexico | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| ZTO | Brazil | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| GTO | Guatemala | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| BVO | Bolivia | [X736BXXSACZK3](https://samfirm.shop/build/X736BXXSACZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 
 ## How to flash SM-X736B firmware
 

@@ -10,6 +10,14 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| PNT | Peru | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| SAM | Peru | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| PEO | Peru | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| PET | Peru | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| CHT | Chile | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| CHE | Chile | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| CHO | Chile | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| CHL | Chile | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | ZVV | Brazil | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | ZTO | Brazil | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | ZTA | Brazil | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
@@ -86,14 +94,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | SKZ | Kazakhstan | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | SWC | Switzerland | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | EUY | Europe | [S947BXXS7BZL3](https://samfirm.shop/build/S947BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
-| CHT | Chile | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| CHE | Chile | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| CHO | Chile | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| CHL | Chile | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| PET | Peru | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| PNT | Peru | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| PEO | Peru | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| SAM | Peru | [S947BXXS6BZK1](https://samfirm.shop/build/S947BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 | CRC | Chile | [S947BXXS4AZHA](https://samfirm.shop/build/S947BXXS4AZHA?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-13 |
 | TUN | Tunisia | [S947BXXU1AZAQ](https://samfirm.shop/build/S947BXXU1AZAQ?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | - | 2026-02-10 |
 | LYS | Libya | [S947BXXU1AZAQ](https://samfirm.shop/build/S947BXXU1AZAQ?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | - | 2026-02-10 |

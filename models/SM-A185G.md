@@ -68,10 +68,10 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XID | Indonesia | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | THL | Thailand | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
 | XME | Malaysia | [A185GXXS2AZK3](https://samfirm.shop/build/A185GXXS2AZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-16 |
-| CHL | Chile | [A185GXXU1AZJ3](https://samfirm.shop/build/A185GXXU1AZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-10-08 |
-| CHE | Chile | [A185GXXU1AZJ3](https://samfirm.shop/build/A185GXXU1AZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-10-08 |
-| CHT | Chile | [A185GXXU1AZJ3](https://samfirm.shop/build/A185GXXU1AZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-10-08 |
-| CHO | Chile | [A185GXXU1AZJ3](https://samfirm.shop/build/A185GXXU1AZJ3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-10-08 |
+| CHL | Chile | [A185GXXS1AZJ6](https://samfirm.shop/build/A185GXXS1AZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-10-30 |
+| CHT | Chile | [A185GXXS1AZJ6](https://samfirm.shop/build/A185GXXS1AZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-10-30 |
+| CHE | Chile | [A185GXXS1AZJ6](https://samfirm.shop/build/A185GXXS1AZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-10-30 |
+| CHO | Chile | [A185GXXS1AZJ6](https://samfirm.shop/build/A185GXXS1AZJ6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-10-30 |
 
 ## How to flash SM-A185G firmware
 

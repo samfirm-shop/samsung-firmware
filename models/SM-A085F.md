@@ -1,15 +1,20 @@
-# Galaxy A08 (SM-A085F) firmware: A085FXXU3AZL2, Android 17
+# Galaxy A08 (SM-A085F) firmware: A085FXXS4AZL8, Android 17
 
 Latest stock firmware for the Samsung Galaxy A08 (SM-A085F) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [A085FXXU3AZL2 stock ROM download](https://samfirm.shop/build/A085FXXU3AZL2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-02
+- **Latest build:** [A085FXXS4AZL8 stock ROM download](https://samfirm.shop/build/A085FXXS4AZL8?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-20
 - **All SM-A085F firmware** (older builds, changelog, every region): [Galaxy A08 firmware download](https://samfirm.shop/model/SM-A085F?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-A085F firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| GLB | Philippines | [A085FXXS4AZL8](https://samfirm.shop/build/A085FXXS4AZL8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-20 |
+| THL | Thailand | [A085FXXS4AZL8](https://samfirm.shop/build/A085FXXS4AZL8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-20 |
+| XME | Malaysia | [A085FXXS4AZL8](https://samfirm.shop/build/A085FXXS4AZL8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-20 |
+| XXV | Vietnam | [A085FXXS4AZL8](https://samfirm.shop/build/A085FXXS4AZL8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-20 |
+| XTC | Philippines | [A085FXXS4AZL8](https://samfirm.shop/build/A085FXXS4AZL8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-20 |
 | XSP | Singapore | [A085FXXU3AZL2](https://samfirm.shop/build/A085FXXU3AZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-12-02 |
 | ILO | Israel | [A085FXXS3AZL1](https://samfirm.shop/build/A085FXXS3AZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-01 |
 | ILP | Lebanon | [A085FXXS3AZL1](https://samfirm.shop/build/A085FXXS3AZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-01 |
@@ -43,13 +48,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | INS | India | [A085FXXS3AZK7](https://samfirm.shop/build/A085FXXS3AZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-18 |
 | XID | Indonesia | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | XNZ | New Zealand | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| THL | Thailand | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| GLB | Philippines | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| XXV | Vietnam | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | PNG | Papua New Guinea | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| XTC | Philippines | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 | VFJ | Fiji | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
-| XME | Malaysia | [A085FXXS3AZK5](https://samfirm.shop/build/A085FXXS3AZK5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-17 |
 
 ## How to flash SM-A085F firmware
 

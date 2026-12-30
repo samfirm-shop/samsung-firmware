@@ -3,13 +3,15 @@
 Latest stock firmware for the Samsung Galaxy Tab A11+ 5G (SM-X236B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [X236BXXS8CZL2 stock ROM download](https://samfirm.shop/build/X236BXXS8CZL2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-06
+- **Latest build:** [X236BXXS8CZL2 stock ROM download](https://samfirm.shop/build/X236BXXS8CZL2?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-15
 - **All SM-X236B firmware** (older builds, changelog, every region): [Galaxy Tab A11+ 5G firmware download](https://samfirm.shop/model/SM-X236B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-X236B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| GTO | Guatemala | [X236BXXS8CZL2](https://samfirm.shop/build/X236BXXS8CZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| ZTO | Brazil | [X236BXXS8CZL2](https://samfirm.shop/build/X236BXXS8CZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
 | TGY | Hong Kong | [X236BXXS8CZL2](https://samfirm.shop/build/X236BXXS8CZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | BRI | Taiwan | [X236BXXS8CZL2](https://samfirm.shop/build/X236BXXS8CZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | ACR | Ghana | [X236BXXS8CZL2](https://samfirm.shop/build/X236BXXS8CZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
@@ -51,11 +53,9 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | TCE | Mexico | [X236BXXS7BZK2](https://samfirm.shop/build/X236BXXS7BZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-10 | 2026-11-23 |
 | MXO | Mexico | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | BVO | Bolivia | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| ZTO | Brazil | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | PEO | Peru | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | ARO | Argentina | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | COO | Colombia | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
-| GTO | Guatemala | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-12 |
 | SLK | Sri Lanka | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | BNG | Bangladesh | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |
 | NPL | Nepal | [X236BXXU7CZK7](https://samfirm.shop/build/X236BXXU7CZK7?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-11 |

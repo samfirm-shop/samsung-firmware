@@ -3,13 +3,14 @@
 Latest stock firmware for the Samsung Galaxy Tab S10 FE+ 5G (SM-X626B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [X626BXXSCDZL1 stock ROM download](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-08
+- **Latest build:** [X626BXXSCDZL1 stock ROM download](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-09
 - **All SM-X626B firmware** (older builds, changelog, every region): [Galaxy Tab S10 FE+ 5G firmware download](https://samfirm.shop/model/SM-X626B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-X626B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| TCE | Mexico | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-09 |
 | ILO | Israel | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | ILP | Lebanon | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XNZ | New Zealand | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
@@ -38,6 +39,15 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | DKR | Kenya | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XFA | South Africa | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XFV | South Africa | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| ZTO | Brazil | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| TPA | Panama | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| GTO | Guatemala | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| UYO | Uruguay | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| PEO | Peru | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| UPO | Uruguay | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| MXO | Mexico | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| INS | India | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
+| SLK | Sri Lanka | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
 | BRI | Taiwan | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
 | TGY | Hong Kong | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
 | TUR | Turkey | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
@@ -48,16 +58,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | SKZ | Kazakhstan | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
 | CAC | Uzbekistan | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
 | EUY | Europe | [X626BXXSCDZL1](https://samfirm.shop/build/X626BXXSCDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
-| TCE | Mexico | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-23 |
-| ZTO | Brazil | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| UYO | Uruguay | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| UPO | Uruguay | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| PEO | Peru | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| TPA | Panama | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| MXO | Mexico | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| GTO | Guatemala | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| SLK | Sri Lanka | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
-| INS | India | [X626BXXUBDZK2](https://samfirm.shop/build/X626BXXUBDZK2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-10 |
 
 ## How to flash SM-X626B firmware
 

@@ -3,13 +3,20 @@
 Latest stock firmware for the Samsung Galaxy Tab S10 Lite (SM-X406B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [X406BXXS8DZL1 stock ROM download](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-02
+- **Latest build:** [X406BXXS8DZL1 stock ROM download](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-11
 - **All SM-X406B firmware** (older builds, changelog, every region): [Galaxy Tab S10 Lite firmware download](https://samfirm.shop/model/SM-X406B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-X406B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| ARO | Argentina | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| PEO | Peru | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| ZTO | Brazil | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| MXO | Mexico | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| TCE | Mexico | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| GTO | Guatemala | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| BVO | Bolivia | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | INS | India | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | TGY | Hong Kong | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | BRI | Taiwan | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
@@ -48,13 +55,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | XID | Indonesia | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | XME | Malaysia | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | EUY | Europe | [X406BXXS8DZL1](https://samfirm.shop/build/X406BXXS8DZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
-| TCE | Mexico | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
-| PEO | Peru | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
-| ARO | Argentina | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
-| MXO | Mexico | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
-| BVO | Bolivia | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
-| ZTO | Brazil | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
-| GTO | Guatemala | [X406BXXU8DZK3](https://samfirm.shop/build/X406BXXU8DZK3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-13 |
 
 ## How to flash SM-X406B firmware
 

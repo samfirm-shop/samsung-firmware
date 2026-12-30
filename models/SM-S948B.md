@@ -10,6 +10,14 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| PET | Peru | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| PNT | Peru | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| PEO | Peru | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| SAM | Peru | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| CHO | Chile | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| CHT | Chile | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| CHL | Chile | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
+| CHE | Chile | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | ZTA | Brazil | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | ZTO | Brazil | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | ZTM | Brazil | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
@@ -88,14 +96,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ILP | Lebanon | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | GLB | Philippines | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | ILO | Israel | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
-| CHO | Chile | [S948BXXS6BZK1](https://samfirm.shop/build/S948BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| CHL | Chile | [S948BXXS6BZK1](https://samfirm.shop/build/S948BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| CHT | Chile | [S948BXXS6BZK1](https://samfirm.shop/build/S948BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| CHE | Chile | [S948BXXS6BZK1](https://samfirm.shop/build/S948BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| PNT | Peru | [S948BXXS6BZK1](https://samfirm.shop/build/S948BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| SAM | Peru | [S948BXXS6BZK1](https://samfirm.shop/build/S948BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| PEO | Peru | [S948BXXS6BZK1](https://samfirm.shop/build/S948BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
-| PET | Peru | [S948BXXS6BZK1](https://samfirm.shop/build/S948BXXS6BZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-03 |
 | CRC | Chile | [S948BXXS4AZHM](https://samfirm.shop/build/S948BXXS4AZHM?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | 2026-08 | 2026-08-25 |
 | OPS | Australia | [S948BXXU1AZAB](https://samfirm.shop/build/S948BXXU1AZAB?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | - | 2026-01-11 |
 | TEL | Australia | [S948BXXU1AZAB](https://samfirm.shop/build/S948BXXU1AZAB?utm_source=github&utm_medium=referral&utm_campaign=model) | 16 | - | 2026-01-11 |

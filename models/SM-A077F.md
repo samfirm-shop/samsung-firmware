@@ -1,24 +1,24 @@
-# Galaxy A07s (SM-A077F) firmware: A077FXXS3BZL1, Android 17
+# Galaxy A07s (SM-A077F) firmware: A077FXXS3BZL5, Android 17
 
 Latest stock firmware for the Samsung Galaxy A07s (SM-A077F) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [A077FXXS3BZL1 stock ROM download](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-06
+- **Latest build:** [A077FXXS3BZL5 stock ROM download](https://samfirm.shop/build/A077FXXS3BZL5?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-22
 - **All SM-A077F firmware** (older builds, changelog, every region): [Galaxy A07s firmware download](https://samfirm.shop/model/SM-A077F?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-A077F firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| GLB | Philippines | [A077FXXS3BZL5](https://samfirm.shop/build/A077FXXS3BZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-22 |
+| XXV | Vietnam | [A077FXXS3BZL5](https://samfirm.shop/build/A077FXXS3BZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-22 |
+| THL | Thailand | [A077FXXS3BZL5](https://samfirm.shop/build/A077FXXS3BZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-22 |
+| XTC | Philippines | [A077FXXS3BZL5](https://samfirm.shop/build/A077FXXS3BZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-22 |
 | VFJ | Fiji | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | PNG | Papua New Guinea | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | XID | Indonesia | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | XNZ | New Zealand | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | XSP | Singapore | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
-| GLB | Philippines | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
-| XXV | Vietnam | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
-| THL | Thailand | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
-| XTC | Philippines | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | XSG | United Arab Emirates | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | LYS | Libya | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |
 | MID | Iraq | [A077FXXS3BZL1](https://samfirm.shop/build/A077FXXS3BZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-06 |

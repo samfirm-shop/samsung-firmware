@@ -10,6 +10,8 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| ILP | Lebanon | [A566BXXSGDZL1](https://samfirm.shop/build/A566BXXSGDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
+| ILO | Israel | [A566BXXSGDZL1](https://samfirm.shop/build/A566BXXSGDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XSG | United Arab Emirates | [A566BXXSGDZL1](https://samfirm.shop/build/A566BXXSGDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | GLB | Philippines | [A566BXXSGDZL1](https://samfirm.shop/build/A566BXXSGDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | LYS | Libya | [A566BXXSGDZL1](https://samfirm.shop/build/A566BXXSGDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
@@ -55,8 +57,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | VIP | Croatia | [A566BXXSGDZL1](https://samfirm.shop/build/A566BXXSGDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | PRT | Poland | [A566BXXSGDZL1](https://samfirm.shop/build/A566BXXSGDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | EUY | Europe | [A566BXXSGDZL1](https://samfirm.shop/build/A566BXXSGDZL1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
-| ILO | Israel | [A566BXXSFDZK1](https://samfirm.shop/build/A566BXXSFDZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
-| ILP | Lebanon | [A566BXXSFDZK1](https://samfirm.shop/build/A566BXXSFDZK1?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-04 |
 
 ## How to flash SM-A566B firmware
 

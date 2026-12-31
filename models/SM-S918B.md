@@ -10,6 +10,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| TGP | Paraguay | [S918BXXSAGZL3](https://samfirm.shop/build/S918BXXSAGZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | PEO | Peru | [S918BXXSAGZL3](https://samfirm.shop/build/S918BXXSAGZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | COO | Colombia | [S918BXXSAGZL3](https://samfirm.shop/build/S918BXXSAGZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | PET | Peru | [S918BXXSAGZL3](https://samfirm.shop/build/S918BXXSAGZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
@@ -118,7 +119,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CRC | Chile | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | PGU | Guatemala | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | NBS | Nicaragua | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
-| TGP | Paraguay | [S918BXXSAGZK4](https://samfirm.shop/build/S918BXXSAGZK4?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-11 | 2026-11-19 |
 | INU | India | [S918BXXS8DYG5](https://samfirm.shop/build/S918BXXS8DYG5?utm_source=github&utm_medium=referral&utm_campaign=model) | 15 | 2025-08 | 2025-07-28 |
 | WWA | - | [S918BXXU1AWA6](https://samfirm.shop/build/S918BXXU1AWA6?utm_source=github&utm_medium=referral&utm_campaign=model) | 13 | 2023-01 | 2023-01-06 |
 | WWD | - | [S918BXXU1AWA6](https://samfirm.shop/build/S918BXXU1AWA6?utm_source=github&utm_medium=referral&utm_campaign=model) | 13 | 2023-01 | 2023-01-06 |

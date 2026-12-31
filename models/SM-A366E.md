@@ -10,29 +10,29 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
-| PSP | Paraguay | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| UFN | Argentina | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| CTP | Paraguay | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| PSN | Argentina | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| CTU | Uruguay | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| ARO | Argentina | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| UFU | Uruguay | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| UYO | Uruguay | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| UPO | Uruguay | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| CTI | Argentina | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| TGP | Paraguay | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| EON | Ecuador | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| PGU | Guatemala | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| ECO | Ecuador | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| EBE | Ecuador | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| BVO | Bolivia | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| TCE | Mexico | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| CDR | Dominican Republic | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| MXO | Mexico | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| TMM | Mexico | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| TPA | Panama | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| GTO | Guatemala | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
-| IUS | Mexico | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-15 |
+| PSP | Paraguay | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| UFN | Argentina | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| CTP | Paraguay | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| PSN | Argentina | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| CTU | Uruguay | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| ARO | Argentina | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| UFU | Uruguay | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| UYO | Uruguay | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| UPO | Uruguay | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| CTI | Argentina | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| TGP | Paraguay | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| EON | Ecuador | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| PGU | Guatemala | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| ECO | Ecuador | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| EBE | Ecuador | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| BVO | Bolivia | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| TCE | Mexico | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| CDR | Dominican Republic | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| MXO | Mexico | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| TMM | Mexico | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| TPA | Panama | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| GTO | Guatemala | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
+| IUS | Mexico | [A366EXXSEDZL3](https://samfirm.shop/build/A366EXXSEDZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-15 |
 | SLK | Sri Lanka | [A366EXXSEDZL2](https://samfirm.shop/build/A366EXXSEDZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
 | BKD | Bangladesh | [A366EXXSEDZL2](https://samfirm.shop/build/A366EXXSEDZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |
 | NPB | Nepal | [A366EXXSEDZL2](https://samfirm.shop/build/A366EXXSEDZL2?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-07 |

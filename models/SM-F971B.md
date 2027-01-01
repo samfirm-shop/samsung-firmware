@@ -1,15 +1,16 @@
-# Galaxy Z Fold8 (SM-F971B) firmware: F971BXXS5AZL8, Android 17
+# Galaxy Z Fold8 (SM-F971B) firmware: F971BXXS5AZLA, Android 17
 
 Latest stock firmware for the Samsung Galaxy Z Fold8 (SM-F971B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [F971BXXS5AZL8 stock ROM download](https://samfirm.shop/build/F971BXXS5AZL8?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-08
+- **Latest build:** [F971BXXS5AZLA stock ROM download](https://samfirm.shop/build/F971BXXS5AZLA?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-28
 - **All SM-F971B firmware** (older builds, changelog, every region): [Galaxy Z Fold8 firmware download](https://samfirm.shop/model/SM-F971B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-F971B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| EUY | Europe | [F971BXXS5AZLA](https://samfirm.shop/build/F971BXXS5AZLA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-28 |
 | MM1 | Singapore | [F971BXXS5AZL8](https://samfirm.shop/build/F971BXXS5AZL8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | SIN | Singapore | [F971BXXS5AZL8](https://samfirm.shop/build/F971BXXS5AZL8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XSP | Singapore | [F971BXXS5AZL8](https://samfirm.shop/build/F971BXXS5AZL8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
@@ -19,7 +20,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | TUR | Turkey | [F971BXXS5AZL5](https://samfirm.shop/build/F971BXXS5AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | ILO | Israel | [F971BXXS5AZL5](https://samfirm.shop/build/F971BXXS5AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | GLB | Philippines | [F971BXXS5AZL5](https://samfirm.shop/build/F971BXXS5AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
-| EUY | Europe | [F971BXXS5AZL5](https://samfirm.shop/build/F971BXXS5AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | XSG | United Arab Emirates | [F971BXXS5AZL5](https://samfirm.shop/build/F971BXXS5AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | CAU | Caucasus | [F971BXXS5AZL5](https://samfirm.shop/build/F971BXXS5AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | ACR | Ghana | [F971BXXS5AZL5](https://samfirm.shop/build/F971BXXS5AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |

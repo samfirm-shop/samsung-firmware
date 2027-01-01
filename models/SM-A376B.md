@@ -10,7 +10,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
-| GTO | Guatemala | [A376BXXS8BZL9](https://samfirm.shop/build/A376BXXS8BZL9?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-28 |
+| GTO | Guatemala | [A376BXXS8BZL9](https://samfirm.shop/build/A376BXXS8BZL9?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-28 |
 | XSP | Singapore | [A376BXXS8BZL6](https://samfirm.shop/build/A376BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
 | MM1 | Singapore | [A376BXXS8BZL6](https://samfirm.shop/build/A376BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |
 | SIN | Singapore | [A376BXXS8BZL6](https://samfirm.shop/build/A376BXXS8BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-10 |

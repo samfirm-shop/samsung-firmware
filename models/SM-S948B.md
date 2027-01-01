@@ -1,15 +1,24 @@
-# Galaxy S26 Ultra (SM-S948B) firmware: S948BXXS7BZL3, Android 17
+# Galaxy S26 Ultra (SM-S948B) firmware: S948BXXS7BZL6, Android 17
 
 Latest stock firmware for the Samsung Galaxy S26 Ultra (SM-S948B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [S948BXXS7BZL3 stock ROM download](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-11
+- **Latest build:** [S948BXXS7BZL6 stock ROM download](https://samfirm.shop/build/S948BXXS7BZL6?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-28
 - **All SM-S948B firmware** (older builds, changelog, every region): [Galaxy S26 Ultra firmware download](https://samfirm.shop/model/SM-S948B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-S948B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| MOB | Austria | [S948BXXS7BZL6](https://samfirm.shop/build/S948BXXS7BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-28 |
+| PLS | Poland | [S948BXXS7BZL6](https://samfirm.shop/build/S948BXXS7BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-28 |
+| SFR | France | [S948BXXS7BZL6](https://samfirm.shop/build/S948BXXS7BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-28 |
+| SIM | Slovenia | [S948BXXS7BZL6](https://samfirm.shop/build/S948BXXS7BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-28 |
+| PRT | Poland | [S948BXXS7BZL6](https://samfirm.shop/build/S948BXXS7BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-28 |
+| SWC | Switzerland | [S948BXXS7BZL6](https://samfirm.shop/build/S948BXXS7BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-28 |
+| EUX | Europe | [S948BXXS7BZL6](https://samfirm.shop/build/S948BXXS7BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-28 |
+| BOG | France | [S948BXXS7BZL6](https://samfirm.shop/build/S948BXXS7BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-28 |
+| EUY | Europe | [S948BXXS7BZL6](https://samfirm.shop/build/S948BXXS7BZL6?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-28 |
 | PET | Peru | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | PNT | Peru | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | PEO | Peru | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
@@ -47,7 +56,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | IUS | Mexico | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | MXO | Mexico | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
 | GTO | Guatemala | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-11 |
-| EUY | Europe | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | TUR | Turkey | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | SOZ | - | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | SKZ | Kazakhstan | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
@@ -59,8 +67,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | MWD | Morocco | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | XTC | Philippines | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | XXV | Vietnam | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
-| PLS | Poland | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
-| MOB | Austria | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | NPB | Nepal | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | INS | India | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | XSA | Australia | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
@@ -69,16 +75,11 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | STH | Singapore | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | THL | Thailand | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | XID | Indonesia | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
-| PRT | Poland | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
-| SFR | France | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
-| SWC | Switzerland | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | BKD | Bangladesh | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | XNZ | New Zealand | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
-| SIM | Slovenia | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | SIN | Singapore | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | MM1 | Singapore | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | SLK | Sri Lanka | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
-| EUX | Europe | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | EGY | Egypt | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | ACR | Ghana | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | AFG | Afghanistan | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
@@ -88,7 +89,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | ECT | Nigeria | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | CAU | Caucasus | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | CAC | Uzbekistan | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
-| BOG | France | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | TUN | Tunisia | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | MID | Iraq | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |
 | LYS | Libya | [S948BXXS7BZL3](https://samfirm.shop/build/S948BXXS7BZL3?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-02 |

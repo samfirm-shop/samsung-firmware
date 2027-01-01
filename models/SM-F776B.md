@@ -1,15 +1,16 @@
-# Galaxy Z Flip8 (SM-F776B) firmware: F776BXXS4AZL5, Android 17
+# Galaxy Z Flip8 (SM-F776B) firmware: F776BXXS4AZLA, Android 17
 
 Latest stock firmware for the Samsung Galaxy Z Flip8 (SM-F776B) in every CSC region: build version, Android version,
 security patch and build date. Updated daily from [samfirm.shop](https://samfirm.shop).
 
-- **Latest build:** [F776BXXS4AZL5 stock ROM download](https://samfirm.shop/build/F776BXXS4AZL5?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-01
+- **Latest build:** [F776BXXS4AZLA stock ROM download](https://samfirm.shop/build/F776BXXS4AZLA?utm_source=github&utm_medium=referral&utm_campaign=model), Android 17, built 2026-12-28
 - **All SM-F776B firmware** (older builds, changelog, every region): [Galaxy Z Flip8 firmware download](https://samfirm.shop/model/SM-F776B?utm_source=github&utm_medium=referral&utm_campaign=model)
 
 ## Latest SM-F776B firmware by region (CSC)
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
+| EUY | Europe | [F776BXXS4AZLA](https://samfirm.shop/build/F776BXXS4AZLA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-28 |
 | INS | India | [F776BXXS4AZL5](https://samfirm.shop/build/F776BXXS4AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
 | CGU | Guatemala | [F776BXXS4AZL5](https://samfirm.shop/build/F776BXXS4AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
 | DOR | Dominican Republic | [F776BXXS4AZL5](https://samfirm.shop/build/F776BXXS4AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
@@ -25,7 +26,6 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 | CDR | Dominican Republic | [F776BXXS4AZL5](https://samfirm.shop/build/F776BXXS4AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
 | GLO | Guatemala | [F776BXXS4AZL5](https://samfirm.shop/build/F776BXXS4AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
 | CAC | Uzbekistan | [F776BXXS4AZL5](https://samfirm.shop/build/F776BXXS4AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
-| EUY | Europe | [F776BXXS4AZL5](https://samfirm.shop/build/F776BXXS4AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
 | ILO | Israel | [F776BXXS4AZL5](https://samfirm.shop/build/F776BXXS4AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
 | ILP | Lebanon | [F776BXXS4AZL5](https://samfirm.shop/build/F776BXXS4AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
 | PLS | Poland | [F776BXXS4AZL5](https://samfirm.shop/build/F776BXXS4AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |

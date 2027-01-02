@@ -10,7 +10,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
-| EUY | Europe | [F776BXXS4AZLA](https://samfirm.shop/build/F776BXXS4AZLA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-28 |
+| EUY | Europe | [F776BXXS4AZLA](https://samfirm.shop/build/F776BXXS4AZLA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-28 |
 | INS | India | [F776BXXS4AZL5](https://samfirm.shop/build/F776BXXS4AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
 | CGU | Guatemala | [F776BXXS4AZL5](https://samfirm.shop/build/F776BXXS4AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |
 | DOR | Dominican Republic | [F776BXXS4AZL5](https://samfirm.shop/build/F776BXXS4AZL5?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-01 |

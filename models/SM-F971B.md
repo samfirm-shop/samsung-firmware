@@ -10,7 +10,7 @@ security patch and build date. Updated daily from [samfirm.shop](https://samfirm
 
 | CSC | Country | Build | Android | Security patch | Build date |
 |---|---|---|---|---|---|
-| EUY | Europe | [F971BXXS5AZLA](https://samfirm.shop/build/F971BXXS5AZLA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | - | 2026-12-28 |
+| EUY | Europe | [F971BXXS5AZLA](https://samfirm.shop/build/F971BXXS5AZLA?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-28 |
 | MM1 | Singapore | [F971BXXS5AZL8](https://samfirm.shop/build/F971BXXS5AZL8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | SIN | Singapore | [F971BXXS5AZL8](https://samfirm.shop/build/F971BXXS5AZL8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
 | XSP | Singapore | [F971BXXS5AZL8](https://samfirm.shop/build/F971BXXS5AZL8?utm_source=github&utm_medium=referral&utm_campaign=model) | 17 | 2026-12 | 2026-12-08 |
